@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub GLSL Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of GLSL on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:01:43 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>KhronosGroup/SPIRV-Cross</title>
+      <link>https://github.com/KhronosGroup/SPIRV-Cross</link>
+      <description>&lt;p&gt;SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high level languages.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/99e4ca80d72b80a2dfd18253727ddc07e245ff7a788974e8f9ca36c51d7ebec7/KhronosGroup/SPIRV-Cross" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>HaringPro/Revelation</title>
+      <link>https://github.com/HaringPro/Revelation</link>
+      <description>&lt;p&gt;An explorative shaderpack for Minecraft: Java Edition&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5651ea5791005bb07870661819df879ae22cc96e171ddeea5e05b9ec11490e13/HaringPro/Revelation" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>SaschaWillems/Vulkan</title>
+      <link>https://github.com/SaschaWillems/Vulkan</link>
+      <description>&lt;p&gt;C++ examples for the Vulkan graphics API&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/37821236/cb480a88-3abc-4d87-b224-8746c505fb25" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

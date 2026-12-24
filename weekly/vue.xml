@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Vue Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Vue on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:14:42 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>docmirror/dev-sidecar</title>
+      <link>https://github.com/docmirror/dev-sidecar</link>
+      <description>&lt;p&gt;开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d298f019df33c3041244a09827e1322b85d19a15d688696f3d3004ec29fd45b4/docmirror/dev-sidecar" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>RikkaApps/websites</title>
+      <link>https://github.com/RikkaApps/websites</link>
+      <description>&lt;p&gt;Websites for Rikka apps.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://rikka.app&quot;&gt;https://rikka.app&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ce0ead9eff0dd840bc0f0def87de6d4e6efad81e23345a7dee1c81461305655e/RikkaApps/websites" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>FreeTubeApp/FreeTube</title>
+      <link>https://github.com/FreeTubeApp/FreeTube</link>
+      <description>&lt;p&gt;An Open Source YouTube app for privacy&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://freetubeapp.io/&quot;&gt;https://freetubeapp.io/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0af99411a2bdaff14b7d8b0aefff3112fba0a95fe23dcde051b13d0fc3a1e947/FreeTubeApp/FreeTube" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>inovector/mixpost</title>
+      <link>https://github.com/inovector/mixpost</link>
+      <description>&lt;p&gt;Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://mixpost.app&quot;&gt;https://mixpost.app&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/59fff6199a95eef1194713162855e8924f7c9ce214483a2eb580628dcc6aded8/inovector/mixpost" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>mainsail-crew/mainsail</title>
+      <link>https://github.com/mainsail-crew/mainsail</link>
+      <description>&lt;p&gt;Mainsail is the popular web interface for managing and controlling 3D printers with Klipper.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.mainsail.xyz&quot;&gt;https://docs.mainsail.xyz&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/240875926/eccaa0e0-4d90-4e58-b750-330500a9df58" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ruxailab/RUXAILAB</title>
+      <link>https://github.com/ruxailab/RUXAILAB</link>
+      <description>&lt;p&gt;RUXAILAB - The Remote User eXperience Artificial Intelligence LAB&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a4b08c793ed20e4675a5f91318ee19e0cea54d05eac00c30a07051fd6e6ab398/ruxailab/RUXAILAB" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>fluidd-core/fluidd</title>
+      <link>https://github.com/fluidd-core/fluidd</link>
+      <description>&lt;p&gt;Fluidd, the klipper UI.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.fluidd.xyz&quot;&gt;https://docs.fluidd.xyz&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/295836951/0afebd20-c77f-40bf-bc62-1840d107005b" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Tencent/tdesign-miniprogram</title>
+      <link>https://github.com/Tencent/tdesign-miniprogram</link>
+      <description>&lt;p&gt;Wechat MiniProgram and Uniapp UI components lib for TDesign&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://tdesign.tencent.com/miniprogram&quot;&gt;https://tdesign.tencent.com/miniprogram&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1cbaf23b14c2bac059e530d6d7f0a58f880809e4611d8814faef0b9595a74db8/Tencent/tdesign-miniprogram" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>wrapper-offline/wrapper-offline</title>
+      <link>https://github.com/wrapper-offline/wrapper-offline</link>
+      <description>&lt;p&gt;A project with the purpose of providing a way to use the Legacy Video Maker from GoAnimate / Vyond.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1ac6864ff4e7af792ecc2621df2569503e116c30d6559254916ac0284c0732d8/wrapper-offline/wrapper-offline" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Daymychen/art-design-pro</title>
+      <link>https://github.com/Daymychen/art-design-pro</link>
+      <description>&lt;p&gt;A Vue 3 admin dashboard template using Vite + TypeScript + Element Plus | vue3 admin | vue-admin — focused on user experience and visual design.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.artd.pro/docs&quot;&gt;https://www.artd.pro/docs&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a3e4aaba114c109a1b341864ae48725b73ba36a4aeb2afbd66612626e53a55df/Daymychen/art-design-pro" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vuejs/docs</title>
+      <link>https://github.com/vuejs/docs</link>
+      <description>&lt;p&gt;📄 Documentation for Vue 3&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://vuejs.org&quot;&gt;https://vuejs.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a099d9d55c4c118d956a8e07e4495befc0ae54a9f4dbb2ead9a7718d4def017c/vuejs/docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>CorentinTh/it-tools</title>
+      <link>https://github.com/CorentinTh/it-tools</link>
+      <description>&lt;p&gt;Collection of handy online tools for developers, with great UX.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://it-tools.tech&quot;&gt;https://it-tools.tech&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2cfbd9378488627248b15e82e4465a3267af8977ff939c17416777af5155a013/CorentinTh/it-tools" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>WGDashboard/WGDashboard</title>
+      <link>https://github.com/WGDashboard/WGDashboard</link>
+      <description>&lt;p&gt;Simple dashboard for WireGuard VPN written in Python &amp; Vue.js&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://wgdashboard.dev&quot;&gt;https://wgdashboard.dev&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/305026947/06e3b7a4-00fa-4f07-8a9b-fd566acbcd61" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>lissy93/dashy</title>
+      <link>https://github.com/lissy93/dashy</link>
+      <description>&lt;p&gt;🚀 A self-hostable personal dashboard built for you. Includes status-checking, widgets, themes, icon packs, a UI editor and tons more!&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://dashy.to&quot;&gt;https://dashy.to&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/343078060/82f850a2-b1af-4e9f-9245-c92700d74856" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub GLSL Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of GLSL on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:02:06 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>KhronosGroup/SPIRV-Cross</title>
+      <link>https://github.com/KhronosGroup/SPIRV-Cross</link>
+      <description>&lt;p&gt;SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high level languages.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/99e4ca80d72b80a2dfd18253727ddc07e245ff7a788974e8f9ca36c51d7ebec7/KhronosGroup/SPIRV-Cross" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>patriciogonzalezvivo/lygia</title>
+      <link>https://github.com/patriciogonzalezvivo/lygia</link>
+      <description>&lt;p&gt;LYGIA, it&#39;s a granular and multi-language (GLSL, HLSL, Metal, WGSL, WEGL and CUDA) shader library designed for performance and flexibility&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://lygia.xyz&quot;&gt;https://lygia.xyz&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/355252375/a9d63cff-30ac-4467-be36-be41e6b25419" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>sixthsurge/photon</title>
+      <link>https://github.com/sixthsurge/photon</link>
+      <description>&lt;p&gt;A gameplay-focused shader pack for Minecraft&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/081707d1059260e70d09f9c7e8067095356c7d2c555eda7e32adef23dcd6029e/sixthsurge/photon" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

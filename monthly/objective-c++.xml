@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Objective-C++ Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Objective-C++ on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:07:33 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>KhronosGroup/MoltenVK</title>
+      <link>https://github.com/KhronosGroup/MoltenVK</link>
+      <description>&lt;p&gt;MoltenVK is a Vulkan Portability implementation. It layers a subset of the high-performance, industry-standard Vulkan graphics and compute API over Apple&#39;s Metal graphics framework, enabling Vulkan applications to run on macOS, iOS and tvOS.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e22cb6809c25bb63fa9451da34e6e8d023761c31d5f805c732eb0c33f7d2a91d/KhronosGroup/MoltenVK" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

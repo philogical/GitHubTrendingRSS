@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub MLIR Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of MLIR on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:07:12 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>triton-lang/triton</title>
+      <link>https://github.com/triton-lang/triton</link>
+      <description>&lt;p&gt;Development repository for the Triton language and compiler&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://triton-lang.org/&quot;&gt;https://triton-lang.org/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a59b99d556ee04ddb039c6b92837ed8fcdd0dfa1bd9d3313eb301e0132871447/triton-lang/triton" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>facebookexperimental/triton</title>
+      <link>https://github.com/facebookexperimental/triton</link>
+      <description>&lt;p&gt;Github mirror of trition-lang/triton repo.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/05e60dd56643dd9efc001701c332f3045b6c798ee5770f1fc53ef191c156bbb9/facebookexperimental/triton" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>triton-lang/triton-ascend</title>
+      <link>https://github.com/triton-lang/triton-ascend</link>
+      <description>&lt;p&gt;Triton language and compiler for Huawei Ascend NPU&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://triton-ascend.readthedocs.io&quot;&gt;https://triton-ascend.readthedocs.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f7b586ec066d474e2bd8a2cae47d45b56a2037c5e4e8a790b7ea1421f7a39204/triton-lang/triton-ascend" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

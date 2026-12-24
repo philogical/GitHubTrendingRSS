@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Handlebars Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Handlebars on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:03:00 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>sourcemeta/awesome-jsonschema</title>
+      <link>https://github.com/sourcemeta/awesome-jsonschema</link>
+      <description>&lt;p&gt;A curated list of awesome JSON Schema resources, tutorials, tools, and more&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://json-schema.org&quot;&gt;https://json-schema.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0bce83e56af0284880d7f6abe5c945e6bad408651d4ec059afb900adb64c0896/sourcemeta/awesome-jsonschema" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>elastic/integrations</title>
+      <link>https://github.com/elastic/integrations</link>
+      <description>&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.elastic.co/integrations&quot;&gt;https://www.elastic.co/integrations&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/181e176d7d024e7c87f42d3afd0c6049053b6c5b19598c48334bb62b6f12c10f/elastic/integrations" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

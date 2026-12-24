@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub TypeSpec Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of TypeSpec on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:13:38 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Azure/azure-rest-api-specs</title>
+      <link>https://github.com/Azure/azure-rest-api-specs</link>
+      <description>&lt;p&gt;The source for REST API specifications for Microsoft Azure.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/07713e2b2af28304edbd3162a7584a1e3eb45f6660aecab2184a398184f45277/Azure/azure-rest-api-specs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>john30/ebusd-configuration</title>
+      <link>https://github.com/john30/ebusd-configuration</link>
+      <description>&lt;p&gt;ebusd configuration files&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7762823c6c27df95c5f84039c94f5657da52bfecdc991795e73ffad530c834d8/john30/ebusd-configuration" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

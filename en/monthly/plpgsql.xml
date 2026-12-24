@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub PLpgSQL Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of PLpgSQL on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:09:01 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>TryGhost/node-sqlite3</title>
+      <link>https://github.com/TryGhost/node-sqlite3</link>
+      <description>&lt;p&gt;SQLite3 bindings for Node.js&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/55ea13e3dfece5bd4eeac72f98eb4218d4f9e4e9c24074a79434334b6f9bcf25/TryGhost/node-sqlite3" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

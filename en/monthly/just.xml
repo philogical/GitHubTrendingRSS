@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Just Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Just on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:04:07 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>pop-os/cosmic-epoch</title>
+      <link>https://github.com/pop-os/cosmic-epoch</link>
+      <description>&lt;p&gt;Next generation Cosmic desktop environment&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://system76.com/cosmic&quot;&gt;https://system76.com/cosmic&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/eed4e2416241b977d65c47e0bd4811f059a91c7bc3dfd5bb8b8614741f53fc25/pop-os/cosmic-epoch" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub AutoHotkey Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of AutoHotkey on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 06:56:22 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>NatroTeam/NatroMacro</title>
+      <link>https://github.com/NatroTeam/NatroMacro</link>
+      <description>&lt;p&gt;A Bee Swarm Simulator macro for Windows&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://discord.gg/natromacro&quot;&gt;https://discord.gg/natromacro&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/17f40f5a4857b94024c369d1583ffee6a7eee54d079ce9713bd27b82ecdef067/NatroTeam/NatroMacro" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Pulover/PuloversMacroCreator</title>
+      <link>https://github.com/Pulover/PuloversMacroCreator</link>
+      <description>&lt;p&gt;Automation Utility - Recorder &amp; Script Generator&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://www.macrocreator.com&quot;&gt;http://www.macrocreator.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2b6ad711537d82bf52718c511f871e8ad2db2f766ae78c0e4950b7ae024c1b80/Pulover/PuloversMacroCreator" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

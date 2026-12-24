@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Inno Setup Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Inno Setup on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:03:39 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>cpdx4/RDPWrapKit</title>
+      <link>https://github.com/cpdx4/RDPWrapKit</link>
+      <description>&lt;p&gt;An all-in-one local RDP installer, combining work from TermWrap and adding community fixes.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://RDPWrapKit.CpdX4.space&quot;&gt;https://RDPWrapKit.CpdX4.space&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c18d71b60bf1bda6de451de44b0df053447940edd579bee03b7fba1396e93a2a/cpdx4/RDPWrapKit" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>git-for-windows/build-extra</title>
+      <link>https://github.com/git-for-windows/build-extra</link>
+      <description>&lt;p&gt;Additional files and scripts to help build Git for Windows on MSYS2.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8a199b303ff19d44e72ed23116234bc28c7d50506e5ba743caa683aa2edec8bf/git-for-windows/build-extra" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

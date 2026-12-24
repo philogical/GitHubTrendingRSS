@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Batchfile Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Batchfile on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 06:57:05 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>illsk1lls/ZipRipper</title>
+      <link>https://github.com/illsk1lls/ZipRipper</link>
+      <description>&lt;p&gt;A CMD script to crack password protected ZIP, RAR, 7z and PDF files, using JohnTheRipper.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/01e4228076a66bdc97a45c9db170dfcf29edf17b974515729cc2015519e372c1/illsk1lls/ZipRipper" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>xxmichibxx/Batch-CIA-3DS-Decryptor-Redux</title>
+      <link>https://github.com/xxmichibxx/Batch-CIA-3DS-Decryptor-Redux</link>
+      <description>&lt;p&gt;Decrypting Nintendo 3DS games and applications (.3ds, .cia)&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/19eec9ff0fa95a157d280437dae0bd6b0d45a7b146aff650bc7368bcde2aac4a/xxmichibxx/Batch-CIA-3DS-Decryptor-Redux" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>StunlockStudios/vrising-dedicated-server-instructions</title>
+      <link>https://github.com/StunlockStudios/vrising-dedicated-server-instructions</link>
+      <description>&lt;p&gt;V Rising Dedicated Server Instructions&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/263ae30e3fce11d567470594dec895c5a18117d0c9827e80220e7982dbff4195/StunlockStudios/vrising-dedicated-server-instructions" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>shorthorn-project/One-Core-API-Binaries</title>
+      <link>https://github.com/shorthorn-project/One-Core-API-Binaries</link>
+      <description>&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://shorthornproject.com&quot;&gt;http://shorthornproject.com&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/35ac3780a7ee87f1bcdc4521df2a3773ed4080015a18ff37395e8a2913788ae6/shorthorn-project/One-Core-API-Binaries" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>TeeKay87/HEN-Cheats-Collection</title>
+      <link>https://github.com/TeeKay87/HEN-Cheats-Collection</link>
+      <description>&lt;p&gt;The most complete cheats collection for the PS4 and PS5 with interactive cheats index&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://hencheats.vercel.app/&quot;&gt;https://hencheats.vercel.app/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a4092b09f1f6d6c7fcfd770a7e90c13feebf5d2568274d14218083d78a761660/TeeKay87/HEN-Cheats-Collection" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pal1000/Realtek-UAD-generic</title>
+      <link>https://github.com/pal1000/Realtek-UAD-generic</link>
+      <description>&lt;p&gt;An unofficial package of generic Realtek Universal Audio Driver made from parts of various OEM specific Reatek Universal Audio drivers intended to work on legacy systems lacking OEM UAD support.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/98fc6c540b9ff396143fdcb46facde49aeb36bdb29a10cc388d2999293ef299d/pal1000/Realtek-UAD-generic" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

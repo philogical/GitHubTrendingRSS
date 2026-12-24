@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Makefile Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Makefile on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:06:04 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>mindsdb/mindshub</title>
+      <link>https://github.com/mindsdb/mindshub</link>
+      <description>&lt;p&gt;The unified workspace where open-source models get things done for you.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://mindshub.ai&quot;&gt;https://mindshub.ai&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4d75cb60f346d159c960c1dddfbb107cc5a52bfb0d08d26536bb7b835b88faad/mindsdb/mindshub" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cncf/people</title>
+      <link>https://github.com/cncf/people</link>
+      <description>&lt;p&gt;Stores the data that will populate the various people listings on cncf.io&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4dcf7c64235cd74be00dbc8443ec067dc47555b04a5e9c8b57e2b1bcef3dbada/cncf/people" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>dbt-labs/dbt-utils</title>
+      <link>https://github.com/dbt-labs/dbt-utils</link>
+      <description>&lt;p&gt;Utility functions for dbt projects.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://hub.getdbt.com/dbt-labs/dbt_utils/latest/&quot;&gt;https://hub.getdbt.com/dbt-labs/dbt_utils/latest/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/659789c9012a876f294d5eb8357942266c656e910cc9d07507021216bc39b986/dbt-labs/dbt-utils" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

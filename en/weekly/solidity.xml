@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Solidity Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Solidity on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:12:15 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Vectorized/solady</title>
+      <link>https://github.com/Vectorized/solady</link>
+      <description>&lt;p&gt;Optimized Solidity snippets.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d6986731463ce38b61509c1d8e38d8391fd7649c5198d76b5e13a4e120a5477a/Vectorized/solady" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>PaulRBerg/prb-math</title>
+      <link>https://github.com/PaulRBerg/prb-math</link>
+      <description>&lt;p&gt;Solidity library for advanced fixed-point math&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e6fdb808a5eb97ec1d73ac00dbf1959200303a325c8c53646c16a22d9d0bad0b/PaulRBerg/prb-math" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

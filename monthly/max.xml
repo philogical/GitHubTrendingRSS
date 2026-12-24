@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Max Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Max on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:05:45 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>storytold/craft-i18n</title>
+      <link>https://github.com/storytold/craft-i18n</link>
+      <description>&lt;p&gt;Shared translations for the storytold Crafting Apps: TSV catalogs and the CI that checks them&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/32e8bf4b9c9b3e5b3ede63cc8e5d0fd7c004663d65db3def2c2488fc69496fbe/storytold/craft-i18n" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

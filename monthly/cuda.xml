@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Cuda Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Cuda on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 06:59:04 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>karpathy/llm.c</title>
+      <link>https://github.com/karpathy/llm.c</link>
+      <description>&lt;p&gt;LLM training in simple, raw C/CUDA&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/02bfdf974b6aadaad56ded04ed0d8609c61705a089d915f69a5389327ad50e23/karpathy/llm.c" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>HenryNdubuaku/intelligent-systems-compendium</title>
+      <link>https://github.com/HenryNdubuaku/intelligent-systems-compendium</link>
+      <description>&lt;p&gt;Become a cracked researcher/engineer with this unconventional textbook covering maths, computing, cognition, ML and Neuro.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://henryndubuaku.github.io/intelligent-systems-compendium/&quot;&gt;https://henryndubuaku.github.io/intelligent-systems-compendium/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d45f05e6ce5f366560ecac1a747d05ec1b11c883b243164041f54b23e460d9fc/HenryNdubuaku/intelligent-systems-compendium" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>flashinfer-ai/flashinfer</title>
+      <link>https://github.com/flashinfer-ai/flashinfer</link>
+      <description>&lt;p&gt;FlashInfer: Kernel Library for LLM Serving&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://flashinfer.ai&quot;&gt;https://flashinfer.ai&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2b85e15c8f13ba34af3ab94711621460ef4cf883d17b25e6f1d4765ea3913b37/flashinfer-ai/flashinfer" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>deepseek-ai/DeepEP</title>
+      <link>https://github.com/deepseek-ai/DeepEP</link>
+      <description>&lt;p&gt;DeepEP: an efficient expert-parallel communication library&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f02c80d5b70921e0eb2d0bb857456ee4998c3b97ad63cf8e227a74e3900c5999/deepseek-ai/DeepEP" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NVIDIA/cuvs</title>
+      <link>https://github.com/NVIDIA/cuvs</link>
+      <description>&lt;p&gt;cuVS - a library for vector search and clustering on the GPU&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.nvidia.com/cuvs/&quot;&gt;https://docs.nvidia.com/cuvs/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/10dca4c6b1d974fd47f4337696ddce5de4cecfe049ecf660daedbe13082a0f16/NVIDIA/cuvs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>bpx03/QEngine</title>
+      <link>https://github.com/bpx03/QEngine</link>
+      <description>&lt;p&gt;Fast open-source (MIT) LLM engine in C++/CUDA for NVIDIA RTX 3000/4000/5000 cards, on Linux and Windows (simple installer with a local chat). Seven models, one OpenAI/Anthropic-compatible server: Qwen4-35B-A3B, Qwen3.8-Flash-Next, Qwen3.8-27B, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B, Inkling-2-Mini. Up to 1M context.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1429373527/099ac3cb-352c-49cd-9345-40527263321e" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NVIDIA/cuopt</title>
+      <link>https://github.com/NVIDIA/cuopt</link>
+      <description>&lt;p&gt;GPU accelerated decision optimization&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.nvidia.com/cuopt/user-guide/latest/introduction.html&quot;&gt;https://docs.nvidia.com/cuopt/user-guide/latest/introduction.html&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4076fc5395b5dac8f842eb8300f1c570720967829fe90e8ec4f702b78fb2809b/NVIDIA/cuopt" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>deepseek-ai/DeepGEMM</title>
+      <link>https://github.com/deepseek-ai/DeepGEMM</link>
+      <description>&lt;p&gt;DeepGEMM: clean and efficient BLAS kernel library on GPU&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/244ae85578feb56b2ed4a10358f344d3daf8a285b07a3e1e2d2e4bcbf78e1922/deepseek-ai/DeepGEMM" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NVIDIA/nccl-tests</title>
+      <link>https://github.com/NVIDIA/nccl-tests</link>
+      <description>&lt;p&gt;NCCL Tests&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/07e2817cc4584cd428939c10c2586f085d8d4150b58e2f67d60c3192aa84808c/NVIDIA/nccl-tests" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NVlabs/instant-ngp</title>
+      <link>https://github.com/NVlabs/instant-ngp</link>
+      <description>&lt;p&gt;Instant neural graphics primitives: lightning fast NeRF and more&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://nvlabs.github.io/instant-ngp&quot;&gt;https://nvlabs.github.io/instant-ngp&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/444886996/0874cd2d-cff7-4707-9bf4-8caf0ab433bb" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

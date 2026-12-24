@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Open Policy Agent Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Open Policy Agent on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:08:37 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>aquasecurity/trivy-checks</title>
+      <link>https://github.com/aquasecurity/trivy-checks</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://avatars.githubusercontent.com/u/12783832?s=400&amp;v=4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>jfrog/Evidence-Examples</title>
+      <link>https://github.com/jfrog/Evidence-Examples</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8cbde1bad2f17f87e17ec681327697a97331a36181d10b78c3e1cfc9f849030f/jfrog/Evidence-Examples" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

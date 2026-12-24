@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Goose Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Goose on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:02:44 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>aardappel/goose</title>
+      <link>https://github.com/aardappel/goose</link>
+      <description>&lt;p&gt;The Goose Programming Language&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d1907da95303618a6e113e569c4860b43ae33b8f8cebbcd1a72d92d420d1a4c4/aardappel/goose" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

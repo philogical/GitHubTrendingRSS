@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub SMT Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of SMT on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:11:38 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>cvc5/cvc5</title>
+      <link>https://github.com/cvc5/cvc5</link>
+      <description>&lt;p&gt;cvc5 is an open-source automatic theorem prover for Satisfiability Modulo Theories (SMT) problems.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/813ef3cbfbaafacca44b53aa725dafad0175f2f717011fcbda8e40ec2b55aaa1/cvc5/cvc5" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>adafruit/Adafruit_CAD_Parts</title>
+      <link>https://github.com/adafruit/Adafruit_CAD_Parts</link>
+      <description>&lt;p&gt;CAD files for various boards, components and parts&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/09f39e3e712b078afd0dba25d81fd23522bc8a27218da024265037823a00c81f/adafruit/Adafruit_CAD_Parts" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

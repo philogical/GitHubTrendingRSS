@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Luau Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Luau on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:05:17 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>noctalia-dev/community-plugins</title>
+      <link>https://github.com/noctalia-dev/community-plugins</link>
+      <description>&lt;p&gt;Community plugins for Noctalia.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0c2aaf2c2ff830bcfaff02fcf4266130bcd28ed40ab333aa88add296a81099f8/noctalia-dev/community-plugins" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>noctalia-dev/official-plugins</title>
+      <link>https://github.com/noctalia-dev/official-plugins</link>
+      <description>&lt;p&gt;Official Noctalia plugins maintained by the core Noctalia Team.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/08de700e085c567dad73049af32eccae4ae7130d910544e50d01317f20621b35/noctalia-dev/official-plugins" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

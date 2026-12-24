@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Smali Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Smali on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:11:55 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>AhMyth/AhMyth-Android-RAT</title>
+      <link>https://github.com/AhMyth/AhMyth-Android-RAT</link>
+      <description>&lt;p&gt;Android Remote Administration Tool&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3e6abb8063e1d71c62ba97baf79fc9dee106cee3ae15440e5e20b2c69418ea94/AhMyth/AhMyth-Android-RAT" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vtosters/lite</title>
+      <link>https://github.com/vtosters/lite</link>
+      <description>&lt;p&gt;Модифицированный клиент VK&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a161c0e20133a3bf4c7503ef32262f571d4cfc292f721e871f0d410f83bdd110/vtosters/lite" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

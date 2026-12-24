@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub MDX Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of MDX on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:06:45 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>f/prompts.chat</title>
+      <link>https://github.com/f/prompts.chat</link>
+      <description>&lt;p&gt;f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://prompts.chat&quot;&gt;https://prompts.chat&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/574523116/180670d2-e408-47d6-85e0-a32067e89b57" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>huggingface/agents-course</title>
+      <link>https://github.com/huggingface/agents-course</link>
+      <description>&lt;p&gt;This repository contains the Hugging Face Agents Course.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4309592afc19c187f8b961e26d33b778125d448359e613a0433538e5ea658693/huggingface/agents-course" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cloudflare/cloudflare-docs</title>
+      <link>https://github.com/cloudflare/cloudflare-docs</link>
+      <description>&lt;p&gt;Cloudflare’s documentation&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://developers.cloudflare.com&quot;&gt;https://developers.cloudflare.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/26314effe52159b6ce25cb014e32bb95aec75d32167ab4e8d264f95ba81d6e3a/cloudflare/cloudflare-docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>react/react-native-website</title>
+      <link>https://github.com/react/react-native-website</link>
+      <description>&lt;p&gt;The React Native website and docs&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://reactnative.dev&quot;&gt;https://reactnative.dev&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/54f717d378d7cde75c481489a7e75a9aee623551018beb1bac7dfefd9b7d7458/react/react-native-website" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>langchain-ai/docs</title>
+      <link>https://github.com/langchain-ai/docs</link>
+      <description>&lt;p&gt;Unified LangChain documentation.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.langchain.com&quot;&gt;https://docs.langchain.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/984376616/7ee1d8a6-7fcf-43d3-8a08-15c27bb21f38" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>huggingface/course</title>
+      <link>https://github.com/huggingface/course</link>
+      <description>&lt;p&gt;The Hugging Face course on Transformers&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://huggingface.co/course&quot;&gt;https://huggingface.co/course&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c3103281e962443460a5bf348861031bed8a58a0202a87321e39b9ab21c940a2/huggingface/course" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>adongwanai/AgentGuide</title>
+      <link>https://github.com/adongwanai/AgentGuide</link>
+      <description>&lt;p&gt;AI Agent 开发指南 | Agent Harness | 上下文工程 | 高级 RAG | MCP | Agentic RL 强化学习 | LangGraph 实战 | 1.2 万+ 大模型面试题 | 算法岗 / 开发岗求职 | 转行大模型&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://adongwanai.github.io/AgentGuide/&quot;&gt;https://adongwanai.github.io/AgentGuide/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6402492b4bc40b9d02e64d79eec0430a84a06686c11909260dbccc1515626024/adongwanai/AgentGuide" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>langfuse/langfuse-docs</title>
+      <link>https://github.com/langfuse/langfuse-docs</link>
+      <description>&lt;p&gt;🪢 Open source agent evals &amp; observability: Trace, evaluate, and improve LLM applications with one open platform.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://langfuse.com/docs&quot;&gt;https://langfuse.com/docs&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/643978507/8e09e55b-b6d1-4f53-b66b-04913336b9d8" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>magicuidesign/magicui</title>
+      <link>https://github.com/magicuidesign/magicui</link>
+      <description>&lt;p&gt;UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://magicui.design&quot;&gt;https://magicui.design&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1dc44290ab737be1a263e7aeb3613ae7862ec0f5e0aa4f232ea85442033b0ee7/magicuidesign/magicui" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>esphome/esphome.io</title>
+      <link>https://github.com/esphome/esphome.io</link>
+      <description>&lt;p&gt;Source for esphome.io documentation files.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://esphome.io/&quot;&gt;https://esphome.io/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/133223461/496a7a00-81fb-11e9-9ccf-f2ede545c14f" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>expressjs/expressjs.com</title>
+      <link>https://github.com/expressjs/expressjs.com</link>
+      <description>&lt;p&gt;The Express.js Website&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://expressjs.com/&quot;&gt;https://expressjs.com/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/341fc4e9c4e7b095cbe35ea7d02c44aa31d140ffa5d93e9a75fa15190a8a53c1/expressjs/expressjs.com" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>kufu/smarthr-design-system</title>
+      <link>https://github.com/kufu/smarthr-design-system</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7059c663bd2c5a9faa070a79a6794ced8b03ffcb00facb4da06f8f454b619f61/kufu/smarthr-design-system" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>thedaviddias/Front-End-Checklist</title>
+      <link>https://github.com/thedaviddias/Front-End-Checklist</link>
+      <description>&lt;p&gt;🗂 The essential checklist for modern web development, for humans and AI agents&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://frontendchecklist.io&quot;&gt;https://frontendchecklist.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/107111421/4435fa1a-41a1-443a-baf7-e79560bf82df" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>firecrawl/firecrawl-docs</title>
+      <link>https://github.com/firecrawl/firecrawl-docs</link>
+      <description>&lt;p&gt;Documentation for Firecrawl.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.firecrawl.dev&quot;&gt;https://docs.firecrawl.dev&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3377a17369a513d9696446dc44ceb814a730a2b5765f2b98c187a1ba9d4b97ec/firecrawl/firecrawl-docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>OpenHands/docs</title>
+      <link>https://github.com/OpenHands/docs</link>
+      <description>&lt;p&gt;Aggregated documentations across multiple repos, including OpenHands, agent-sdk, etc.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7211ffdca535e49981a83dff5502e2a3725a472340e37f0a6a534adfe7c9cbf5/OpenHands/docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>openui/open-ui</title>
+      <link>https://github.com/openui/open-ui</link>
+      <description>&lt;p&gt;Maintain an open standard for UI and promote its adherence and adoption.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://open-ui.org&quot;&gt;https://open-ui.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6513d8f762e33bd810c054c5e50ed4d2d0d4668a0e516649563b9263e9ddcf5a/openui/open-ui" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>helm/helm-www</title>
+      <link>https://github.com/helm/helm-www</link>
+      <description>&lt;p&gt;The Helm website for docs, blog and project info.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://helm.sh&quot;&gt;https://helm.sh&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/44639036/7608f780-c4b3-11e9-8f1b-89e385c2347a" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>hashicorp/web-unified-docs</title>
+      <link>https://github.com/hashicorp/web-unified-docs</link>
+      <description>&lt;p&gt;Hashicorp Unified Docs&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://web-unified-docs-hashicorp.vercel.app&quot;&gt;https://web-unified-docs-hashicorp.vercel.app&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/38a8548deb4d48439e838269fa86d1e85839c8b1c1db6f477cb2f6e99faae7b5/hashicorp/web-unified-docs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>kserve/website</title>
+      <link>https://github.com/kserve/website</link>
+      <description>&lt;p&gt;User documentation for KServe.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://kserve.github.io/website/&quot;&gt;https://kserve.github.io/website/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/135b21dc4440a0f10a494c7e1e6aaf1e5afb54b1c645be3ab52bdf68d80e569b/kserve/website" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Pannoniae/rex</title>
+      <link>https://github.com/Pannoniae/rex</link>
+      <description>&lt;p&gt;Repository for REX/M2EX for Rome: Total War and Medieval II: Total War.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b51ef21a1ad571df8a2e157e63d68d1ad94b834fd7c4173cd6d3848f0b3226ca/Pannoniae/rex" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>langgenius/dify-docs</title>
+      <link>https://github.com/langgenius/dify-docs</link>
+      <description>&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.dify.ai&quot;&gt;https://docs.dify.ai&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/904bd9d54636a32b56d951c87939092fa7770c54a6b3f949f51cf449cbac8271/langgenius/dify-docs" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

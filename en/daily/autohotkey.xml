@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub AutoHotkey Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of AutoHotkey on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 06:57:18 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>umageddon/namDHC</title>
+      <link>https://github.com/umageddon/namDHC</link>
+      <description>&lt;p&gt;Windows frontend for CHDMAN - written in Autohotkey&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/227aaf30facc4e33e425e61c075acba0595536be4547d497a06a40d79a43a3fb/umageddon/namDHC" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Lean Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Lean on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:05:00 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>leanprover-community/mathlib4</title>
+      <link>https://github.com/leanprover-community/mathlib4</link>
+      <description>&lt;p&gt;The math library of Lean 4&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://leanprover-community.github.io/mathlib4_docs&quot;&gt;https://leanprover-community.github.io/mathlib4_docs&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a9f715e0e031ee14303545ae28c1955eace5125a69abea7bb8a30d7b637007d8/leanprover-community/mathlib4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover/lean4</title>
+      <link>https://github.com/leanprover/lean4</link>
+      <description>&lt;p&gt;Lean 4 programming language and theorem prover&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://lean-lang.org&quot;&gt;https://lean-lang.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/111767361ea6620ee5d29f758c135b3dbc70f0a91741510f7afd0399a95b944c/leanprover/lean4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/mathlib3</title>
+      <link>https://github.com/leanprover-community/mathlib3</link>
+      <description>&lt;p&gt;Lean 3&#39;s obsolete mathematical components library: please use mathlib4&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://leanprover-community.github.io/lean3&quot;&gt;https://leanprover-community.github.io/lean3&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4de7d9b1f623c64837c55caf3ec9c07aca3820a9cab70e26bfae0258219d2bc4/leanprover-community/mathlib3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cslib-community/cslib-frontier</title>
+      <link>https://github.com/cslib-community/cslib-frontier</link>
+      <description>&lt;p&gt;A frontier formalization of all of theoretical computer science built atop CSLib.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.cslib.io/cslib-frontier/&quot;&gt;https://www.cslib.io/cslib-frontier/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/cfbd9103fa7361c888e586e58d0af4dcdbee14cea4826b269bd9870186d58790/cslib-community/cslib-frontier" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover/lean-kernel-arena</title>
+      <link>https://github.com/leanprover/lean-kernel-arena</link>
+      <description>&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://arena.lean-lang.org/&quot;&gt;https://arena.lean-lang.org/&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5c4408a86941c2b7ab5030b4629cba710c32cb18274f6f235791f80a542ea579/leanprover/lean-kernel-arena" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pyca/verified-garbage</title>
+      <link>https://github.com/pyca/verified-garbage</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/77742e4aa655512b6140e3f5101b829d76d6c6f720a36aef73d6f49fa058878e/pyca/verified-garbage" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Th0rgal/orb</title>
+      <link>https://github.com/Th0rgal/orb</link>
+      <description>&lt;p&gt;All your AI providers, machines, and agent harnesses in one place. Free &amp; native&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://orb.thomas.md&quot;&gt;https://orb.thomas.md&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c26900c14c593211a15c5e8833919e22fe20105579070e5cca9a7e12255b470f/Th0rgal/orb" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanEthereum/leanVM</title>
+      <link>https://github.com/leanEthereum/leanVM</link>
+      <description>&lt;p&gt;Minimal zkVM for Ethereum.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://leanvm.org&quot;&gt;https://leanvm.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f589ece854d2c6c36adb13b3fb332eae505bfeb20075b861e0e5aaf7202fb88e/leanEthereum/leanVM" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover/cslib</title>
+      <link>https://github.com/leanprover/cslib</link>
+      <description>&lt;p&gt;The Lean Computer Science Library (CSLib)&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.cslib.io/&quot;&gt;https://www.cslib.io/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7ef31c941e944eff08faf715519a25038c909c6733b2c26070179b040f90876f/leanprover/cslib" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>mit-pdos/perennial</title>
+      <link>https://github.com/mit-pdos/perennial</link>
+      <description>&lt;p&gt;Verifying concurrent storage and distributed systems&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f56f9ae07dc4125b70b4549686f5bb7de1d6dd1ad558b1124e690fc2edd6b9d2/mit-pdos/perennial" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

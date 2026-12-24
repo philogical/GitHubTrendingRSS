@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub SCSS Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of SCSS on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:11:07 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>catppuccin/discord</title>
+      <link>https://github.com/catppuccin/discord</link>
+      <description>&lt;p&gt;🎮 Soothing pastel theme for Discord&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/40e623281577b7734da76b36bc85e6300932f268fcfc5ce264682897595fea00/catppuccin/discord" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

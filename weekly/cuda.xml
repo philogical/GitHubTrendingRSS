@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Cuda Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Cuda on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 06:59:27 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>NVIDIA/cuvs</title>
+      <link>https://github.com/NVIDIA/cuvs</link>
+      <description>&lt;p&gt;cuVS - a library for vector search and clustering on the GPU&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.nvidia.com/cuvs/&quot;&gt;https://docs.nvidia.com/cuvs/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/10dca4c6b1d974fd47f4337696ddce5de4cecfe049ecf660daedbe13082a0f16/NVIDIA/cuvs" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>deepseek-ai/DeepEP</title>
+      <link>https://github.com/deepseek-ai/DeepEP</link>
+      <description>&lt;p&gt;DeepEP: an efficient expert-parallel communication library&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f02c80d5b70921e0eb2d0bb857456ee4998c3b97ad63cf8e227a74e3900c5999/deepseek-ai/DeepEP" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>bpx03/QEngine</title>
+      <link>https://github.com/bpx03/QEngine</link>
+      <description>&lt;p&gt;Fast open-source (MIT) LLM engine in C++/CUDA for NVIDIA RTX 3000/4000/5000 cards, on Linux and Windows (simple installer with a local chat). Seven models, one OpenAI/Anthropic-compatible server: Qwen4-35B-A3B, Qwen3.8-Flash-Next, Qwen3.8-27B, DeepSeek-V4.1-Flash, GLM-5.3-Flash, gpt-oss-120B, Inkling-2-Mini. Up to 1M context.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1429373527/099ac3cb-352c-49cd-9345-40527263321e" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>flashinfer-ai/flashinfer</title>
+      <link>https://github.com/flashinfer-ai/flashinfer</link>
+      <description>&lt;p&gt;FlashInfer: Kernel Library for LLM Serving&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://flashinfer.ai&quot;&gt;https://flashinfer.ai&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2b85e15c8f13ba34af3ab94711621460ef4cf883d17b25e6f1d4765ea3913b37/flashinfer-ai/flashinfer" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NVIDIA/cuopt</title>
+      <link>https://github.com/NVIDIA/cuopt</link>
+      <description>&lt;p&gt;GPU accelerated decision optimization&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.nvidia.com/cuopt/user-guide/latest/introduction.html&quot;&gt;https://docs.nvidia.com/cuopt/user-guide/latest/introduction.html&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4076fc5395b5dac8f842eb8300f1c570720967829fe90e8ec4f702b78fb2809b/NVIDIA/cuopt" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>karpathy/llm.c</title>
+      <link>https://github.com/karpathy/llm.c</link>
+      <description>&lt;p&gt;LLM training in simple, raw C/CUDA&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/02bfdf974b6aadaad56ded04ed0d8609c61705a089d915f69a5389327ad50e23/karpathy/llm.c" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NVIDIA/cudf-spark-jni</title>
+      <link>https://github.com/NVIDIA/cudf-spark-jni</link>
+      <description>&lt;p&gt;NVIDIA cuDF plugin JNI For Apache Spark&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/cb444732f3c6091227c893da0941a46277a2afe403cad21a40dd8078d2dc907f/NVIDIA/cudf-spark-jni" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NVIDIA/raft</title>
+      <link>https://github.com/NVIDIA/raft</link>
+      <description>&lt;p&gt;RAFT contains fundamental widely-used algorithms and primitives for machine learning and information retrieval. The algorithms are CUDA-accelerated and form building blocks for more easily writing high performance applications.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.nvidia.com/raft/&quot;&gt;https://docs.nvidia.com/raft/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b8d846914fcfdffc227205adb1906d310ed7305c8b64e9196f93d180fe853d99/NVIDIA/raft" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>thu-ml/SageAttention</title>
+      <link>https://github.com/thu-ml/SageAttention</link>
+      <description>&lt;p&gt;[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics across language, image, and video models.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://arxiv.org/abs/2410.02367&quot;&gt;https://arxiv.org/abs/2410.02367&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4ef43b4deb67128283448d2d9879faefb06ce48331b1f19f1d4b89491be95c4d/thu-ml/SageAttention" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>deepseek-ai/DeepGEMM</title>
+      <link>https://github.com/deepseek-ai/DeepGEMM</link>
+      <description>&lt;p&gt;DeepGEMM: clean and efficient BLAS kernel library on GPU&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/244ae85578feb56b2ed4a10358f344d3daf8a285b07a3e1e2d2e4bcbf78e1922/deepseek-ai/DeepGEMM" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>mirage-project/mirage</title>
+      <link>https://github.com/mirage-project/mirage</link>
+      <description>&lt;p&gt;Mirage Persistent Kernel: Compiling LLMs into a MegaKernel&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://mirage-project.readthedocs.io/&quot;&gt;https://mirage-project.readthedocs.io/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/92411500456331879a2faf7a9498c2ee8cfad04570bbe162b08d9a399061ae00/mirage-project/mirage" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

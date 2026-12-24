@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub R Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of R on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:10:09 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Rdatatable/data.table</title>
+      <link>https://github.com/Rdatatable/data.table</link>
+      <description>&lt;p&gt;R&#39;s data.table package extends data.frame:&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://r-datatable.com&quot;&gt;http://r-datatable.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;data.table &lt;a href=&quot;https://r-datatable.com&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/Rdatatable/data.table/master/.graphics/logo.png&quot; align=&quot;right&quot; height=&quot;140&quot; /&gt;&lt;/a&gt;&lt;/h1&gt; 
+&lt;!-- badges: start --&gt; 
+&lt;p&gt;&lt;a href=&quot;https://cran.r-project.org/web/checks/check_results_data.table.html&quot;&gt;&lt;img src=&quot;https://badges.cranchecks.info/flavor/release/data.table.svg?sanitize=true&quot; alt=&quot;CRAN status&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/Rdatatable/data.table/actions&quot;&gt;&lt;img src=&quot;https://github.com/Rdatatable/data.table/actions/workflows/R-CMD-check.yaml/badge.svg?branch=master&quot; alt=&quot;R-CMD-check&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://app.codecov.io/github/Rdatatable/data.table?branch=master&quot;&gt;&lt;img src=&quot;https://codecov.io/github/Rdatatable/data.table/coverage.svg?branch=master&quot; alt=&quot;Codecov test coverage&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://rdatatable.gitlab.io/data.table/web/checks/check_results_data.table.html&quot;&gt;&lt;img src=&quot;https://gitlab.com/Rdatatable/data.table/badges/master/pipeline.svg?sanitize=true&quot; alt=&quot;GitLab CI build status&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/r-hub/cranlogs.app&quot;&gt;&lt;img src=&quot;https://cranlogs.r-pkg.org/badges/data.table&quot; alt=&quot;downloads&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://gitlab.com/jangorecki/rdeps&quot;&gt;&lt;img src=&quot;https://jangorecki.gitlab.io/rdeps/data.table/CRAN_usage.svg?sanitize=true&quot; alt=&quot;CRAN usage&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://gitlab.com/jangorecki/rdeps&quot;&gt;&lt;img src=&quot;https://jangorecki.gitlab.io/rdeps/data.table/BioC_usage.svg?sanitize=true&quot; alt=&quot;BioC usage&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://gitlab.com/jangorecki/rdeps&quot;&gt;&lt;img src=&quot;https://jangorecki.gitlab.io/rdeps/data.table/indirect_usage.svg?sanitize=true&quot; alt=&quot;indirect usage&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://numfocus.org&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/powered%20by-NumFOCUS-orange.svg?style=flat&amp;amp;colorA=E1523D&amp;amp;colorB=007D8A&quot; alt=&quot;Powered by NumFOCUS&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;!-- badges: end --&gt; 
+&lt;p&gt;&lt;code&gt;data.table&lt;/code&gt; provides a high-performance version of &lt;a href=&quot;https://www.r-project.org/about.html&quot;&gt;base R&lt;/a&gt;&#39;s &lt;code&gt;data.frame&lt;/code&gt; with syntax and feature enhancements for ease of use, convenience and programming speed.&lt;/p&gt; 
+&lt;p&gt;The &lt;code&gt;data.table&lt;/code&gt; project uses a &lt;a href=&quot;https://rdatatable.gitlab.io/data.table/GOVERNANCE.html&quot;&gt;custom governance agreement&lt;/a&gt; and is fiscally sponsored by &lt;a href=&quot;https://numfocus.org/&quot;&gt;NumFOCUS&lt;/a&gt;. Consider making a &lt;a href=&quot;https://numfocus.org/project/data-table&quot;&gt;tax-deductible donation&lt;/a&gt; to help the project pay for developer time, professional services, travel, workshops, and a variety of other needs.&lt;/p&gt; 
+&lt;div align=&quot;center&quot;&gt; 
+ &lt;a href=&quot;https://numfocus.org/project/data-table&quot;&gt; &lt;img width=&quot;25%&quot; src=&quot;https://raw.githubusercontent.com/numfocus/templates/master/images/numfocus-logo.png&quot; align=&quot;center&quot; /&gt; &lt;/a&gt; 
+&lt;/div&gt; 
+&lt;br /&gt; 
+&lt;h2&gt;Why &lt;code&gt;data.table&lt;/code&gt;?&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;concise syntax: fast to type, fast to read&lt;/li&gt; 
+ &lt;li&gt;fast speed&lt;/li&gt; 
+ &lt;li&gt;memory efficient&lt;/li&gt; 
+ &lt;li&gt;careful API lifecycle management&lt;/li&gt; 
+ &lt;li&gt;community&lt;/li&gt; 
+ &lt;li&gt;feature rich&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Features&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;fast and friendly delimited &lt;strong&gt;file reader&lt;/strong&gt;: &lt;strong&gt;&lt;a href=&quot;https://rdatatable.gitlab.io/data.table/reference/fread.html&quot;&gt;&lt;code&gt;?fread&lt;/code&gt;&lt;/a&gt;&lt;/strong&gt;, see also &lt;a href=&quot;https://github.com/Rdatatable/data.table/wiki/Convenience-features-of-fread&quot;&gt;convenience features for &lt;em&gt;small&lt;/em&gt; data&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;fast and feature rich delimited &lt;strong&gt;file writer&lt;/strong&gt;: &lt;strong&gt;&lt;a href=&quot;https://rdatatable.gitlab.io/data.table/reference/fwrite.html&quot;&gt;&lt;code&gt;?fwrite&lt;/code&gt;&lt;/a&gt;&lt;/strong&gt;&lt;/li&gt; 
+ &lt;li&gt;low-level &lt;strong&gt;parallelism&lt;/strong&gt;: many common operations are internally parallelized to use multiple CPU threads&lt;/li&gt; 
+ &lt;li&gt;fast and scalable aggregations; e.g. 100GB in RAM (see &lt;a href=&quot;https://duckdblabs.github.io/db-benchmark/&quot;&gt;benchmarks&lt;/a&gt; on up to &lt;strong&gt;two billion rows&lt;/strong&gt;)&lt;/li&gt; 
+ &lt;li&gt;fast and feature rich joins: &lt;strong&gt;ordered joins&lt;/strong&gt; (e.g. rolling forwards, backwards, nearest and limited staleness), &lt;strong&gt;&lt;a href=&quot;https://github.com/Rdatatable/data.table/wiki/talks/EARL2014_OverlapRangeJoin_Arun.pdf&quot;&gt;overlapping range joins&lt;/a&gt;&lt;/strong&gt; (similar to &lt;code&gt;IRanges::findOverlaps&lt;/code&gt;), &lt;strong&gt;&lt;a href=&quot;https://github.com/Rdatatable/data.table/wiki/talks/ArunSrinivasanUseR2016.pdf&quot;&gt;non-equi joins&lt;/a&gt;&lt;/strong&gt; (i.e. joins using operators &lt;code&gt;&amp;gt;, &amp;gt;=, &amp;lt;, &amp;lt;=&lt;/code&gt;), &lt;strong&gt;aggregate on join&lt;/strong&gt; (&lt;code&gt;by=.EACHI&lt;/code&gt;), &lt;strong&gt;update on join&lt;/strong&gt;&lt;/li&gt; 
+ &lt;li&gt;fast add/update/delete columns &lt;strong&gt;by reference&lt;/strong&gt; by group using no copies at all&lt;/li&gt; 
+ &lt;li&gt;fast and feature rich &lt;strong&gt;reshaping&lt;/strong&gt; data: &lt;strong&gt;&lt;a href=&quot;https://rdatatable.gitlab.io/data.table/reference/dcast.data.table.html&quot;&gt;&lt;code&gt;?dcast&lt;/code&gt;&lt;/a&gt;&lt;/strong&gt; (&lt;em&gt;pivot/wider/spread&lt;/em&gt;) and &lt;strong&gt;&lt;a href=&quot;https://rdatatable.gitlab.io/data.table/reference/melt.data.table.html&quot;&gt;&lt;code&gt;?melt&lt;/code&gt;&lt;/a&gt;&lt;/strong&gt; (&lt;em&gt;unpivot/longer/gather&lt;/em&gt;)&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;any R function from any R package&lt;/strong&gt; can be used in queries not just the subset of functions made available by a database backend, also columns of type &lt;code&gt;list&lt;/code&gt; are supported&lt;/li&gt; 
+ &lt;li&gt;has &lt;strong&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/Dependency_hell&quot;&gt;no dependencies&lt;/a&gt;&lt;/strong&gt; at all other than base R itself, for simpler production/maintenance&lt;/li&gt; 
+ &lt;li&gt;the R dependency is &lt;strong&gt;as old as possible for as long as possible&lt;/strong&gt;, currently R 3.5.0 (2018), and we continuously test against that version&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Installation&lt;/h2&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-r&quot;&gt;install.packages(&quot;data.table&quot;)
+
+# latest development version (only if newer available)
+data.table::update_dev_pkg()
+
+# latest development version (force install)
+install.packages(&quot;data.table&quot;, repos=&quot;https://rdatatable.gitlab.io/data.table&quot;)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;See &lt;a href=&quot;https://github.com/Rdatatable/data.table/wiki/Installation&quot;&gt;the Installation wiki&lt;/a&gt; for more details.&lt;/p&gt; 
+&lt;h2&gt;Usage&lt;/h2&gt; 
+&lt;p&gt;Use &lt;code&gt;data.table&lt;/code&gt; subset &lt;code&gt;[&lt;/code&gt; operator the same way you would use &lt;code&gt;data.frame&lt;/code&gt; one, but...&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;no need to prefix each column with &lt;code&gt;DT$&lt;/code&gt; (like &lt;code&gt;subset()&lt;/code&gt; and &lt;code&gt;with()&lt;/code&gt; but built-in)&lt;/li&gt; 
+ &lt;li&gt;any R expression using any package is allowed in &lt;code&gt;j&lt;/code&gt; argument, not just list of columns&lt;/li&gt; 
+ &lt;li&gt;extra argument &lt;code&gt;by&lt;/code&gt; to compute &lt;code&gt;j&lt;/code&gt; expression by group&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-r&quot;&gt;library(data.table)
+DT = as.data.table(iris)
+
+# FROM[WHERE, SELECT, GROUP BY]
+# DT  [i,     j,      by]
+
+DT[Petal.Width &amp;gt; 1.0, mean(Petal.Length), by = Species]
+#      Species       V1
+#1: versicolor 4.362791
+#2:  virginica 5.552000
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Getting started&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://cran.r-project.org/package=data.table/vignettes/datatable-intro.html&quot;&gt;Introduction to data.table&lt;/a&gt; vignette&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/Rdatatable/data.table/wiki/Getting-started&quot;&gt;Getting started&lt;/a&gt; wiki page&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://rdatatable.gitlab.io/data.table/reference/data.table.html#examples&quot;&gt;Examples&lt;/a&gt; produced by &lt;code&gt;example(data.table)&lt;/code&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Cheatsheets&lt;/h3&gt; 
+&lt;p&gt;&lt;a href=&quot;https://raw.githubusercontent.com/rstudio/cheatsheets/master/datatable.pdf&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/rstudio/cheatsheets/master/pngs/datatable.png&quot; width=&quot;615&quot; height=&quot;242&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;Community&lt;/h2&gt; 
+&lt;p&gt;&lt;code&gt;data.table&lt;/code&gt; is widely used by the R community. It is being directly used by hundreds of CRAN and Bioconductor packages, and indirectly by thousands. It is one of the &lt;a href=&quot;https://medium.datadriveninvestor.com/most-starred-and-forked-github-repos-for-r-in-data-science-fb87a54d2a6a&quot;&gt;top most starred&lt;/a&gt; R packages on GitHub, and was highly rated by the &lt;a href=&quot;http://depsy.org/package/r/data.table&quot;&gt;Depsy project&lt;/a&gt;. If you need help, the &lt;code&gt;data.table&lt;/code&gt; community is active on &lt;a href=&quot;https://stackoverflow.com/questions/tagged/data.table&quot;&gt;StackOverflow&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;A list of packages that significantly support, extend, or make use of &lt;code&gt;data.table&lt;/code&gt; can be found in the &lt;a href=&quot;https://github.com/Rdatatable/data.table/raw/master/Seal_of_Approval.md&quot;&gt;Seal of Approval&lt;/a&gt; document.&lt;/p&gt; 
+&lt;h3&gt;Stay up-to-date&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;click the &lt;strong&gt;Watch&lt;/strong&gt; button at the top and right of GitHub project page&lt;/li&gt; 
+ &lt;li&gt;read &lt;a href=&quot;https://github.com/Rdatatable/data.table/raw/master/NEWS.md&quot;&gt;NEWS file&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;follow &lt;a href=&quot;https://x.com/hashtag/rdatatable&quot;&gt;#rdatatable&lt;/a&gt; and the &lt;a href=&quot;https://x.com/r_data_table&quot;&gt;r_data_table&lt;/a&gt; account on X/Twitter&lt;/li&gt; 
+ &lt;li&gt;follow &lt;a href=&quot;https://fosstodon.org/tags/rdatatable&quot;&gt;#rdatatable&lt;/a&gt; and the &lt;a href=&quot;https://fosstodon.org/@r_data_table&quot;&gt;r_data_table account&lt;/a&gt; on fosstodon&lt;/li&gt; 
+ &lt;li&gt;follow the &lt;a href=&quot;https://www.linkedin.com/company/data-table-community&quot;&gt;data.table community page&lt;/a&gt; on LinkedIn&lt;/li&gt; 
+ &lt;li&gt;watch recent &lt;a href=&quot;https://github.com/Rdatatable/data.table/wiki/Presentations&quot;&gt;Presentations&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;read recent &lt;a href=&quot;https://github.com/Rdatatable/data.table/wiki/Articles&quot;&gt;Articles&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;read posts on &lt;a href=&quot;https://rdatatable-community.github.io/The-Raft/&quot;&gt;The Raft&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Contributing&lt;/h3&gt; 
+&lt;p&gt;Guidelines for filing issues / pull requests: &lt;a href=&quot;https://github.com/Rdatatable/data.table/raw/master/.github/CONTRIBUTING.md&quot;&gt;Contribution Guidelines&lt;/a&gt;.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2d21f0218eaf990402197eb776df4f109949547b361fef7dcfe94891c0e76b54/Rdatatable/data.table" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>rdpeng/ProgrammingAssignment2</title>
+      <link>https://github.com/rdpeng/ProgrammingAssignment2</link>
+      <description>&lt;p&gt;Repository for Programming Assignment 2 for R Programming on Coursera&lt;/p&gt;&lt;hr&gt;&lt;h3&gt;Introduction&lt;/h3&gt; 
+&lt;p&gt;This second programming assignment will require you to write an R function that is able to cache potentially time-consuming computations. For example, taking the mean of a numeric vector is typically a fast operation. However, for a very long vector, it may take too long to compute the mean, especially if it has to be computed repeatedly (e.g. in a loop). If the contents of a vector are not changing, it may make sense to cache the value of the mean so that when we need it again, it can be looked up in the cache rather than recomputed. In this Programming Assignment you will take advantage of the scoping rules of the R language and how they can be manipulated to preserve state inside of an R object.&lt;/p&gt; 
+&lt;h3&gt;Example: Caching the Mean of a Vector&lt;/h3&gt; 
+&lt;p&gt;In this example we introduce the &lt;code&gt;&amp;lt;&amp;lt;-&lt;/code&gt; operator which can be used to assign a value to an object in an environment that is different from the current environment. Below are two functions that are used to create a special object that stores a numeric vector and caches its mean.&lt;/p&gt; 
+&lt;p&gt;The first function, &lt;code&gt;makeVector&lt;/code&gt; creates a special &quot;vector&quot;, which is really a list containing a function to&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;set the value of the vector&lt;/li&gt; 
+ &lt;li&gt;get the value of the vector&lt;/li&gt; 
+ &lt;li&gt;set the value of the mean&lt;/li&gt; 
+ &lt;li&gt;get the value of the mean&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;!-- --&gt; 
+&lt;pre&gt;&lt;code&gt;makeVector &amp;lt;- function(x = numeric()) {
+        m &amp;lt;- NULL
+        set &amp;lt;- function(y) {
+                x &amp;lt;&amp;lt;- y
+                m &amp;lt;&amp;lt;- NULL
+        }
+        get &amp;lt;- function() x
+        setmean &amp;lt;- function(mean) m &amp;lt;&amp;lt;- mean
+        getmean &amp;lt;- function() m
+        list(set = set, get = get,
+             setmean = setmean,
+             getmean = getmean)
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;The following function calculates the mean of the special &quot;vector&quot; created with the above function. However, it first checks to see if the mean has already been calculated. If so, it &lt;code&gt;get&lt;/code&gt;s the mean from the cache and skips the computation. Otherwise, it calculates the mean of the data and sets the value of the mean in the cache via the &lt;code&gt;setmean&lt;/code&gt; function.&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;cachemean &amp;lt;- function(x, ...) {
+        m &amp;lt;- x$getmean()
+        if(!is.null(m)) {
+                message(&quot;getting cached data&quot;)
+                return(m)
+        }
+        data &amp;lt;- x$get()
+        m &amp;lt;- mean(data, ...)
+        x$setmean(m)
+        m
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Assignment: Caching the Inverse of a Matrix&lt;/h3&gt; 
+&lt;p&gt;Matrix inversion is usually a costly computation and there may be some benefit to caching the inverse of a matrix rather than computing it repeatedly (there are also alternatives to matrix inversion that we will not discuss here). Your assignment is to write a pair of functions that cache the inverse of a matrix.&lt;/p&gt; 
+&lt;p&gt;Write the following functions:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;&lt;code&gt;makeCacheMatrix&lt;/code&gt;: This function creates a special &quot;matrix&quot; object that can cache its inverse.&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;cacheSolve&lt;/code&gt;: This function computes the inverse of the special &quot;matrix&quot; returned by &lt;code&gt;makeCacheMatrix&lt;/code&gt; above. If the inverse has already been calculated (and the matrix has not changed), then &lt;code&gt;cacheSolve&lt;/code&gt; should retrieve the inverse from the cache.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;Computing the inverse of a square matrix can be done with the &lt;code&gt;solve&lt;/code&gt; function in R. For example, if &lt;code&gt;X&lt;/code&gt; is a square invertible matrix, then &lt;code&gt;solve(X)&lt;/code&gt; returns its inverse.&lt;/p&gt; 
+&lt;p&gt;For this assignment, assume that the matrix supplied is always invertible.&lt;/p&gt; 
+&lt;p&gt;In order to complete this assignment, you must do the following:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Fork the GitHub repository containing the stub R files at &lt;a href=&quot;https://github.com/rdpeng/ProgrammingAssignment2&quot;&gt;https://github.com/rdpeng/ProgrammingAssignment2&lt;/a&gt; to create a copy under your own account.&lt;/li&gt; 
+ &lt;li&gt;Clone your forked GitHub repository to your computer so that you can edit the files locally on your own machine.&lt;/li&gt; 
+ &lt;li&gt;Edit the R file contained in the git repository and place your solution in that file (please do not rename the file).&lt;/li&gt; 
+ &lt;li&gt;Commit your completed R file into YOUR git repository and push your git branch to the GitHub repository under your account.&lt;/li&gt; 
+ &lt;li&gt;Submit to Coursera the URL to your GitHub repository that contains the completed R code for the assignment.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h3&gt;Grading&lt;/h3&gt; 
+&lt;p&gt;This assignment will be graded via peer assessment.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/21ee83772023f25465d0036da6dd3a8e523d297a2197d1e49dc1339337e7ca5e/rdpeng/ProgrammingAssignment2" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>PecanProject/pecan</title>
+      <link>https://github.com/PecanProject/pecan</link>
+      <description>&lt;p&gt;The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.pecanproject.org&quot;&gt;https://www.pecanproject.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;a href=&quot;https://github.com/PecanProject/pecan/actions&quot;&gt;&lt;img src=&quot;https://github.com/PecanProject/pecan/workflows/CI/badge.svg?sanitize=true&quot; alt=&quot;GitHub Actions CI&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://pecanproject.slack.com/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/slack-login-green.svg?sanitize=true&quot; alt=&quot;Slack&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://join.slack.com/t/pecanproject/shared_invite/enQtMzkyODUyMjQyNTgzLWEzOTM1ZjhmYWUxNzYwYzkxMWVlODAyZWQwYjliYzA0MDA0MjE4YmMyOTFhMjYyMjYzN2FjODE4N2Y4YWFhZmQ&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/slack-join_chat-green.svg?sanitize=true&quot; alt=&quot;Slack&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://zenodo.org/badge/latestdoi/4469/PecanProject/pecan&quot;&gt;&lt;img src=&quot;https://zenodo.org/badge/4469/PecanProject/pecan.svg?sanitize=true&quot; alt=&quot;DOI&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;Due to spam we have disabled the automatic signup to slack. To access our slack space, please email &lt;a href=&quot;mailto:kooper@illinois.edu&quot;&gt;kooper@illinois.edu&lt;/a&gt; to get an invite.&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;h2&gt;Our Vision&lt;/h2&gt; 
+&lt;h4&gt;Ecosystem science, policy, and management informed by the best available data and models&lt;/h4&gt; 
+&lt;h2&gt;Our Mission&lt;/h2&gt; 
+&lt;h4&gt;Develop and promote accessible tools for reproducible ecosystem modeling and forecasting&lt;/h4&gt; 
+&lt;h2&gt;What is PEcAn?&lt;/h2&gt; 
+&lt;p&gt;The Predictive Ecosystem Analyzer (PEcAn) (see &lt;a href=&quot;http://pecanproject.org&quot;&gt;pecanproject.org&lt;/a&gt;) is an integrated ecological bioinformatics toolbox (Dietze et al 2013, LeBauer et al, 2013) that consists of: 1) a scientific workflow system to manage the immense amounts of publicly-available environmental data and 2) a Bayesian data assimilation system to synthesize this information within state-of-the-art ecosystems models. This project is motivated by the fact that many of the most pressing questions about global change are not necessarily limited by the need to collect new data as much as by our ability to synthesize existing data. This project seeks to improve this ability by developing a accessibe framework for integrating multiple data sources in a sensible manner.&lt;/p&gt; 
+&lt;p&gt;The PEcAn workflow system allows ecosystem modeling to be more reproducible, automated, and transparent in terms of operations applied to data, and thus ultimately more comprehensible to both peers and the public. It reduces the redundancy of effort among modeling groups, facilitate collaboration, and makes models more accessible the rest of the research community.&lt;/p&gt; 
+&lt;p&gt;PEcAn is not itself an ecosystem model, and it can be used to with a variety of different ecosystem models; integrating a model involves writing a wrapper to convert inputs and outputs to and from the standards used by PEcAn. Currently, PEcAn supports over a dozen ecosystem models, with more being added all the time (see the &lt;em&gt;models&lt;/em&gt; folder for the most up-to-date list)&lt;/p&gt; 
+&lt;h2&gt;Documentation&lt;/h2&gt; 
+&lt;p&gt;PEcAn documentation is available for both the &lt;a href=&quot;https://pecanproject.github.io/pecan-documentation/develop/&quot;&gt;latest stable development&lt;/a&gt; branch and the &lt;a href=&quot;https://pecanproject.github.io/pecan-documentation/latest/&quot;&gt;latest release&lt;/a&gt;. Documentation for &lt;a href=&quot;https://pecanproject.github.io/documentation/&quot;&gt;earlier releases&lt;/a&gt; is also available.&lt;/p&gt; 
+&lt;p&gt;Package-level reference documentation for PEcAn modules is generated using &lt;a href=&quot;https://pkgdown.r-lib.org/&quot;&gt;pkgdown&lt;/a&gt; and can be found &lt;a href=&quot;https://pecanproject.github.io/package-documentation/develop/&quot;&gt;here&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;Getting Started&lt;/h2&gt; 
+&lt;p&gt;See our &lt;a href=&quot;https://pecanproject.github.io/tutorials/&quot;&gt;&quot;Tutorials Page&quot;&lt;/a&gt; that provides self-guided tutorials, links to vignettes, and an overview presentation.&lt;/p&gt; 
+&lt;h3&gt;Notebook-based tutorials&lt;/h3&gt; 
+&lt;p&gt;The &lt;strong&gt;recommended&lt;/strong&gt; way to get started with PEcAn is through the notebook-based tutorials. These provide reproducible, end-to-end examples of PEcAn workflows using rendered &lt;strong&gt;Quarto&lt;/strong&gt; notebooks.&lt;/p&gt; 
+&lt;p&gt;Current tutorials include:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://pecanproject.github.io/pecan-documentation/develop/rendered-demo-notebooks/run_pecan.html&quot;&gt;Running a PEcAn workflow&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://pecanproject.github.io/pecan-documentation/develop/rendered-demo-notebooks/uncertainty.html&quot;&gt;Uncertainty analysis tutorial&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Installation&lt;/h3&gt; 
+&lt;p&gt;Complete instructions on how to install PEcAn can be found in the &lt;a href=&quot;https://pecanproject.github.io/pecan-documentation/develop/pecan-manual-setup.html&quot;&gt;documentation here&lt;/a&gt;. To get PEcAn up and running you can use one of the following methods:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Use &lt;a href=&quot;https://pecanproject.github.io/pecan-documentation/develop/install-docker.html#install-docker&quot;&gt;Docker&lt;/a&gt;. This is recommended, especially for development and production deployment.&lt;/li&gt; 
+ &lt;li&gt;Install all of the PEcAn R packages on your own Linux or MacOS computer or server. This can be done by &lt;a href=&quot;https://pecanproject.github.io/pecan-documentation/develop/r-universe.html&quot;&gt;installing from r-universe&lt;/a&gt;:&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-R&quot;&gt;# Enable repository from pecanproject
+options(repos = c(
+  pecanproject = &#39;https://pecanproject.r-universe.dev&#39;,
+  CRAN = &#39;https://cloud.r-project.org&#39;))
+# Download and install PEcAn.all in R
+install.packages(&#39;PEcAn.all&#39;)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Some functionalities will be limited without also installing the Postgres database (&lt;a href=&quot;https://pecanproject.github.io/pecan-documentation/develop/osinstall.html#install-bety&quot;&gt;BETYdb&lt;/a&gt;), though we are making steady progress toward removing this dependency.&lt;/p&gt; 
+&lt;h3&gt;Website&lt;/h3&gt; 
+&lt;p&gt;Visit our &lt;a href=&quot;https://pecanproject.github.io&quot;&gt;webpage&lt;/a&gt; to keep up with latest news, version, and information about the PEcAn Project&lt;/p&gt; 
+&lt;h4&gt;Web Interface demo (legacy)&lt;/h4&gt; 
+&lt;p&gt;The PEcAn web interface is considered a legacy interface and is &lt;strong&gt;no longer&lt;/strong&gt; the recommended entry point for new users.&lt;/p&gt; 
+&lt;p&gt;Notebook-based tutorials provide reproducible, up-to-date examples of PEcAn workflows and are the recommended starting point for learning and exploration.&lt;/p&gt; 
+&lt;h2&gt;Publications&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;LeBauer, D.S., D. Wang, K. Richter, C. Davidson, and M.C. Dietze (2013). Facilitating feedbacks between field measurements and ecosystem models. Ecological Monographs. &lt;a href=&quot;https://doi.org/10.1890/12-0137.1&quot;&gt;doi:10.1890/12-0137.1&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Wang, D, D.S. LeBauer, and M.C. Dietze (2013). Predicting yields of short-rotation hybrid poplar (Populus spp.) for the contiguous US through model-data synthesis. Ecological Applications &lt;a href=&quot;https://doi.org/10.1890/12-0854.1&quot;&gt;doi:10.1890/12-0854.1&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Dietze, M.C., D.S LeBauer, and R. Kooper (2013). On improving the communication between models and data. Plant, Cell, &amp;amp; Environment &lt;a href=&quot;https://doi.org/10.1111/pce.12043&quot;&gt;doi:10.1111/pce.12043&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Dietze, Michael C., Shawn P. Serbin, Carl Davidson, Ankur R. Desai, Xiaohui Feng, Ryan Kelly, Rob Kooper et al. &quot;A quantitative assessment of a terrestrial biosphere model&#39;s data needs across North American biomes.&quot; Journal of Geophysical Research: Biogeosciences 119, no. 3 (2014): 286-300.&lt;/li&gt; 
+ &lt;li&gt;Viskari, Toni, Brady Hardiman, Ankur R. Desai, and Michael C. Dietze. &quot;Model-data assimilation of multiple phenological observations to constrain and predict leaf area index.&quot; (2015) &lt;a href=&quot;https://doi.org/10.1890/14-0497.1&quot;&gt;doi:10.1890/14-0497.1&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Shiklomanov. A, MC Dietze, T Viskari, PA Townsend, SP Serbin. 2016 &quot;Quantifying the influences of spectral resolution on uncertainty in leaf trait estimates through a Bayesian approach to RTM inversion&quot; Remote Sensing of the Environment 183: 226-238&lt;/li&gt; 
+ &lt;li&gt;LeBauer, David, Rob Kooper, Patrick Mulrooney, Scott Rohde, Dan Wang, Stephen P. Long, and Michael C. Dietze. &quot;BETYdb: a yield, trait, and ecosystem service database applied to second‐generation bioenergy feedstock production.&quot; GCB Bioenergy (2017).&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;A extensive list of publications that apply PEcAn or are informed by our work on &lt;a href=&quot;https://scholar.google.com/citations?hl=en&amp;amp;user=HWhxBY4AAAAJ&quot;&gt;Google Scholar&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Acknowledgements&lt;/h2&gt; 
+&lt;p&gt;The PEcAn project is supported by the National Science Foundation (ABI #1062547, ABI #1458021, DIBBS #1261582, ARC #1023477, EF #1318164, EF #1241894, EF #1241891), NASA Terrestrial Ecosystems, the Energy Biosciences Institute, Department of Energy (ARPA-E awards #DE-AR0000594 and DE-AR0000598), and an Amazon AWS in Education Grant.&lt;/p&gt; 
+&lt;p&gt;Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the National Science Foundation, NASA, or other federal agencies. PEcAn is a collaboration among research groups at the Department of Earth And Environment at Boston University, the Carl Woese Institute for Genomic Biology at the University of Illinois, the Image Spatial Data Analysis group at the National Center for Supercomputing Applications, the Department of Atmospheric &amp;amp; Oceanic Sciences at the University Wisconsin-Madison, and the Terrestrial Ecosystem Science &amp;amp; Technology group at Brookhaven National Lab.&lt;/p&gt; 
+&lt;p&gt;BETYdb is a product of the Energy Biosciences Institute at the University of Illinois at Urbana-Champaign. We gratefully acknowledge the great effort of other researchers who generously made their own data available for further study.&lt;/p&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;University of Illinois/NCSA Open Source License&lt;/p&gt; 
+&lt;p&gt;Copyright (c) 2012, University of Illinois, NCSA. All rights reserved.&lt;/p&gt; 
+&lt;p&gt;PEcAn project &amp;lt;&lt;a href=&quot;http://www.pecanproject.org&quot;&gt;www.pecanproject.org&lt;/a&gt;&amp;gt;&lt;/p&gt; 
+&lt;p&gt;Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal with the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Redistributions of source code must retain the above copyright notice, this list of conditions and the following disclaimers.&lt;/li&gt; 
+ &lt;li&gt;Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following disclaimers in the documentation and/or other materials provided with the distribution.&lt;/li&gt; 
+ &lt;li&gt;Neither the names of University of Illinois, NCSA, nor the names of its contributors may be used to endorse or promote products derived from this Software without specific prior written permission.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON INFRINGEMENT. IN NO EVENT SHALL THE CONTRIBUTORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS WITH THE SOFTWARE.&lt;/p&gt; 
+&lt;h2&gt;Activities&lt;/h2&gt; 
+&lt;p&gt;&lt;img src=&quot;https://repobeats.axiom.co/api/embed/9d39b0af80fbfa979e349a529c05f21bbac9f858.svg?sanitize=true&quot; alt=&quot;Alt&quot; title=&quot;Repobeats analytics image&quot; /&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/6857384/b073df80-8fc3-11ea-94d8-2347738fe722" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>plotly/plotly.R</title>
+      <link>https://github.com/plotly/plotly.R</link>
+      <description>&lt;p&gt;An interactive graphing library for R&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://plotly-r.com&quot;&gt;https://plotly-r.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;img src=&quot;https://raw.githubusercontent.com/plotly/plotly.R/master/man/figures/plotly.png&quot; width=&quot;200&quot; /&gt; 
+&lt;!-- badges: start --&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/plotly/plotly.R/actions&quot;&gt;&lt;img src=&quot;https://github.com/ropensci/plotly/workflows/R-CMD-check/badge.svg?sanitize=true&quot; alt=&quot;R-CMD-check&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://cran.r-project.org/package=plotly&quot;&gt;&lt;img src=&quot;https://www.r-pkg.org/badges/version/plotly&quot; alt=&quot;CRAN Status&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://cranlogs.r-pkg.org/badges/grand-total/plotly&quot;&gt;&lt;img src=&quot;https://cranlogs.r-pkg.org/badges/grand-total/plotly&quot; alt=&quot;CRAN Downloads&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://cranlogs.r-pkg.org/badges/plotly&quot;&gt;&lt;img src=&quot;https://cranlogs.r-pkg.org/badges/plotly&quot; alt=&quot;monthly&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;!-- badges: end --&gt; 
+&lt;p&gt;An R package for creating interactive web graphics via the open source JavaScript graphing library &lt;a href=&quot;https://github.com/plotly/plotly.js&quot;&gt;plotly.js&lt;/a&gt;.&lt;/p&gt; 
+&lt;div align=&quot;center&quot;&gt; 
+ &lt;a href=&quot;https://dash.plotly.com/project-maintenance&quot;&gt; &lt;img src=&quot;https://dash.plotly.com/assets/images/maintained-by-community.png&quot; width=&quot;400px&quot; alt=&quot;Maintained by the Plotly Community&quot; /&gt; &lt;/a&gt; 
+&lt;/div&gt; 
+&lt;h2&gt;Installation&lt;/h2&gt; 
+&lt;p&gt;Install from CRAN:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-r&quot;&gt;install.packages(&quot;plotly&quot;)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Or install the latest development version (on GitHub) via &lt;code&gt;{remotes}&lt;/code&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-r&quot;&gt;remotes::install_github(&quot;plotly/plotly&quot;)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Getting started&lt;/h2&gt; 
+&lt;h3&gt;Web-based ggplot2 graphics&lt;/h3&gt; 
+&lt;p&gt;If you use &lt;a href=&quot;https://github.com/tidyverse/ggplot2&quot;&gt;ggplot2&lt;/a&gt;, &lt;code&gt;ggplotly()&lt;/code&gt; converts your static plots to an interactive web-based version!&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-r&quot;&gt;library(plotly)
+g &amp;lt;- ggplot(faithful, aes(x = eruptions, y = waiting)) +
+  stat_density_2d(aes(fill = ..level..), geom = &quot;polygon&quot;) + 
+  xlim(1, 6) + ylim(40, 100)
+ggplotly(g)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;img src=&quot;https://i.imgur.com/G1rSArP.gif&quot; alt=&quot;https://i.imgur.com/G1rSArP.gifv&quot; /&gt;&lt;/p&gt; 
+&lt;p&gt;By default, &lt;code&gt;ggplotly()&lt;/code&gt; tries to replicate the static ggplot2 version exactly (before any interaction occurs), but sometimes you need greater control over the interactive behavior. The &lt;code&gt;ggplotly()&lt;/code&gt; function itself has some convenient “high-level” arguments, such as &lt;code&gt;dynamicTicks&lt;/code&gt;, which tells plotly.js to dynamically recompute axes, when appropriate. The &lt;code&gt;style()&lt;/code&gt; function also comes in handy for &lt;em&gt;modifying&lt;/em&gt; the underlying trace attributes (e.g. &lt;a href=&quot;https://plotly.com/r/reference/#scatter-hoveron&quot;&gt;hoveron&lt;/a&gt;) used to generate the plot:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-r&quot;&gt;gg &amp;lt;- ggplotly(g, dynamicTicks = &quot;y&quot;)
+style(gg, hoveron = &quot;points&quot;, hoverinfo = &quot;x+y+text&quot;, hoverlabel = list(bgcolor = &quot;white&quot;))
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;img src=&quot;https://imgur.com/qRvLgea.gif&quot; alt=&quot;https://i.imgur.com/qRvLgea.gifv&quot; /&gt;&lt;/p&gt; 
+&lt;p&gt;Moreover, since &lt;code&gt;ggplotly()&lt;/code&gt; returns a plotly object, you can apply essentially any function from the R package on that object. Some useful ones include &lt;code&gt;layout()&lt;/code&gt; (for &lt;a href=&quot;https://plotly-r.com/improving-ggplotly.html#modifying-layout&quot;&gt;customizing the layout&lt;/a&gt;), &lt;code&gt;add_traces()&lt;/code&gt; (and its higher-level &lt;code&gt;add_*()&lt;/code&gt; siblings, for example &lt;code&gt;add_polygons()&lt;/code&gt;, for &lt;a href=&quot;https://plotly-r.com/improving-ggplotly.html#leveraging-statistical-output&quot;&gt;adding new traces/data&lt;/a&gt;), &lt;code&gt;subplot()&lt;/code&gt; (for &lt;a href=&quot;https://plotly-r.com/arranging-views.html#arranging-plotly-objects&quot;&gt;combining multiple plotly objects&lt;/a&gt;), and &lt;code&gt;plotly_json()&lt;/code&gt; (for inspecting the underlying JSON sent to plotly.js).&lt;/p&gt; 
+&lt;p&gt;The &lt;code&gt;ggplotly()&lt;/code&gt; function will also respect some “unofficial” &lt;strong&gt;ggplot2&lt;/strong&gt; aesthetics, namely &lt;code&gt;text&lt;/code&gt; (for &lt;a href=&quot;https://plotly-r.com/controlling-tooltips.html#tooltip-text-ggplotly&quot;&gt;customizing the tooltip&lt;/a&gt;), &lt;code&gt;frame&lt;/code&gt; (for &lt;a href=&quot;https://plotly-r.com/animating-views.html&quot;&gt;creating animations&lt;/a&gt;), and &lt;code&gt;ids&lt;/code&gt; (for ensuring sensible smooth transitions).&lt;/p&gt; 
+&lt;h3&gt;Using plotly without ggplot2&lt;/h3&gt; 
+&lt;p&gt;The &lt;code&gt;plot_ly()&lt;/code&gt; function provides a more direct interface to plotly.js so you can leverage more specialized chart types (e.g., &lt;a href=&quot;https://plotly.com/r/parallel-coordinates-plot/&quot;&gt;parallel coordinates&lt;/a&gt; or &lt;a href=&quot;https://plotly.com/r/maps/&quot;&gt;maps&lt;/a&gt;) or even some visualization that the ggplot2 API won’t ever support (e.g., surface, &lt;a href=&quot;https://plotly.com/r/3d-mesh/&quot;&gt;mesh&lt;/a&gt;, &lt;a href=&quot;https://plotly.com/r/trisurf/&quot;&gt;trisurf&lt;/a&gt;, etc).&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-r&quot;&gt;plot_ly(z = ~volcano, type = &quot;surface&quot;)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;img src=&quot;https://raw.githubusercontent.com/plotly/plotly.R/master/man/figures/README-volcano-surface.png&quot; width=&quot;600&quot; /&gt; 
+&lt;h2&gt;Learn more&lt;/h2&gt; 
+&lt;p&gt;To learn more about special features that the plotly R package provides (e.g., &lt;a href=&quot;https://plotly-r.com/client-side-linking.html&quot;&gt;client-side linking&lt;/a&gt;, &lt;a href=&quot;https://plotly-r.com/linking-views-with-shiny.html&quot;&gt;&lt;strong&gt;shiny&lt;/strong&gt; integration&lt;/a&gt;, &lt;a href=&quot;https://plotly-r.com/publish.html&quot;&gt;editing and generating static images&lt;/a&gt;, &lt;a href=&quot;https://plotly-r.com/javascript.html&quot;&gt;custom events in JavaScript&lt;/a&gt;, and more), see &lt;a href=&quot;https://plotly-r.com&quot;&gt;https://plotly-r.com&lt;/a&gt;. You may already be familiar with existing plotly documentation (e.g., &lt;a href=&quot;https://plotly.com/r/&quot;&gt;https://plotly.com/r/&lt;/a&gt;), which is essentially a language-agnostic how-to guide for learning plotly.js, whereas &lt;a href=&quot;https://plotly-r.com&quot;&gt;https://plotly-r.com&lt;/a&gt; is meant to be more wholistic tutorial written by and for the R user. The package itself ships with a number of demos (list them by running &lt;code&gt;demo(package = &quot;plotly&quot;)&lt;/code&gt;) and shiny/rmarkdown examples (list them by running &lt;code&gt;plotly_example(&quot;shiny&quot;)&lt;/code&gt; or &lt;code&gt;plotly_example(&quot;rmd&quot;)&lt;/code&gt;). &lt;a href=&quot;https://cpsievert.me&quot;&gt;Carson&lt;/a&gt; also keeps numerous &lt;a href=&quot;https://talks.cpsievert.me&quot;&gt;slide decks&lt;/a&gt; with useful examples and concepts.&lt;/p&gt; 
+&lt;h2&gt;Contributing&lt;/h2&gt; 
+&lt;p&gt;Please read through our &lt;a href=&quot;https://github.com/plotly/plotly.R/raw/master/CONTRIBUTING.md&quot;&gt;contributing guidelines&lt;/a&gt;. Included are directions for opening issues, asking questions, contributing changes to plotly, and our code of conduct.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a6bb7c29a2d18427f23dcfc9055938b9b3fa9657d826d206a368a581d5f47814/plotly/plotly.R" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

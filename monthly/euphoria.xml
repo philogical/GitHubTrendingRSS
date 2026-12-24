@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Euphoria Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Euphoria on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:00:25 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>CelesTrak/fundamentals-of-astrodynamics</title>
+      <link>https://github.com/CelesTrak/fundamentals-of-astrodynamics</link>
+      <description>&lt;p&gt;Code related to &quot;Fundamentals of Astrodynamics and Applications&quot; 5th ed. by David Vallado&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4b9c121b3f65faf098a0a30eaf9d245e93d3d9bffeb11becd2f3bbd6275e0be3/CelesTrak/fundamentals-of-astrodynamics" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

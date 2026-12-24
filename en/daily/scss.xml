@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub SCSS Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of SCSS on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:11:51 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>vinceliuice/Orchis-theme</title>
+      <link>https://github.com/vinceliuice/Orchis-theme</link>
+      <description>&lt;p&gt;Orchis is a [Material Design](https://material.io) theme for GNOME/GTK based desktop environments.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/30f12e1db0729e61aad61d503b61ea5a84a2a90ecc2aea6b625eba382a6d33ac/vinceliuice/Orchis-theme" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub AutoIt Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of AutoIt on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 06:57:08 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>TheMythologist/GenP</title>
+      <link>https://github.com/TheMythologist/GenP</link>
+      <description>&lt;p&gt;Automatically builds GenP executables from source&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/47fc6e23380b38deb586eda76922953e9d66687d6bc8a4e6a1e4f108bd674f66/TheMythologist/GenP" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>rcmaehl/MSEdgeRedirect</title>
+      <link>https://github.com/rcmaehl/MSEdgeRedirect</link>
+      <description>&lt;p&gt;A Tool to Redirect News, Search, Widgets, Weather and More to Your Default Browser&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://MSEdgeRedirect.com&quot;&gt;https://MSEdgeRedirect.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8cefc12be9e1a5c3337b4de979258a72a0222d4247950049195ae9e800caed9b/rcmaehl/MSEdgeRedirect" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>rcmaehl/WhyNotWin11</title>
+      <link>https://github.com/rcmaehl/WhyNotWin11</link>
+      <description>&lt;p&gt;Detection Script to help identify why your PC is not Windows 11 Release Ready. Now Supporting Update Checks!&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://whynotwin11.org&quot;&gt;https://whynotwin11.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5e5d75816c4cfbd475d9d43503b8c470536fce7c4843a5f4dc14a081bac04ca8/rcmaehl/WhyNotWin11" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

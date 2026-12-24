@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub F# Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of F# on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:01:15 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>fable-compiler/Fable</title>
+      <link>https://github.com/fable-compiler/Fable</link>
+      <description>&lt;p&gt;F# to JavaScript, TypeScript, Python, Rust, Erlang and Dart Compiler&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://fable.io/&quot;&gt;http://fable.io/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;Fable: F# |&amp;gt; JS&lt;/h1&gt; 
+&lt;p&gt;&lt;a href=&quot;https://www.nuget.org/packages/Fable&quot;&gt;&lt;img src=&quot;https://img.shields.io/nuget/v/Fable.svg?maxAge=0&amp;amp;colorB=brightgreen&quot; alt=&quot;Nuget&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/fable-compiler/Fable/actions/workflows/build.yml&quot;&gt;&lt;img src=&quot;https://github.com/fable-compiler/Fable/actions/workflows/build.yml/badge.svg?sanitize=true&quot; alt=&quot;Build&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://gitter.im/fable-compiler/Fable?utm_source=badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=pr-badge&amp;amp;utm_content=badge&quot;&gt;&lt;img src=&quot;https://badges.gitter.im/fable-compiler/Fable.svg?sanitize=true&quot; alt=&quot;Join the chat at https://gitter.im/fable-compiler/Fable&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://twitter.com/FableCompiler&quot;&gt;Follow us on Twitter!&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;Fable is an F# to JavaScript compiler powered &lt;a href=&quot;https://fsharp.github.io/fsharp-compiler-docs/fcs/&quot;&gt;FSharp Compiler Services&lt;/a&gt;, designed to make F# a first-class citizen of the JavaScript ecosystem. &lt;a href=&quot;http://fable.io&quot;&gt;Check the website&lt;/a&gt; for more information and if you find the project useful, don&#39;t forget to give us a star!&lt;/p&gt; 
+&lt;blockquote&gt; 
+ &lt;p&gt;Fable actually uses a fork of FCS with a few tweaks. Binaries are in &lt;code&gt;lib/fcs&lt;/code&gt; folder. See &lt;a href=&quot;https://github.com/ncave/fsharp/pull/2&quot;&gt;this PR&lt;/a&gt; for more info.&lt;/p&gt; 
+&lt;/blockquote&gt; 
+&lt;h2&gt;Getting started&lt;/h2&gt; 
+&lt;p&gt;Check &lt;a href=&quot;https://fable.io/docs/2-steps/setup.html&quot;&gt;this page&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Building&lt;/h2&gt; 
+&lt;h3&gt;Requirements&lt;/h3&gt; 
+&lt;h4&gt;Use VSCode Dev Container&lt;/h4&gt; 
+&lt;p&gt;You can use VSCode Dev Container to get a preconfigured environment both with requirements and VSCode extensions.&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;You need to have docker installed and running.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;vscode:extension/ms-vscode-remote.remote-containers&quot;&gt;Install the Dev Container extension in VSCode&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Open the project in VSCode and click on the green button in the bottom left corner.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h4&gt;Use your machine&lt;/h4&gt; 
+&lt;p&gt;Make sure the following &lt;strong&gt;requirements&lt;/strong&gt; are installed in your system:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://dotnet.microsoft.com/download&quot;&gt;dotnet SDK 6 or higher&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://nodejs.org&quot;&gt;node.js&lt;/a&gt; with npm&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.python.org/&quot;&gt;Python 3&lt;/a&gt; is installed and available as &lt;code&gt;python&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://docs.astral.sh/uv/&quot;&gt;Uv&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.rust-lang.org/tools/install&quot;&gt;Rust&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://dart.dev/get-dart&quot;&gt;Dart&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.erlang.org/downloads&quot;&gt;Erlang/OTP&lt;/a&gt; with &lt;a href=&quot;https://rebar3.org/&quot;&gt;rebar3&lt;/a&gt; (for Beam/Erlang target)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Build&lt;/h3&gt; 
+&lt;p&gt;Run &lt;code&gt;./build.sh&lt;/code&gt; or &lt;code&gt;./build.cmd&lt;/code&gt; to see the build options.&lt;/p&gt; 
+&lt;p&gt;When using VSCode, you can also run the build tasks from the command palette (Ctrl+Shift+P) by typing &lt;code&gt;Run Task&lt;/code&gt; and selecting the task you want to run.&lt;/p&gt; 
+&lt;p&gt;We also configured several debug configurations that you can use from the debug panel (Ctrl+Shift+D). This is useful as you can attach the debugger to the Fable compiler process to check what&#39;s going on.&lt;/p&gt; 
+&lt;h2&gt;Contributing&lt;/h2&gt; 
+&lt;p&gt;Just by using Fable you&#39;re already contributing! You can help the community a lot by sharing examples and experiences in your personal (or Fable&#39;s) blog and/or by editing the &lt;a href=&quot;https://fable.io/resources.html&quot;&gt;Fable Resources&lt;/a&gt; page.&lt;/p&gt; 
+&lt;p&gt;Send bug reports (ideally with minimal code to reproduce the problem) and feature requests to this &lt;a href=&quot;https://github.com/fable-compiler/Fable/issues&quot;&gt;GitHub repository&lt;/a&gt;. To interact with the community you can use the &lt;a href=&quot;https://gitter.im/fable-compiler/Fable&quot;&gt;Gitter chat&lt;/a&gt; but please note maintainers are not checking the chat regularly.&lt;/p&gt; 
+&lt;p&gt;If you are up to contribute a fix or a feature yourself, you&#39;re more than welcome! Please send first an issue or a minimal Work In Progess PR so we can discuss the implementation details in advance.&lt;/p&gt; 
+&lt;h3&gt;List of changelogs&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/fable-compiler/Fable/main/src/fable-standalone/CHANGELOG.md&quot;&gt;fable-standalone&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/fable-compiler/Fable/main/src/Fable.Core/CHANGELOG.md&quot;&gt;Fable.Core&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/fable-compiler/Fable/main/src/Fable.Cli/CHANGELOG.md&quot;&gt;Fable.Cli&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/fable-compiler/Fable/main/src/fable-library-ts/CHANGELOG.md&quot;&gt;fable-library&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/fable-compiler/Fable/main/src/fable-metadata/CHANGELOG.md&quot;&gt;fable-metadata&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/fable-compiler/Fable/main/src/fable-compiler-js/CHANGELOG.md&quot;&gt;fable-compiler&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/fable-compiler/Fable/main/src/Fable.AST/CHANGELOG.md&quot;&gt;Fable.AST&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/fable-compiler/Fable/main/src/Fable.PublishUtils/CHANGELOG.md&quot;&gt;Fable.PublishUtils&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/fable-compiler/Fable/main/src/Fable.Compiler/CHANGELOG.md&quot;&gt;Fable.Compiler&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/25881923f8a4152193c6635d8cefbff8b9834fb29ada38837bf0f985c3ceddce/fable-compiler/Fable" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

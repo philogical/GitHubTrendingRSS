@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub R Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of R on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:10:45 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>pharmaverse/admiral</title>
+      <link>https://github.com/pharmaverse/admiral</link>
+      <description>&lt;p&gt;ADaM in R Asset Library&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiral&quot;&gt;https://pharmaverse.github.io/admiral&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;admiral &lt;img src=&quot;https://raw.githubusercontent.com/pharmaverse/admiral/main/man/figures/logo.png&quot; align=&quot;right&quot; width=&quot;200&quot; style=&quot;margin-left:50px;&quot; /&gt;&lt;/h1&gt; 
+&lt;!-- start badges --&gt; 
+&lt;p&gt;&lt;a href=&quot;https://pharmaverse.org&quot;&gt;&lt;img src=&quot;https://pharmaverse.org/shields/admiral.svg?sanitize=true&quot; alt=&quot;pharmaverse admiral Badge&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://CRAN.R-project.org/package=admiral&quot;&gt;&lt;img src=&quot;https://www.r-pkg.org/badges/version/admiral&quot; alt=&quot;CRAN status&quot; /&gt;&lt;/a&gt; &lt;img src=&quot;https://raw.githubusercontent.com/pharmaverse/admiral/badges/main/test-coverage.svg?sanitize=true&quot; alt=&quot;Test Coverage&quot; /&gt; &lt;a href=&quot;https://cran.r-project.org/package=admiral&quot;&gt;&lt;img src=&quot;https://cranlogs.r-pkg.org/badges/grand-total/admiral?color=green&quot; alt=&quot;Total Downloads&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://github.com/pharmaverse/admiral/actions/workflows/common.yml&quot;&gt;&lt;img src=&quot;https://github.com/pharmaverse/admiral/actions/workflows/common.yml/badge.svg?sanitize=true&quot; alt=&quot;admiral CI/CD Workflows&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;!-- end badges --&gt; 
+&lt;p&gt;ADaM in R Asset Library&lt;/p&gt; 
+&lt;p&gt;&lt;em&gt;Explore all the other packages in the &lt;a href=&quot;https://pharmaverse.org/e2eclinical/adam/&quot;&gt;{admiral} ecosystem&lt;/a&gt; to learn more about ADaM programming in R.&lt;/em&gt;&lt;/p&gt; 
+&lt;h2&gt;Purpose&lt;/h2&gt; 
+&lt;p&gt;To provide an open source, modularized toolbox that enables the pharmaceutical programming community to develop ADaM datasets in R.&lt;/p&gt; 
+&lt;h2&gt;Installation&lt;/h2&gt; 
+&lt;p&gt;The package is available from CRAN and can be installed with:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-r&quot;&gt;install.packages(&quot;admiral&quot;)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To install the development version of the package from GitHub run:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-r&quot;&gt;pak::pkg_install(&quot;pharmaverse/admiral&quot;, dependencies = TRUE)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Cheat Sheet&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/pharmaverse/admiral/raw/main/inst/cheatsheet/admiral_cheatsheet.pdf&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/pharmaverse/admiral/main/inst/cheatsheet/cheatsheet_image.png&quot; width=&quot;630&quot; height=&quot;252&quot; alt=&quot;Admiral Cheat Sheet Image&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;Release Schedule&lt;/h2&gt; 
+&lt;p&gt;The &lt;code&gt;{admiral}&lt;/code&gt; family has several downstream and upstream dependencies and so releases are done in two Phases:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Phase 1 release is for &lt;a href=&quot;https://pharmaverse.github.io/admiraldev/&quot;&gt;{admiraldev}&lt;/a&gt;, &lt;a href=&quot;https://pharmaverse.github.io/pharmaversesdtm/&quot;&gt;{pharmaversesdtm}&lt;/a&gt;, and &lt;a href=&quot;https://pharmaverse.github.io/admiral/cran-release/&quot;&gt;{admiral}&lt;/a&gt; core&lt;/li&gt; 
+ &lt;li&gt;Phase 2 release is extension packages, e.g. &lt;a href=&quot;https://pharmaverse.github.io/admiralonco/&quot;&gt;{admiralonco}&lt;/a&gt;, &lt;a href=&quot;https://pharmaverse.github.io/admiralophtha/&quot;&gt;{admiralophtha}&lt;/a&gt;, &lt;a href=&quot;https://pharmaverse.github.io/admiralvaccine/&quot;&gt;{admiralvaccine}&lt;/a&gt; and &lt;a href=&quot;https://pharmaverse.github.io/pharmaverseadam/&quot;&gt;{pharmaverseadam}&lt;/a&gt;.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;&lt;strong&gt;NB:&lt;/strong&gt; We strive for a regular 6 month release schedule for &lt;a href=&quot;https://pharmaverse.github.io/admiraldev/&quot;&gt;{admiraldev}&lt;/a&gt;, &lt;a href=&quot;https://pharmaverse.github.io/pharmaversesdtm/&quot;&gt;{pharmaversesdtm}&lt;/a&gt;, and &lt;a href=&quot;https://pharmaverse.github.io/admiral/&quot;&gt;{admiral}&lt;/a&gt;. Extension packages releases are on a content-basis and as such may be more infrequent than the below schedule shows, or there may even be ad-hoc releases.&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Release Schedule&lt;/th&gt; 
+   &lt;th&gt;Phase 1- Date and Packages&lt;/th&gt; 
+   &lt;th&gt;Phase 2- Date and Packages&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Q2 2027&lt;/td&gt; 
+   &lt;td&gt;Mid-June 2027&lt;/td&gt; 
+   &lt;td&gt;End of June 2027&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/pharmaversesdtm/&quot;&gt;{pharmaversesdtm}&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiralonco/&quot;&gt;{admiralonco}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiraldev/&quot;&gt;{admiraldev}&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiralophtha/&quot;&gt;{admiralophtha}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiral/&quot;&gt;{admiral}&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiralvaccine/&quot;&gt;{admiralvaccine}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiralpeds/&quot;&gt;{admiralpeds}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiralmetabolic/&quot;&gt;{admiralmetabolic}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiralneuro/&quot;&gt;{admiralneuro}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/pharmaverseadam/&quot;&gt;{pharmaverseadam}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;Q4 2027/Q1 2028&lt;/td&gt; 
+   &lt;td&gt;Late December 2027/Early January 2028&lt;/td&gt; 
+   &lt;td&gt;Mid-January 2028&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/pharmaversesdtm/&quot;&gt;{pharmaversesdtm}&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiralonco/&quot;&gt;{admiralonco}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiraldev/&quot;&gt;{admiraldev}&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiralophtha/&quot;&gt;{admiralophtha}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiral/&quot;&gt;{admiral}&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiralvaccine/&quot;&gt;{admiralvaccine}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiralpeds/&quot;&gt;{admiralpeds}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiralmetabolic/&quot;&gt;{admiralmetabolic}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiralneuro/&quot;&gt;{admiralneuro}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://pharmaverse.github.io/pharmaverseadam/&quot;&gt;{pharmaverseadam}&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h2&gt;Main Goal&lt;/h2&gt; 
+&lt;p&gt;Provide users with an open source, modularized toolbox with which to create ADaM datasets in R. &lt;em&gt;As opposed to a &quot;run one line and an ADaM appears&quot; black-box solution or an attempt to automate ADaM.&lt;/em&gt;&lt;/p&gt; 
+&lt;p&gt;One of the key aspects of &lt;code&gt;{admiral}&lt;/code&gt; is its development by the users for the users. It gives an entry point for all to collaborate, co-create and contribute to a harmonized approach of developing ADaMs in R across the pharmaceutical industry.&lt;/p&gt; 
+&lt;h2&gt;Scope&lt;/h2&gt; 
+&lt;p&gt;To set expectations: It is not our target that &lt;code&gt;{admiral}&lt;/code&gt; will ever provide all possible solutions for all ADaM datasets outside of study specific needs. It depends on the user&#39;s collaboration and contribution to help grow over time to an asset library that is robust, easy to use and has an across-industry focus. We do not see a coverage of 100% of all ADaM derivations as ever achievable---ADaM is endless.&lt;/p&gt; 
+&lt;p&gt;We provide:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;A toolbox of re-usable functions and utilities to create ADaM datasets using R scripts in a modular manner (an &quot;opinionated&quot; design strategy).&lt;/li&gt; 
+ &lt;li&gt;Pharmaceutical communities and companies are encouraged to contribute to &lt;code&gt;{admiral}&lt;/code&gt; following the provided programming strategy and modular approach.&lt;/li&gt; 
+ &lt;li&gt;Functions that are comprehensively documented and tested, including example calls---these are all listed in the &lt;a href=&quot;https://pharmaverse.github.io/admiral/cran-release/reference/index.html&quot;&gt;Reference section&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;Vignettes on how to create ADSL, BDS and OCCDS datasets, including example scripts.&lt;/li&gt; 
+ &lt;li&gt;Vignettes for ADaM dataset specific functionality (i.e. dictionary coding, date imputation, SMQs ...).&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;The {admiral} Family of Packages&lt;/h2&gt; 
+&lt;p&gt;There are three types of packages in the &lt;code&gt;{admiral}&lt;/code&gt; family:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Core package---one package containing all core functions required to create ADaMs, usable by any company (i.e. general derivations, utility functions and checks for ADSL, OCCDS and BDS).&lt;/li&gt; 
+ &lt;li&gt;TA (Therapeutic Area) package extensions---one package per TA with functions that are specific to algorithms and requirements for that particular TA (e.g. &lt;a href=&quot;https://pharmaverse.github.io/admiralonco/&quot;&gt;&lt;code&gt;{admiralonco}&lt;/code&gt;&lt;/a&gt;).&lt;/li&gt; 
+ &lt;li&gt;Company package extensions---specific needs and plug-ins for the company, such as access to metadata (e.g. &lt;code&gt;{admiralroche}&lt;/code&gt; or &lt;code&gt;{admiralgsk}&lt;/code&gt;).&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Related Packages&lt;/h2&gt; 
+&lt;p&gt;Related data packages include:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://pharmaverse.github.io/pharmaversesdtm/&quot;&gt;{pharmaversesdtm}&lt;/a&gt;---this contains test SDTM data sourced from the &lt;a href=&quot;https://github.com/cdisc-org/sdtm-adam-pilot-project&quot;&gt;CDISC pilot project&lt;/a&gt; or constructed ad-hoc by the &lt;code&gt;{admiral}&lt;/code&gt; team. This is a prerequisite package for &lt;code&gt;{admiral}&lt;/code&gt;.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://pharmaverse.github.io/pharmaverseadam/&quot;&gt;{pharmaverseadam}&lt;/a&gt;---this contains test ADaM data automatically generated by running the ADaM &lt;code&gt;{admiral}&lt;/code&gt; and TA package extensions templates on the &lt;a href=&quot;https://pharmaverse.github.io/pharmaversesdtm/&quot;&gt;{pharmaversesdtm}&lt;/a&gt; data.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Both these packages are developed by the &lt;code&gt;{admiral}&lt;/code&gt; team, but can be used across the pharmaverse as common, open-source test SDTM or ADaM data.&lt;/p&gt; 
+&lt;p&gt;The following packages are also useful when working with ADaM datasets:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://atorus-research.github.io/metacore/&quot;&gt;{metacore}&lt;/a&gt; and &lt;a href=&quot;https://pharmaverse.github.io/metatools/&quot;&gt;{metatools}&lt;/a&gt;---these enable users to manipulate and work with dataset metadata.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://atorus-research.github.io/xportr/&quot;&gt;{xportr}&lt;/a&gt;---this provides functionality to get xpt files ready for transport.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Contact and Further Reading&lt;/h2&gt; 
+&lt;p&gt;We use the following for support and communications between user and developer community and for sharing of knowledge and experience:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://pharmaverse.slack.com&quot;&gt;Slack&lt;/a&gt;---for informal discussions, Q&amp;amp;A and building our user community. If you don&#39;t have access, use this &lt;a href=&quot;https://join.slack.com/t/pharmaverse/shared_invite/zt-yv5atkr4-Np2ytJ6W_QKz_4Olo7Jo9A&quot;&gt;link&lt;/a&gt; to join the pharmaverse Slack workspace.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/pharmaverse/admiral/issues&quot;&gt;GitHub Issues&lt;/a&gt;---for direct feedback, enhancement requests or raising bugs.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://pharmaverse.github.io/blog/&quot;&gt;Pharmaverse Blog&lt;/a&gt;---for bite-sized posts showcasing how &lt;code&gt;{admiral}&lt;/code&gt; and other packages in the pharmaverse can be used to realize the vision of full end-to-end Clinical Reporting in R.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://pharmaverse.github.io/admiraldiscovery/articles/presentation_archive.html&quot;&gt;Presentation Archive&lt;/a&gt;---for a full collection of &lt;code&gt;{admiral}&lt;/code&gt; conference presentations over the years.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/RConsortium/pharma-skills/tree/main/admiral&quot;&gt;{admiral} agent skills&lt;/a&gt;---for AI-agent skill definitions that help derive ADaM datasets with &lt;code&gt;{admiral}&lt;/code&gt;.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Acknowledgments&lt;/h2&gt; 
+&lt;p&gt;Along with the authors and contributors, thanks to the following people for their work on the package:&lt;/p&gt; 
+&lt;p&gt;Jaxon Abercrombie, Mahdi About, Teckla Akinyi, Jorge Alcántara Espinosa, Anthony Arroyo, Alex Assuied, James Black, Claudia Carlucci, Asha Chakma, Liming Clark, Bill Denney, Kamila Duniec, Alice Ehmann, Ross Farrugia, Romain Francois, G Gayatri, Ania Golab, Alana Harris, Declan Hodges, Solveig Holmgaard, Anthony Howard, Shimeng Huang, Samia Kabi, Leena Khatri, James Kim, John Kirkpatrick, Robin Koeger, Konstantina Koukourikou, Dinakar Kulkarni, Pavan Kumar, Pooja Kumari, Shan Lee, Wenyi Liu, Sadchla Mascary, Iain McCay, Jack McGavigan, Koji Miyazawa, Jordanna Morrish, Syed Mubasheer, Kirill Muller, Marco Musca, Thomas Neitmann, Yohann Omnes, Barbara O&#39;Reilly, Dimple Patel, Celine Piraux, Hamza Rahal, Nick Ramirez, Tom Ratford, Gerardo Rodriguez, Sukalpo Saha, Tamara Senior, Sophie Shapcott, Vladyslav Shuliar, Eric Simms, Daniel Sjoberg, Ondrej Slama, Andrew Smith, Daniil Stefonishin, Chen-Yang Su, Vignesh Thanikachalam, Michael Thorpe, Steven Ting, Ojesh Upadhyay, Franciszek Walkowiak, Enki Wang, Phillip Webster, Annie Yang, Andrii Yurovskyi, Junze Zhang, Kangjie Zhang, and Zelos Zhu.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6b07cf883cecc9e1b92cc9d83655914e4e2279b502d61b74778750b337121739/pharmaverse/admiral" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>r-lib/lintr</title>
+      <link>https://github.com/r-lib/lintr</link>
+      <description>&lt;p&gt;Static Code Analysis for R&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://lintr.r-lib.org&quot;&gt;https://lintr.r-lib.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;hr /&gt; 
+&lt;h2&gt;output: rmarkdown::github_document: pandoc_args: [&quot;--wrap=none&quot;]&lt;/h2&gt; 
+&lt;h1&gt;lintr &lt;img src=&quot;https://raw.githubusercontent.com/r-lib/lintr/main/man/figures/logo.png&quot; align=&quot;right&quot; width=&quot;240&quot; /&gt;&lt;/h1&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/r-lib/lintr/actions&quot;&gt;&lt;img src=&quot;https://github.com/r-lib/lintr/workflows/R-CMD-check/badge.svg?sanitize=true&quot; alt=&quot;R build status&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://app.codecov.io/gh/r-lib/lintr?branch=main&quot;&gt;&lt;img src=&quot;https://codecov.io/gh/r-lib/lintr/branch/main/graphs/badge.svg?sanitize=true&quot; alt=&quot;codecov.io&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://cran.r-project.org/package=lintr&quot;&gt;&lt;img src=&quot;https://www.r-pkg.org/badges/version/lintr&quot; alt=&quot;CRAN_Status_Badge&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://lifecycle.r-lib.org/articles/stages.html&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/lifecycle-stable-brightgreen.svg?sanitize=true&quot; alt=&quot;lifecycle&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://doi.org/10.21105/joss.07240&quot;&gt;&lt;img src=&quot;https://joss.theoj.org/papers/10.21105/joss.07240/status.svg?sanitize=true&quot; alt=&quot;DOI&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;&lt;code&gt;{lintr}&lt;/code&gt; provides &lt;a href=&quot;https://en.wikipedia.org/wiki/Static_program_analysis&quot;&gt;static code analysis for R&lt;/a&gt;. It checks for adherence to a given style, identifying syntax errors and possible semantic issues, then reports them to you so you can take action.&lt;/p&gt; 
+&lt;p&gt;For example, given a file &lt;code&gt;bad.R&lt;/code&gt; with the following contents:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-r&quot;&gt;my_func = function(x){
+    if(x &amp;gt; 0){
+        print(&quot;Positive&quot;)
+    }
+    else {
+        print(&quot;Not positive&quot;)
+    }
+    return(T)
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Running &lt;code&gt;lintr::lint()&lt;/code&gt; on this file would produce the following output:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-R&quot;&gt;lintr::lint(&quot;bad.R&quot;)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;pre&gt;&lt;code&gt;bad.R:1:9: style: [assignment_linter] Use one of &amp;lt;-, &amp;lt;&amp;lt;- for assignment, not =.
+my_func = function(x){
+        ^
+bad.R:1:22: style: [brace_linter] There should be a space before an opening curly brace.
+my_func = function(x){
+                     ^
+bad.R:1:22: style: [paren_body_linter] Put a space between a right parenthesis and a body expression.
+my_func = function(x){
+                     ^
+bad.R:2:4: style: [indentation_linter] Indentation should be 2 spaces but is 4 spaces.
+    if(x &amp;gt; 0){
+  ~^
+bad.R:2:7: style: [spaces_left_parentheses_linter] Place a space before left parenthesis, except in a function call.
+    if(x &amp;gt; 0){
+      ^
+bad.R:2:14: style: [brace_linter] There should be a space before an opening curly brace.
+    if(x &amp;gt; 0){
+             ^
+bad.R:2:14: style: [paren_body_linter] Put a space between a right parenthesis and a body expression.
+    if(x &amp;gt; 0){
+             ^
+bad.R:3:8: style: [indentation_linter] Indentation should be 4 spaces but is 8 spaces.
+        print(&quot;Positive&quot;)
+    ~~~^
+bad.R:4:4: style: [indentation_linter] Indentation should be 2 spaces but is 4 spaces.
+    }
+  ~^
+bad.R:5:5: style: [brace_linter] `else` should come on the same line as the previous `}`.
+    else {
+    ^~~~
+bad.R:6:8: style: [indentation_linter] Indentation should be 4 spaces but is 8 spaces.
+        print(&quot;Not positive&quot;)
+    ~~~^
+bad.R:7:4: style: [indentation_linter] Indentation should be 2 spaces but is 4 spaces.
+    }
+  ~^
+bad.R:8:5: style: [return_linter] Use implicit return behavior; explicit return() is not needed.
+    return(T)
+    ^~~~~~
+bad.R:8:13: style: [T_and_F_symbol_linter] Use TRUE instead of the symbol T.
+    return(T)
+           ~^
+bad.R:10:1: style: [trailing_blank_lines_linter] Remove trailing blank lines.
+
+^
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;code&gt;{lintr}&lt;/code&gt; is complementary to &lt;a href=&quot;https://github.com/r-lib/styler&quot;&gt;the &lt;code&gt;{styler}&lt;/code&gt; package&lt;/a&gt; which automatically restyles code, eliminating some of the problems that &lt;code&gt;{lintr}&lt;/code&gt; can detect.&lt;/p&gt; 
+&lt;h2&gt;Installation&lt;/h2&gt; 
+&lt;p&gt;Install the stable version from CRAN:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-R&quot;&gt;install.packages(&quot;lintr&quot;)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Or the development version from GitHub:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-R&quot;&gt;# install.packages(&quot;remotes&quot;)
+remotes::install_github(&quot;r-lib/lintr&quot;)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Usage&lt;/h2&gt; 
+&lt;p&gt;And then you can create a configuration file and run selected linters:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-R&quot;&gt;lintr::use_lintr(type = &quot;tidyverse&quot;)
+
+# in a project:
+lintr::lint_dir()
+
+# in a package:
+lintr::lint_package()
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To see a list of linters included for each configuration:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-R&quot;&gt;# tidyverse (default)
+names(lintr::linters_with_defaults())
+
+# full
+names(lintr::all_linters())
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Setting up GitHub Actions&lt;/h3&gt; 
+&lt;p&gt;&lt;code&gt;{usethis}&lt;/code&gt; provides helper functions to generate lint workflows for GitHub Actions:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-R&quot;&gt;# in a project:
+usethis::use_github_action(&quot;lint-project&quot;)
+
+# in a package:
+usethis::use_github_action(&quot;lint&quot;)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;You can also run lintr during continuous integration or within your IDE or text editor. See &lt;code&gt;vignette(&quot;continuous-integration&quot;)&lt;/code&gt; and &lt;code&gt;vignette(&quot;editors&quot;)&lt;/code&gt; for more details.&lt;/p&gt; 
+&lt;p&gt;Without further configuration, this will run the &lt;a href=&quot;https://lintr.r-lib.org/reference/default_linters.html&quot;&gt;default linters&lt;/a&gt;. See &lt;code&gt;vignette(&quot;lintr&quot;)&lt;/code&gt; to learn how to modify these defaults.&lt;/p&gt; 
+&lt;h2&gt;Code of Conduct&lt;/h2&gt; 
+&lt;p&gt;Please note that the lintr project is released with a &lt;a href=&quot;https://www.contributor-covenant.org/version/2/1/code_of_conduct/&quot;&gt;Contributor Code of Conduct&lt;/a&gt;. By contributing to this project, you agree to abide by its terms.&lt;/p&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/24548375/d43f6987-3f5d-4dc2-8e95-c3758587ab2f" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>satijalab/seurat</title>
+      <link>https://github.com/satijalab/seurat</link>
+      <description>&lt;p&gt;R toolkit for single cell genomics&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://www.satijalab.org/seurat&quot;&gt;http://www.satijalab.org/seurat&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;&lt;p&gt;&lt;a href=&quot;https://cran.r-project.org/package=Seurat&quot;&gt;&lt;img src=&quot;https://www.r-pkg.org/badges/version/Seurat&quot; alt=&quot;CRAN Version&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://cran.r-project.org/package=Seurat&quot;&gt;&lt;img src=&quot;https://cranlogs.r-pkg.org/badges/Seurat&quot; alt=&quot;CRAN Downloads&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;h1&gt;Seurat v6&lt;/h1&gt; 
+&lt;p&gt;Seurat is an R toolkit for single-cell genomics, developed and maintained by the &lt;a href=&quot;https://satijalab.org/&quot;&gt;Satija Lab&lt;/a&gt; at &lt;a href=&quot;https://www.nygenome.org/&quot;&gt;NYGC&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Quick links&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://satijalab.org/seurat/articles/get_started&quot;&gt;Get started with Seurat&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://satijalab.org/seurat/reference/index.html&quot;&gt;Function reference&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://satijalab.org/seurat/news/&quot;&gt;Changelog&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Installation&lt;/h2&gt; 
+&lt;p&gt;Install the latest release from CRAN:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-r&quot;&gt;install.packages(&quot;Seurat&quot;)
+library(Seurat)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Seurat can be successfully installed in R on any system, including macOS, Linux, and Windows.&lt;/p&gt; 
+&lt;p&gt;See the &lt;strong&gt;&lt;a href=&quot;https://satijalab.org/seurat/articles/install.html&quot;&gt;installation guide&lt;/a&gt;&lt;/strong&gt; for details on optional dependencies, Docker containers, and more.&lt;/p&gt; 
+&lt;h2&gt;Development&lt;/h2&gt; 
+&lt;h3&gt;Versions&lt;/h3&gt; 
+&lt;p&gt;Improvements and new features are added on a regular basis.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;The &lt;a href=&quot;https://github.com/satijalab/seurat/tree/main&quot;&gt;&lt;code&gt;main&lt;/code&gt; branch&lt;/a&gt; is the most up-to-date development version (refer to the &lt;code&gt;NEWS.md&lt;/code&gt; file for details).&lt;/li&gt; 
+ &lt;li&gt;The &lt;a href=&quot;https://github.com/satijalab/seurat/tree/cran&quot;&gt;&lt;code&gt;cran&lt;/code&gt; branch&lt;/a&gt; reflects the most recent version released on CRAN.&lt;/li&gt; 
+ &lt;li&gt;Full version history is documented in the &lt;a href=&quot;https://satijalab.org/seurat/news/&quot;&gt;changelog&lt;/a&gt;.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Contributing&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;Please use &lt;a href=&quot;https://github.com/satijalab/seurat/issues&quot;&gt;issues&lt;/a&gt; to submit bug reports or feature requests.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Please use &lt;a href=&quot;https://github.com/satijalab/seurat/discussions&quot;&gt;discussions&lt;/a&gt; to ask / answer analysis questions, share ideas, and engage with the wider Seurat community.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;We welcome contributions via &lt;a href=&quot;https://github.com/satijalab/seurat/pulls&quot;&gt;pull requests&lt;/a&gt;! Please be sure to follow our PR template.&lt;/p&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Code of conduct&lt;/h2&gt; 
+&lt;p&gt;We are committed to fostering a welcoming and respectful community. &lt;em&gt;All participants are expected to follow our &lt;a href=&quot;https://satijalab.org/seurat/code_of_conduct&quot;&gt;Code of Conduct&lt;/a&gt;.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9ed8f140838f337633daa003a9efd601c071a322bc5ec45e27bd146b229a4e56/satijalab/seurat" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

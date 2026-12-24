@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Mustache Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Mustache on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:07:13 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>prometheus-community/helm-charts</title>
+      <link>https://github.com/prometheus-community/helm-charts</link>
+      <description>&lt;p&gt;Prometheus community Helm charts&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://prometheus-community.github.io/helm-charts/&quot;&gt;https://prometheus-community.github.io/helm-charts/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f6452dbfe92d8cb1fa2f3f44c211a39b0d495ae133c48813bd015d46bfe9e86c/prometheus-community/helm-charts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>swagger-api/swagger-codegen</title>
+      <link>https://github.com/swagger-api/swagger-codegen</link>
+      <description>&lt;p&gt;swagger-codegen contains a template-driven engine to generate documentation, API clients and server stubs in different languages by parsing your OpenAPI / Swagger definition.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://swagger.io&quot;&gt;http://swagger.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/ee206f7d7c6ab95c22af53d4ebded3cf245873f9f9d3b580f046575281ea550f/swagger-api/swagger-codegen" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>renovatebot/helm-charts</title>
+      <link>https://github.com/renovatebot/helm-charts</link>
+      <description>&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://renovatebot.github.io/helm-charts/&quot;&gt;http://renovatebot.github.io/helm-charts/&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8b277a576fdc59325b5165beb1eceeb529433101428425ab726a60217e0317a3/renovatebot/helm-charts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>goharbor/harbor-helm</title>
+      <link>https://github.com/goharbor/harbor-helm</link>
+      <description>&lt;p&gt;The helm chart to deploy Harbor&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c12f488334aa9394bec43fe1da263d61751f0373898f84e423ac33fc71c949b1/goharbor/harbor-helm" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>amzn/selling-partner-api-models</title>
+      <link>https://github.com/amzn/selling-partner-api-models</link>
+      <description>&lt;p&gt;This repository contains OpenAPI models for developers to use when developing software to call Selling Partner APIs.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/639105d6ad54c45a9510e872a40401e729f90086b6537d5a24c61deaf72751ca/amzn/selling-partner-api-models" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>argoproj/argo-helm</title>
+      <link>https://github.com/argoproj/argo-helm</link>
+      <description>&lt;p&gt;ArgoProj Helm Charts&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://argoproj.github.io/argo-helm/&quot;&gt;https://argoproj.github.io/argo-helm/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3edc12adc0dede417949fc1548de5aae0705512fbf26daacad19333cb093a5cc/argoproj/argo-helm" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>temporalio/helm-charts</title>
+      <link>https://github.com/temporalio/helm-charts</link>
+      <description>&lt;p&gt;Temporal Helm charts&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/aeb909851d3df4eab53636aaffc0de666e3a7e1ffe8c6f21f203c3562eae2d0e/temporalio/helm-charts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>thmsgbrt/thmsgbrt</title>
+      <link>https://github.com/thmsgbrt/thmsgbrt</link>
+      <description>&lt;p&gt;My awesome README.md&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/212e969f247d600e86ad060af6046f6ee939f39c5229012b7c7a0c3d1e8a02f4/thmsgbrt/thmsgbrt" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

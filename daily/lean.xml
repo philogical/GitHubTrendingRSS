@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Lean Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Lean on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:05:22 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>leanprover-community/mathlib4</title>
+      <link>https://github.com/leanprover-community/mathlib4</link>
+      <description>&lt;p&gt;The math library of Lean 4&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://leanprover-community.github.io/mathlib4_docs&quot;&gt;https://leanprover-community.github.io/mathlib4_docs&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a9f715e0e031ee14303545ae28c1955eace5125a69abea7bb8a30d7b637007d8/leanprover-community/mathlib4" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>AeneasVerif/kraken</title>
+      <link>https://github.com/AeneasVerif/kraken</link>
+      <description>&lt;p&gt;assembly-level instruction-set semantics in Lean&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/87caba9fdbcd6a0321a870d59f642e4777e0d97f87228fc32071f1cfa182066c/AeneasVerif/kraken" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cslib-community/cslib-frontier</title>
+      <link>https://github.com/cslib-community/cslib-frontier</link>
+      <description>&lt;p&gt;A frontier formalization of all of theoretical computer science built atop CSLib.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.cslib.io/cslib-frontier/&quot;&gt;https://www.cslib.io/cslib-frontier/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/cfbd9103fa7361c888e586e58d0af4dcdbee14cea4826b269bd9870186d58790/cslib-community/cslib-frontier" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>verse-lab/veil</title>
+      <link>https://github.com/verse-lab/veil</link>
+      <description>&lt;p&gt;A verifier for automated and interactive proofs about transition systems.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/432c3098bcc54f83da2780c265875d2f3525bb19c28f8245b4faf32c0c530eed/verse-lab/veil" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanEthereum/leanVM</title>
+      <link>https://github.com/leanEthereum/leanVM</link>
+      <description>&lt;p&gt;Minimal zkVM for Ethereum.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://leanvm.org&quot;&gt;https://leanvm.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f589ece854d2c6c36adb13b3fb332eae505bfeb20075b861e0e5aaf7202fb88e/leanEthereum/leanVM" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover-community/mathlib3</title>
+      <link>https://github.com/leanprover-community/mathlib3</link>
+      <description>&lt;p&gt;Lean 3&#39;s obsolete mathematical components library: please use mathlib4&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://leanprover-community.github.io/lean3&quot;&gt;https://leanprover-community.github.io/lean3&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4de7d9b1f623c64837c55caf3ec9c07aca3820a9cab70e26bfae0258219d2bc4/leanprover-community/mathlib3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover/cslib</title>
+      <link>https://github.com/leanprover/cslib</link>
+      <description>&lt;p&gt;The Lean Computer Science Library (CSLib)&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.cslib.io/&quot;&gt;https://www.cslib.io/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7ef31c941e944eff08faf715519a25038c909c6733b2c26070179b040f90876f/leanprover/cslib" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>leanprover/lean-kernel-arena</title>
+      <link>https://github.com/leanprover/lean-kernel-arena</link>
+      <description>&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://arena.lean-lang.org/&quot;&gt;https://arena.lean-lang.org/&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5c4408a86941c2b7ab5030b4629cba710c32cb18274f6f235791f80a542ea579/leanprover/lean-kernel-arena" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>lamm-mit/FormalGen</title>
+      <link>https://github.com/lamm-mit/FormalGen</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/943cb04a5113e98b2c9bbad956396ba3c997e63155de8bef385e8b8d3eb8d80d/lamm-mit/FormalGen" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

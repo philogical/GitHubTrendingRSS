@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub AutoHotkey Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of AutoHotkey on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 06:57:07 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>NatroTeam/NatroMacroDev</title>
+      <link>https://github.com/NatroTeam/NatroMacroDev</link>
+      <description>&lt;p&gt;This is the development repository for NatroMacro&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://github.com/NatroTeam/NatroMacro&quot;&gt;https://github.com/NatroTeam/NatroMacro&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/aaeb2ecdd3d7854658396007b167d39886d4cf09f15538f87dd2c6e5b131b352/NatroTeam/NatroMacroDev" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>NatroTeam/NatroMacro</title>
+      <link>https://github.com/NatroTeam/NatroMacro</link>
+      <description>&lt;p&gt;A Bee Swarm Simulator macro for Windows&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://discord.gg/natromacro&quot;&gt;https://discord.gg/natromacro&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/17f40f5a4857b94024c369d1583ffee6a7eee54d079ce9713bd27b82ecdef067/NatroTeam/NatroMacro" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>umageddon/namDHC</title>
+      <link>https://github.com/umageddon/namDHC</link>
+      <description>&lt;p&gt;Windows frontend for CHDMAN - written in Autohotkey&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/227aaf30facc4e33e425e61c075acba0595536be4547d497a06a40d79a43a3fb/umageddon/namDHC" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

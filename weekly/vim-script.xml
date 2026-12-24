@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Vim script Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Vim script on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:14:33 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>vim/vim</title>
+      <link>https://github.com/vim/vim</link>
+      <description>&lt;p&gt;The official Vim repository&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.vim.org&quot;&gt;https://www.vim.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1b96459075139ec4f28fd6ccd84af3310808dd92d3fd99be1e07ba2a8ff3ce7d/vim/vim" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>neovim/neovim</title>
+      <link>https://github.com/neovim/neovim</link>
+      <description>&lt;p&gt;Vim-fork focused on extensibility and usability&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://neovim.io&quot;&gt;https://neovim.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/16408992/6d15b8a9-bb1c-4950-8b11-7bfa2ea601aa" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>kristijanhusak/vim-dadbod-ui</title>
+      <link>https://github.com/kristijanhusak/vim-dadbod-ui</link>
+      <description>&lt;p&gt;Simple UI for https://github.com/tpope/vim-dadbod&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/68ef2c9ef5d64348b0957b4c982cfb4ba3a6c3359cb4ff56a0225e5235762bdb/kristijanhusak/vim-dadbod-ui" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>sainnhe/everforest</title>
+      <link>https://github.com/sainnhe/everforest</link>
+      <description>&lt;p&gt;🌲 Comfortable &amp; Pleasant Color Scheme for Vim&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/af7321a363daf113911b625fff4fc0e2270ce35a6589bf6a00fcc43a1f0e3c80/sainnhe/everforest" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>sainnhe/gruvbox-material</title>
+      <link>https://github.com/sainnhe/gruvbox-material</link>
+      <description>&lt;p&gt;Gruvbox with Material Palette&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9f35d5915ebc7ec95193ff6ba79ad399993d38e42003400e10019ea09e84e11f/sainnhe/gruvbox-material" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>junegunn/vim-plug</title>
+      <link>https://github.com/junegunn/vim-plug</link>
+      <description>&lt;p&gt;🌺 Minimalist Vim Plugin Manager&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://junegunn.github.io/vim-plug/&quot;&gt;https://junegunn.github.io/vim-plug/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2394dd93b8244583fdc1513bdc5691ec043bd2f39e7e952b527779ae994b4e4a/junegunn/vim-plug" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>fatih/vim-go</title>
+      <link>https://github.com/fatih/vim-go</link>
+      <description>&lt;p&gt;Go development plugin for Vim&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.patreon.com/bhcleek&quot;&gt;https://www.patreon.com/bhcleek&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/18062944/b9a5f600-6347-11e9-84b9-d1e7569edb83" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>github/copilot.vim</title>
+      <link>https://github.com/github/copilot.vim</link>
+      <description>&lt;p&gt;Neovim plugin for GitHub Copilot&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/97fc022c643fdaeee0812e8329e95fc2a11fc9b80aac233a29889db56a3ede5c/github/copilot.vim" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>dense-analysis/ale</title>
+      <link>https://github.com/dense-analysis/ale</link>
+      <description>&lt;p&gt;Check syntax in Vim/Neovim asynchronously and fix files, with Language Server Protocol (LSP) support&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4d9d7accf23c687967a901c91f0a950f81a4a2da6a5fed6f0537c96e109f9099/dense-analysis/ale" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>derekhe/msfs2020-map-enhancement</title>
+      <link>https://github.com/derekhe/msfs2020-map-enhancement</link>
+      <description>&lt;p&gt;MSFS2020 Map Enhancement&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/435197135/c2db3420-b973-42d4-9df8-b2eac3dcd976" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>preservim/tagbar</title>
+      <link>https://github.com/preservim/tagbar</link>
+      <description>&lt;p&gt;Vim plugin that displays tags in a window, ordered by scope&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://preservim.github.io/tagbar&quot;&gt;https://preservim.github.io/tagbar&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8b935172e24e658f47d7f54374a3041515097def5f5e037b4f53fbaa25133d21/preservim/tagbar" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tpope/vim-sleuth</title>
+      <link>https://github.com/tpope/vim-sleuth</link>
+      <description>&lt;p&gt;sleuth.vim: Heuristically set buffer options&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.vim.org/scripts/script.php?script_id=4375&quot;&gt;https://www.vim.org/scripts/script.php?script_id=4375&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/95b2b592a0054facb182e59c8a4872575d0c47289609a8cc295236768398c418/tpope/vim-sleuth" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tpope/vim-rhubarb</title>
+      <link>https://github.com/tpope/vim-rhubarb</link>
+      <description>&lt;p&gt;rhubarb.vim: GitHub extension for fugitive.vim&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/79446aa5ed66bd1a06eb0143ee8a3ea1f60eefc9bbc659c77f004b084fa64a30/tpope/vim-rhubarb" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tpope/vim-commentary</title>
+      <link>https://github.com/tpope/vim-commentary</link>
+      <description>&lt;p&gt;commentary.vim: comment stuff out&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://www.vim.org/scripts/script.php?script_id=3695&quot;&gt;http://www.vim.org/scripts/script.php?script_id=3695&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6577c9d9d5eebb697f94a4c144dc69dc39354f8e3cdab05ebc9df106d5a039ce/tpope/vim-commentary" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vim-test/vim-test</title>
+      <link>https://github.com/vim-test/vim-test</link>
+      <description>&lt;p&gt;Run your tests at the speed of thought&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3f599a0c7e0916156303fbeeec9b4c300721ade252ca54d27bbbac07126b538d/vim-test/vim-test" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>rust-lang/rust.vim</title>
+      <link>https://github.com/rust-lang/rust.vim</link>
+      <description>&lt;p&gt;Vim configuration for Rust.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/480bbf93cc76be75bde918a98e11264be3657daafb0b65ee0d358c050206d2b3/rust-lang/rust.vim" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>andymass/vim-matchup</title>
+      <link>https://github.com/andymass/vim-matchup</link>
+      <description>&lt;p&gt;vim match-up: even better % 👊 navigate and highlight matching words 👊 modern matchit and matchparen. Supports both vim and neovim + tree-sitter.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.vim.org/scripts/script.php?script_id=5624&quot;&gt;https://www.vim.org/scripts/script.php?script_id=5624&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/107318862/11e8bd80-ce16-11eb-894d-3bb65c9ccb76" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>preservim/nerdcommenter</title>
+      <link>https://github.com/preservim/nerdcommenter</link>
+      <description>&lt;p&gt;Vim plugin for intensely nerdy commenting powers&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/bec6c1ba71d9c783e5f2085815a39aca5d0ebcb208bdd07091c14a79c4560e0b/preservim/nerdcommenter" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>godlygeek/tabular</title>
+      <link>https://github.com/godlygeek/tabular</link>
+      <description>&lt;p&gt;Vim script for text filtering and alignment&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c1d855502584c97bbf40663185307b316ec07014a44befca4b1ddfde5a44a384/godlygeek/tabular" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>VundleVim/Vundle.vim</title>
+      <link>https://github.com/VundleVim/Vundle.vim</link>
+      <description>&lt;p&gt;Vundle, the plug-in manager for Vim&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://github.com/VundleVim/Vundle.Vim&quot;&gt;http://github.com/VundleVim/Vundle.Vim&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/f777d2cad9f8f6389ffa28538d91ecf1124357840a837eaba35562990614f1e1/VundleVim/Vundle.vim" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tpope/vim-repeat</title>
+      <link>https://github.com/tpope/vim-repeat</link>
+      <description>&lt;p&gt;repeat.vim: enable repeating supported plugin maps with &quot;.&quot;&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://www.vim.org/scripts/script.php?script_id=2136&quot;&gt;http://www.vim.org/scripts/script.php?script_id=2136&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e30e81828733fafa2c4430a8598b08ef045d87d0d290c7aa40a09a44516553f8/tpope/vim-repeat" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

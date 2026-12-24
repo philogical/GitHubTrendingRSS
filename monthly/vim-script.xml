@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Vim script Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Vim script on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:14:09 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>neovim/neovim</title>
+      <link>https://github.com/neovim/neovim</link>
+      <description>&lt;p&gt;Vim-fork focused on extensibility and usability&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://neovim.io&quot;&gt;https://neovim.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/16408992/6d15b8a9-bb1c-4950-8b11-7bfa2ea601aa" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vim/vim</title>
+      <link>https://github.com/vim/vim</link>
+      <description>&lt;p&gt;The official Vim repository&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.vim.org&quot;&gt;https://www.vim.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1b96459075139ec4f28fd6ccd84af3310808dd92d3fd99be1e07ba2a8ff3ce7d/vim/vim" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>github/copilot.vim</title>
+      <link>https://github.com/github/copilot.vim</link>
+      <description>&lt;p&gt;Neovim plugin for GitHub Copilot&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/97fc022c643fdaeee0812e8329e95fc2a11fc9b80aac233a29889db56a3ede5c/github/copilot.vim" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>kristijanhusak/vim-dadbod-ui</title>
+      <link>https://github.com/kristijanhusak/vim-dadbod-ui</link>
+      <description>&lt;p&gt;Simple UI for https://github.com/tpope/vim-dadbod&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/68ef2c9ef5d64348b0957b4c982cfb4ba3a6c3359cb4ff56a0225e5235762bdb/kristijanhusak/vim-dadbod-ui" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tpope/vim-fugitive</title>
+      <link>https://github.com/tpope/vim-fugitive</link>
+      <description>&lt;p&gt;fugitive.vim: A Git wrapper so awesome, it should be illegal&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.vim.org/scripts/script.php?script_id=2975&quot;&gt;https://www.vim.org/scripts/script.php?script_id=2975&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d1cff592f7bc2f4dd69aae6b8021e2d042d0e8474a7d1477bdc1cf187262e109/tpope/vim-fugitive" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>junegunn/fzf.vim</title>
+      <link>https://github.com/junegunn/fzf.vim</link>
+      <description>&lt;p&gt;fzf ❤️ vim&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6869f5dd103ae07ddf31cc2ddc972e823814a05e59cd563b2b08f38fa483bcff/junegunn/fzf.vim" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>vim-airline/vim-airline</title>
+      <link>https://github.com/vim-airline/vim-airline</link>
+      <description>&lt;p&gt;lean &amp; mean status/tabline for vim that&#39;s light as air&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4c6eb6848d5a34e223586b0a5d3b0fb35285ff0bc28db1f28d67f9a3532babaa/vim-airline/vim-airline" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tpope/vim-surround</title>
+      <link>https://github.com/tpope/vim-surround</link>
+      <description>&lt;p&gt;surround.vim: Delete/change/add parentheses/quotes/XML-tags/much more with ease&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.vim.org/scripts/script.php?script_id=1697&quot;&gt;https://www.vim.org/scripts/script.php?script_id=1697&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/798de89f63603f34e15b72acc1f25a14312c376b9a8150de6798c0fc807571eb/tpope/vim-surround" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>preservim/nerdtree</title>
+      <link>https://github.com/preservim/nerdtree</link>
+      <description>&lt;p&gt;A tree explorer plugin for vim.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/23876eeb5dcdcbe8861c9e39c34865c0ac63c2c213c0c87ced0df635f428d65a/preservim/nerdtree" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>morhetz/gruvbox</title>
+      <link>https://github.com/morhetz/gruvbox</link>
+      <description>&lt;p&gt;Retro groove color scheme for Vim&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5bbe2d553dbc5199d8c6ad88eab79342363bede750d7b2316f830d22d9155f50/morhetz/gruvbox" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tpope/vim-dadbod</title>
+      <link>https://github.com/tpope/vim-dadbod</link>
+      <description>&lt;p&gt;dadbod.vim: Modern database interface for Vim&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.vim.org/scripts/script.php?script_id=5665&quot;&gt;https://www.vim.org/scripts/script.php?script_id=5665&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/06b8eaa616b41bde8755fdd15b15002b4af10ab3110e5692e097eb38995dd2b8/tpope/vim-dadbod" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>derekhe/msfs2020-map-enhancement</title>
+      <link>https://github.com/derekhe/msfs2020-map-enhancement</link>
+      <description>&lt;p&gt;MSFS2020 Map Enhancement&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/435197135/c2db3420-b973-42d4-9df8-b2eac3dcd976" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>kristijanhusak/vim-dadbod-completion</title>
+      <link>https://github.com/kristijanhusak/vim-dadbod-completion</link>
+      <description>&lt;p&gt;Database autocompletion powered by https://github.com/tpope/vim-dadbod&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0ad7aec293a3e49700836d3c40bb10ff1dfcba9437b337ea0ed8e24991bfd44a/kristijanhusak/vim-dadbod-completion" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>jbranchaud/til</title>
+      <link>https://github.com/jbranchaud/til</link>
+      <description>&lt;p&gt;📝 Today I Learned&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b686868eb3de79c4fd85930429dffbeb109af2b943a22f1b3263bb6c25ac5fa3/jbranchaud/til" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

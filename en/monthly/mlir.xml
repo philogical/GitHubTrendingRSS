@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub MLIR Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of MLIR on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:06:36 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>ROCm/rocMLIR</title>
+      <link>https://github.com/ROCm/rocMLIR</link>
+      <description>&lt;p style=&quot;color:#586069;&quot;&gt;&lt;em&gt;No description/README provided.&lt;/em&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/33bf217655f927a517668833640d0f6a134d3fe19b5319a80f70914cb7d27e35/ROCm/rocMLIR" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub MATLAB Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of MATLAB on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:05:42 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>TadasBaltrusaitis/OpenFace</title>
+      <link>https://github.com/TadasBaltrusaitis/OpenFace</link>
+      <description>&lt;p&gt;OpenFace – a state-of-the art tool intended for facial landmark detection, head pose estimation, facial action unit recognition, and eye-gaze estimation.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6f4750b0463204834429bc8b4231b2837b64a1977157381b85ae07132c84f271/TadasBaltrusaitis/OpenFace" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

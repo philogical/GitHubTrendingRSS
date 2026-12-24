@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub HLSL Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of HLSL on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:02:49 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>Blinue/Magpie</title>
+      <link>https://github.com/Blinue/Magpie</link>
+      <description>&lt;p&gt;A general-purpose window upscaler for Windows 10/11.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/340660525/5232eb8b-a9c7-4113-9b9c-eccbc30256bf" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Filoppi/Luma-Framework</title>
+      <link>https://github.com/Filoppi/Luma-Framework</link>
+      <description>&lt;p&gt;Luma is DX11 games modding framework based on the ReShade Addon system. Multiple mods are currently included, the biggest one being Prey (2017), which refactors its post processing rendering phase (e.g. adding HDR support, DLSS). Mod list here: https://github.com/Filoppi/Luma-Framework/wiki&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/6458b656ec06441104ff9316c71d4f0fea30f5eeab707d431c97dad271bb7814/Filoppi/Luma-Framework" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>clshortfuse/renodx</title>
+      <link>https://github.com/clshortfuse/renodx</link>
+      <description>&lt;p&gt;Renovation Engine for DirectX Games&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://renodx.com/&quot;&gt;https://renodx.com/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0aa156b1fe42e28feb61f256b39f7fec95535b2de13400ac8cc992556d785aff/clshortfuse/renodx" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,2720 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Lua Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Lua on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:06:45 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>FrSkyRC/ETHOS-Feedback-Community</title>
+      <link>https://github.com/FrSkyRC/ETHOS-Feedback-Community</link>
+      <description>&lt;p&gt;Feedback &amp; suggestions are welcomed here for ETHOS by FrSky&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;Feedback about FrSky Ethos&lt;/h1&gt; 
+&lt;p&gt;Thank you for helping FrSky Ethos to be better! Here FrSky could collect input and suggestion from all the end users on the system operation. The goal of this program is to find issues/bugs that can be corrected in further software updates.&lt;/p&gt; 
+&lt;p&gt;Please keep the GitHub section focused on reporting issues/bugs. We will add a priority label on each issue and we may not reply on every issue in the first time but we are sure to take care of them. When the problem is resolved, we ask of you to double check and close the issue. Always check if the issue has already existed on GitHub, in order to prevent double posting. Well described bug description is very important for us to try to reproduce it and fix well.&lt;/p&gt; 
+&lt;p&gt;Thanks a lot for your participation in advance.&lt;/p&gt; 
+&lt;p&gt;Below are some notes to help you report issues/bugs or improvement suggestions.&lt;/p&gt; 
+&lt;h2&gt;Issue guides&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Please make sure that you have upgraded to latest software version before you post an issue.&lt;/li&gt; 
+ &lt;li&gt;If you find a new bug, first please look at opened and closed issues to see if the issue is already listed.&lt;/li&gt; 
+ &lt;li&gt;If it does exist you can comment if you have more information.&lt;/li&gt; 
+ &lt;li&gt;If does not exist, then create a new issue.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;New issue should contain:&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Firmware version where issue was found, name the topic to describe the bug as the best as possible&lt;/li&gt; 
+ &lt;li&gt;Description of the issue&lt;/li&gt; 
+ &lt;li&gt;Description of the expected behavior&lt;/li&gt; 
+ &lt;li&gt;Description how to reproduce the bug&lt;/li&gt; 
+ &lt;li&gt;If possible a screenshot or video, it is worth 1000 words 😃&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Thanks again for your interest and help on this new system, we hope it becomes better and better to fulfill all your demands!&lt;/p&gt; 
+&lt;h2&gt;Ethos Wiki&lt;/h2&gt; 
+&lt;p&gt;Ethos Wiki is there: &lt;a href=&quot;https://github.com/FrSkyRC/ETHOS-Feedback-Community/wiki&quot;&gt;https://github.com/FrSkyRC/ETHOS-Feedback-Community/wiki&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;Here are some direct links to the main pages:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/FrSkyRC/ETHOS-Feedback-Community/wiki/ETHOS-File-Storage-and-Firmware-Flashing&quot;&gt;Ethos File Storage, ETHOS flashing and TD ISRM updating&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/FrSkyRC/ETHOS-Feedback-Community/wiki/Ethos-1.5-firmware-localization&quot;&gt;Ethos Localization&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;Ethos Simulators&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Ethos Manuals&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/FrSkyRC/ETHOS-Feedback-Community/raw/1.5/doc/%5BCN%5D%20X20%20and%20Ethos%20User%20Manual_1.0.10_rev16.pdf&quot;&gt;Chinese Manual&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/FrSkyRC/ETHOS-Feedback-Community/raw/1.6/doc/%5BEN%5D%20Ethos%20User%20Manual%201.6.2.pdf&quot;&gt;English Manual&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/FrSkyRC/ETHOS-Feedback-Community/raw/1.5/doc/%5BFR%5D%20Ethos%20User%20Manual%201.5.10.pdf&quot;&gt;French Manual&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/FrSkyRC/ETHOS-Feedback-Community/raw/1.6/doc/%5BIT%5D%20Ethos%20User%20Manual%201.6.2.pdf&quot;&gt;Italian Manual&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/FrSkyRC/ETHOS-Feedback-Community/raw/1.5/doc/%5BPB%5D%20Ethos%20User%20Manual%201.0.x.pdf&quot;&gt;Brazilian Portuguese Manual&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/FrSkyRC/ETHOS-Feedback-Community/raw/1.6/doc/%5BES%5D%20Ethos%20User%20Manual%201.6.6.pdf&quot;&gt;Spanish Manual&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/FrSkyRC/ETHOS-Feedback-Community/raw/1.6/doc/%5BDE%5D%20Ethos%20User%20Manual%201.6.2.pdf&quot;&gt;German Manual&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;If there are any mistakes, please feel free to tell us!&lt;/p&gt; 
+&lt;p&gt;Thanks.&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/80c38a418de191c3307af52ddc27e621bad5b56fef3f5bf981ef1ecd0ba9dcc6/FrSkyRC/ETHOS-Feedback-Community" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>saecki/crates.nvim</title>
+      <link>https://github.com/saecki/crates.nvim</link>
+      <description>&lt;p&gt;A neovim plugin that helps managing crates.io dependencies&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;crates.nvim&lt;/h1&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/saecki/crates.nvim/actions/workflows/CI.yml&quot;&gt;&lt;img src=&quot;https://github.com/saecki/crates.nvim/actions/workflows/CI.yml/badge.svg?sanitize=true&quot; alt=&quot;CI&quot; /&gt;&lt;/a&gt; &lt;a href=&quot;https://tokei.kojix2.net/github/saecki/crates.nvim&quot;&gt;&lt;img src=&quot;https://img.shields.io/endpoint?url=https%3A%2F%2Ftokei.kojix2.net%2Fbadge%2Fgithub%2Fsaecki%2Fcrates.nvim%2Flines&quot; alt=&quot;Lines of Code&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;A neovim plugin that helps managing &lt;a href=&quot;http://crates.io&quot;&gt;crates.io&lt;/a&gt; dependencies.&lt;/p&gt; 
+&lt;div class=&quot;markdown-alert markdown-alert-important&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-report mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Important&lt;/p&gt;
+ &lt;p&gt;&lt;a href=&quot;https://github.com/Saecki/crates.nvim/issues/89&quot;&gt;See breaking changes&lt;/a&gt;&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;p&gt;&lt;a href=&quot;https://user-images.githubusercontent.com/43008152/224464963-9810110f-2923-4346-a442-9d4f2723bdff.webm&quot;&gt;Screencast from 2023-03-11 05-29-22.webm&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;Setup&lt;/h2&gt; 
+&lt;h3&gt;Installation&lt;/h3&gt; 
+&lt;p&gt;To use a stable release.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/junegunn/vim-plug&quot;&gt;&lt;strong&gt;vim-plug&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;pre&gt;&lt;code&gt;Plug &#39;saecki/crates.nvim&#39;, { &#39;tag&#39;: &#39;stable&#39; }
+
+lua require(&#39;crates&#39;).setup()
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/folke/lazy.nvim&quot;&gt;&lt;strong&gt;lazy.nvim&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;{
+    &#39;saecki/crates.nvim&#39;,
+    tag = &#39;stable&#39;,
+    config = function()
+        require(&#39;crates&#39;).setup()
+    end,
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;If you&#39;re feeling adventurous and want to use the newest features.&lt;/summary&gt; 
+ &lt;p&gt;&lt;a href=&quot;https://github.com/junegunn/vim-plug&quot;&gt;&lt;strong&gt;vim-plug&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt; 
+ &lt;pre&gt;&lt;code&gt;Plug &#39;saecki/crates.nvim&#39;
+
+lua require(&#39;crates&#39;).setup()
+&lt;/code&gt;&lt;/pre&gt; 
+ &lt;p&gt;&lt;a href=&quot;https://github.com/folke/lazy.nvim&quot;&gt;&lt;strong&gt;lazy.nvim&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;{
+    &#39;saecki/crates.nvim&#39;,
+    config = function()
+        require(&#39;crates&#39;).setup()
+    end,
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;/details&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;For lazy loading.&lt;/summary&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;{
+    &#39;saecki/crates.nvim&#39;,
+    event = { &quot;BufRead Cargo.toml&quot; },
+    config = function()
+        require(&#39;crates&#39;).setup()
+    end,
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;/details&gt; 
+&lt;h2&gt;&lt;a href=&quot;https://github.com/Saecki/crates.nvim/wiki&quot;&gt;Documentation&lt;/a&gt;&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/Saecki/crates.nvim/wiki/Documentation-v0.7.1&quot;&gt;Stable&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/Saecki/crates.nvim/wiki/Documentation-unstable&quot;&gt;Unstable&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Related projects&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/mrcjkb/rustaceanvim&quot;&gt;mrcjkb/rustaceanvim&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/mhinz/vim-crates&quot;&gt;mhinz/vim-crates&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/shift-d/crates.nvim&quot;&gt;shift-d/crates.nvim&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/kahgeh/ls-crates.nvim&quot;&gt;kahgeh/ls-crates.nvim&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/5092a908cde00455f1976b812a85ae0945e62b0d58a05f6731132d227b5416e3/saecki/crates.nvim" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>nvim-telescope/telescope.nvim</title>
+      <link>https://github.com/nvim-telescope/telescope.nvim</link>
+      <description>&lt;p&gt;Find, Filter, Preview, Pick. All lua, all the time.&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;telescope.nvim&lt;/h1&gt; 
+&lt;p&gt;&lt;a href=&quot;https://luarocks.org/modules/Conni2461/telescope.nvim&quot;&gt;&lt;img src=&quot;https://img.shields.io/luarocks/v/Conni2461/telescope.nvim?logo=lua&amp;amp;color=purple&quot; alt=&quot;LuaRocks&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;p&gt;Gaze deeply into unknown regions using the power of the moon.&lt;/p&gt; 
+&lt;h2&gt;What Is Telescope?&lt;/h2&gt; 
+&lt;p&gt;&lt;code&gt;telescope.nvim&lt;/code&gt; is a highly extendable fuzzy finder over lists. Built on the latest awesome features from &lt;code&gt;neovim&lt;/code&gt; core. Telescope is centered around modularity, allowing for easy customization.&lt;/p&gt; 
+&lt;p&gt;Community driven builtin &lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#pickers&quot;&gt;pickers&lt;/a&gt;, &lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#sorters&quot;&gt;sorters&lt;/a&gt; and &lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#previewers&quot;&gt;previewers&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;&lt;img src=&quot;https://i.imgur.com/TTTja6t.gif&quot; alt=&quot;Preview&quot; /&gt; &lt;sub&gt;For more showcases of Telescope, please visit the &lt;a href=&quot;https://github.com/nvim-telescope/telescope.nvim/wiki/Showcase&quot;&gt;Showcase section&lt;/a&gt; in the Telescope Wiki&lt;/sub&gt;&lt;/p&gt; 
+&lt;h2&gt;Telescope Table of Contents&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#getting-started&quot;&gt;Getting Started&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#usage&quot;&gt;Usage&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#customization&quot;&gt;Customization&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#default-mappings&quot;&gt;Default Mappings&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#pickers&quot;&gt;Pickers&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#previewers&quot;&gt;Previewers&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#sorters&quot;&gt;Sorters&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#layout-display&quot;&gt;Layout&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#themes&quot;&gt;Themes&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#vim-commands&quot;&gt;Commands&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#autocmds&quot;&gt;Autocmds&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#extensions&quot;&gt;Extensions&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#api&quot;&gt;API&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#media&quot;&gt;Media&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#contributing&quot;&gt;Contributing&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/nvim-telescope/telescope.nvim/raw/master/doc/telescope_changelog.txt&quot;&gt;Changelog&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Getting Started&lt;/h2&gt; 
+&lt;p&gt;This section should guide you to run your first builtin pickers.&lt;/p&gt; 
+&lt;h3&gt;Requirements&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/neovim/neovim/releases/tag/v0.11.6&quot;&gt;Neovim &amp;gt;=v0.11.7&lt;/a&gt; built &lt;strong&gt;with LuaJIT&lt;/strong&gt; (check &lt;code&gt;:version&lt;/code&gt;).&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/nvim-lua/plenary.nvim&quot;&gt;nvim-lua/plenary.nvim&lt;/a&gt;.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;div class=&quot;markdown-alert markdown-alert-important&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-report mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Important&lt;/p&gt;
+ &lt;p&gt;Only the &lt;strong&gt;latest version&lt;/strong&gt; (&lt;a href=&quot;https://github.com/neovim/neovim/releases/tag/stable&quot;&gt;&lt;code&gt;stable&lt;/code&gt;&lt;/a&gt;) and the &lt;strong&gt;latest commit of &lt;code&gt;HEAD&lt;/code&gt;&lt;/strong&gt; (&lt;a href=&quot;https://github.com/neovim/neovim/releases/tag/nightly&quot;&gt;&lt;code&gt;nightly&lt;/code&gt;&lt;/a&gt;) are tested and supported; before opening an issue, download the latest available release and confirm that the problem persists.&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;h3&gt;Recommended dependencies&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/BurntSushi/ripgrep&quot;&gt;BurntSushi/ripgrep&lt;/a&gt; is required for &lt;code&gt;live_grep&lt;/code&gt; and &lt;code&gt;grep_string&lt;/code&gt; and is the first priority for &lt;code&gt;find_files&lt;/code&gt;.&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/sharkdp/fd&quot;&gt;sharkdp/fd&lt;/a&gt; (finder)&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/nvim-tree/nvim-web-devicons&quot;&gt;devicons&lt;/a&gt; (icons)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;We also strongly suggest installing a native telescope sorter to significantly improve sorting performance:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/nvim-telescope/telescope-fzf-native.nvim&quot;&gt;telescope-fzf-native.nvim&lt;/a&gt; or&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/nvim-telescope/telescope-fzy-native.nvim&quot;&gt;telescope-fzy-native.nvim&lt;/a&gt;. For more information and a performance benchmark take a look at the &lt;a href=&quot;https://github.com/nvim-telescope/telescope.nvim/wiki/Extensions&quot;&gt;Extensions&lt;/a&gt; wiki.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Installation&lt;/h3&gt; 
+&lt;p&gt;We recommend pinning to the latest release &lt;a href=&quot;https://github.com/nvim-telescope/telescope.nvim/tags&quot;&gt;tag&lt;/a&gt;, e.g. using &lt;a href=&quot;https://github.com/folke/lazy.nvim&quot;&gt;lazy.nvim&lt;/a&gt;&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;{
+    &#39;nvim-telescope/telescope.nvim&#39;, version = &#39;*&#39;,
+    dependencies = {
+        &#39;nvim-lua/plenary.nvim&#39;,
+        -- optional but recommended
+        { &#39;nvim-telescope/telescope-fzf-native.nvim&#39;, build = &#39;make&#39; },
+    }
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Checkhealth&lt;/h3&gt; 
+&lt;p&gt;Make sure you call &lt;code&gt;:checkhealth telescope&lt;/code&gt; after installing telescope to ensure everything is set up correctly.&lt;/p&gt; 
+&lt;p&gt;After this setup you can continue reading here or switch to &lt;code&gt;:help telescope&lt;/code&gt; to get an understanding of how to use Telescope and how to configure it.&lt;/p&gt; 
+&lt;h2&gt;Usage&lt;/h2&gt; 
+&lt;p&gt;Try the command &lt;code&gt;:Telescope find_files&lt;/code&gt; to see if &lt;code&gt;telescope.nvim&lt;/code&gt; is installed correctly.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;local builtin = require(&#39;telescope.builtin&#39;)
+vim.keymap.set(&#39;n&#39;, &#39;&amp;lt;leader&amp;gt;ff&#39;, builtin.find_files, { desc = &#39;Telescope find files&#39; })
+vim.keymap.set(&#39;n&#39;, &#39;&amp;lt;leader&amp;gt;fg&#39;, builtin.live_grep, { desc = &#39;Telescope live grep&#39; })
+vim.keymap.set(&#39;n&#39;, &#39;&amp;lt;leader&amp;gt;fb&#39;, builtin.buffers, { desc = &#39;Telescope buffers&#39; })
+vim.keymap.set(&#39;n&#39;, &#39;&amp;lt;leader&amp;gt;fh&#39;, builtin.help_tags, { desc = &#39;Telescope help tags&#39; })
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;See &lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#pickers&quot;&gt;builtin pickers&lt;/a&gt; for a list of all builtin functions.&lt;/p&gt; 
+&lt;h2&gt;Customization&lt;/h2&gt; 
+&lt;p&gt;This section should help you explore available options to configure and customize your &lt;code&gt;telescope.nvim&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;Unlike most vim plugins, &lt;code&gt;telescope.nvim&lt;/code&gt; can be customized by either applying customizations globally, or individually per picker.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Global Customization&lt;/strong&gt; affecting all pickers can be done through the main &lt;code&gt;setup()&lt;/code&gt; method (see defaults below)&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Individual Customization&lt;/strong&gt; affecting a single picker by passing &lt;code&gt;opts&lt;/code&gt; to builtin pickers (e.g. &lt;code&gt;builtin.find_files(opts)&lt;/code&gt;) see &lt;a href=&quot;https://github.com/nvim-telescope/telescope.nvim/wiki/Configuration-Recipes&quot;&gt;Configuration recipes&lt;/a&gt; wiki page for ideas.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Telescope setup structure&lt;/h3&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;require(&#39;telescope&#39;).setup{
+  defaults = {
+    -- Default configuration for telescope goes here:
+    -- config_key = value,
+    mappings = {
+      i = {
+        -- map actions.which_key to &amp;lt;C-h&amp;gt; (default: &amp;lt;C-/&amp;gt;)
+        -- actions.which_key shows the mappings for your picker,
+        -- e.g. git_{create, delete, ...}_branch for the git_branches picker
+        [&quot;&amp;lt;C-h&amp;gt;&quot;] = &quot;which_key&quot;
+      }
+    }
+  },
+  pickers = {
+    -- Default configuration for builtin pickers goes here:
+    -- picker_name = {
+    --   picker_config_key = value,
+    --   ...
+    -- }
+    -- Now the picker_config_key will be applied every time you call this
+    -- builtin picker
+  },
+  extensions = {
+    -- Your extension configuration goes here:
+    -- extension_name = {
+    --   extension_config_key = value,
+    -- }
+    -- please take a look at the readme of the extension you want to configure
+  }
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To look at what default configuration options exist please read: &lt;code&gt;:help telescope.setup()&lt;/code&gt;. For picker specific &lt;code&gt;opts&lt;/code&gt; please read: &lt;code&gt;:help telescope.builtin&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;To embed the above code snippet in a &lt;code&gt;.vim&lt;/code&gt; file (for example in &lt;code&gt;after/plugin/telescope.nvim.vim&lt;/code&gt;), wrap it in &lt;code&gt;lua &amp;lt;&amp;lt; EOF code-snippet EOF&lt;/code&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;lua &amp;lt;&amp;lt; EOF
+require(&#39;telescope&#39;).setup{
+  -- ...
+}
+EOF
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Default Mappings&lt;/h2&gt; 
+&lt;p&gt;Mappings are fully customizable. Many familiar mapping patterns are set up as defaults.&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Mappings&lt;/th&gt; 
+   &lt;th&gt;Action&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-n&amp;gt;/&amp;lt;Down&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Next item&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-p&amp;gt;/&amp;lt;Up&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Previous item&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;j/k&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Next/previous (in normal mode)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;H/M/L&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Select High/Middle/Low (in normal mode)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;gg/G&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Select the first/last item (in normal mode)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;CR&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Confirm selection&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-x&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Go to file selection as a split&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-v&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Go to file selection as a vsplit&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-t&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Go to a file in a new tab&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-u&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Scroll up in preview window&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-d&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Scroll down in preview window&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-f&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Scroll left in preview window&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-k&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Scroll right in preview window&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;M-f&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Scroll left in results window&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;M-k&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Scroll right in results window&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-/&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Show mappings for picker actions (insert mode)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;?&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Show mappings for picker actions (normal mode)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-c&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Close telescope (insert mode)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;Esc&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Close telescope (in normal mode)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;Tab&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Toggle selection and move to next selection&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;S-Tab&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Toggle selection and move to prev selection&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-q&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Send all items not filtered to quickfixlist (qflist)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;M-q&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Send all selected items to qflist&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-r&amp;gt;&amp;lt;C-w&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Insert cword in original window into prompt (insert mode)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-r&amp;gt;&amp;lt;C-a&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Insert cWORD in original window into prompt (insert mode)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-r&amp;gt;&amp;lt;C-f&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Insert cfile in original window into prompt (insert mode)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;&amp;lt;C-r&amp;gt;&amp;lt;C-l&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Insert cline in original window into prompt (insert mode)&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;To see the full list of mappings, check out &lt;code&gt;lua/telescope/mappings.lua&lt;/code&gt; and the &lt;code&gt;default_mappings&lt;/code&gt; table.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Tip&lt;/strong&gt;: you can use &lt;code&gt;&amp;lt;C-/&amp;gt;&lt;/code&gt; and &lt;code&gt;?&lt;/code&gt; in insert and normal mode, respectively, to show the actions mapped to your picker.&lt;/p&gt; 
+&lt;p&gt;Much like &lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/#pickers&quot;&gt;builtin pickers&lt;/a&gt;, there are a number of &lt;a href=&quot;https://github.com/nvim-telescope/telescope.nvim/raw/master/lua/telescope/actions/init.lua&quot;&gt;actions&lt;/a&gt; you can pick from to remap your telescope buffer mappings, or create a new custom action:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;-- Built-in actions
+local transform_mod = require(&#39;telescope.actions.mt&#39;).transform_mod
+
+-- or create your custom action
+local my_cool_custom_action = transform_mod({
+  x = function(prompt_bufnr)
+    print(&quot;This function ran after another action. Prompt_bufnr: &quot; .. prompt_bufnr)
+    -- Enter your function logic here. You can take inspiration from lua/telescope/actions.lua
+  end,
+})
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;To remap telescope mappings, please read &lt;code&gt;:help telescope.defaults.mappings&lt;/code&gt;. To do picker specific mappings, its suggested to do this with the &lt;code&gt;pickers&lt;/code&gt; table in &lt;code&gt;telescope.setup&lt;/code&gt;. Each picker accepts a &lt;code&gt;mappings&lt;/code&gt; table like its explained in &lt;code&gt;:help telescope.defaults.mappings&lt;/code&gt;.&lt;/p&gt; 
+&lt;h2&gt;Pickers&lt;/h2&gt; 
+&lt;p&gt;Built-in functions. Ready to be bound to any key you like.&lt;/p&gt; 
+&lt;h3&gt;File Pickers&lt;/h3&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Functions&lt;/th&gt; 
+   &lt;th&gt;Description&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.find_files&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists files in your current working directory, respects .gitignore&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.git_files&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Fuzzy search through the output of &lt;code&gt;git ls-files&lt;/code&gt; command, respects .gitignore&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.grep_string&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Searches for the string under your cursor or selection in your current working directory&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.live_grep&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Search for a string in your current working directory and get results live as you type, respects .gitignore. (Requires &lt;a href=&quot;https://github.com/BurntSushi/ripgrep&quot;&gt;ripgrep&lt;/a&gt;)&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h3&gt;Vim Pickers&lt;/h3&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Functions&lt;/th&gt; 
+   &lt;th&gt;Description&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.buffers&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists open buffers in current neovim instance&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.oldfiles&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists previously open files&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.commands&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists available plugin/user commands and runs them on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.tags&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists tags in current directory with tag location file preview (users are required to run ctags -R to generate tags or update when introducing new changes)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.command_history&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists commands that were executed recently, and reruns them on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.search_history&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists searches that were executed recently, and reruns them on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.help_tags&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists available help tags and opens a new window with the relevant help info on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.man_pages&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists manpage entries, opens them in a help window on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.marks&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists vim marks and their value&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.colorscheme&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists available colorschemes and applies them on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.quickfix&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists items in the quickfix list&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.quickfixhistory&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists all quickfix lists in your history and open them with &lt;code&gt;builtin.quickfix&lt;/code&gt; or quickfix window&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.loclist&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists items from the current window&#39;s location list&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.jumplist&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists Jump List entries&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.vim_options&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists vim options, allows you to edit the current value on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.registers&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists vim registers, pastes the contents of the register on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.autocommands&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists vim autocommands and goes to their declaration on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.spell_suggest&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists spelling suggestions for the current word under the cursor, replaces word with selected suggestion on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.keymaps&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists normal mode keymappings&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.filetypes&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists all available filetypes&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.highlights&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists all available highlights&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.current_buffer_fuzzy_find&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Live fuzzy search inside of the currently open buffer&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.current_buffer_tags&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists all of the tags for the currently open buffer, with a preview&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.resume&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists the results incl. multi-selections of the previous picker&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.pickers&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists the previous pickers incl. multi-selections (see &lt;code&gt;:h telescope.defaults.cache_picker&lt;/code&gt;)&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h3&gt;Neovim LSP Pickers&lt;/h3&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Functions&lt;/th&gt; 
+   &lt;th&gt;Description&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.lsp_references&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists LSP references for word under the cursor&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.lsp_incoming_calls&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists LSP incoming calls for word under the cursor&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.lsp_outgoing_calls&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists LSP outgoing calls for word under the cursor&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.lsp_document_symbols&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists LSP document symbols in the current buffer&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.lsp_workspace_symbols&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists LSP document symbols in the current workspace&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.lsp_dynamic_workspace_symbols&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Dynamically Lists LSP for all workspace symbols&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.diagnostics&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists Diagnostics for all open buffers or a specific buffer. Use option &lt;code&gt;bufnr=0&lt;/code&gt; for current buffer.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.lsp_implementations&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Goto the implementation of the word under the cursor if there&#39;s only one, otherwise show all options in Telescope&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.lsp_definitions&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Goto the definition of the word under the cursor, if there&#39;s only one, otherwise show all options in Telescope&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.lsp_type_definitions&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Goto the definition of the type of the word under the cursor, if there&#39;s only one, otherwise show all options in Telescope&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h3&gt;Git Pickers&lt;/h3&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Functions&lt;/th&gt; 
+   &lt;th&gt;Description&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.git_commits&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists git commits with diff preview, checkout action &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;, reset mixed &lt;code&gt;&amp;lt;C-r&amp;gt;m&lt;/code&gt;, reset soft &lt;code&gt;&amp;lt;C-r&amp;gt;s&lt;/code&gt; and reset hard &lt;code&gt;&amp;lt;C-r&amp;gt;h&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.git_bcommits&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists buffer&#39;s git commits with diff preview and checks them out on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.git_bcommits_range&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists buffer&#39;s git commits in a range of lines. Use options &lt;code&gt;from&lt;/code&gt; and &lt;code&gt;to&lt;/code&gt; to specify the range. In visual mode, lists commits for the selected lines&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.git_branches&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists all branches with log preview, checkout action &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;, track action &lt;code&gt;&amp;lt;C-t&amp;gt;&lt;/code&gt;, rebase action&lt;code&gt;&amp;lt;C-r&amp;gt;&lt;/code&gt;, create action &lt;code&gt;&amp;lt;C-a&amp;gt;&lt;/code&gt;, switch action &lt;code&gt;&amp;lt;C-s&amp;gt;&lt;/code&gt;, delete action &lt;code&gt;&amp;lt;C-d&amp;gt;&lt;/code&gt; and merge action &lt;code&gt;&amp;lt;C-y&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.git_status&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists current changes per file with diff preview and add action. (Multi-selection still WIP)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.git_stash&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists stash items in current repository with ability to apply them on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h3&gt;Treesitter Picker&lt;/h3&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Functions&lt;/th&gt; 
+   &lt;th&gt;Description&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.treesitter&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists Function names, variables, ... using treesitter &lt;a href=&quot;https://github.com/nvim-treesitter/nvim-treesitter/raw/main/CONTRIBUTING.md#locals&quot;&gt;&lt;code&gt;locals&lt;/code&gt; queries&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h3&gt;Lists Picker&lt;/h3&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Functions&lt;/th&gt; 
+   &lt;th&gt;Description&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.planets&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Use the telescope...&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.builtin&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists Built-in pickers and run them on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.reloader&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists Lua modules and reload them on &lt;code&gt;&amp;lt;cr&amp;gt;&lt;/code&gt;.&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;builtin.symbols&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Lists symbols inside a file &lt;code&gt;data/telescope-sources/*.json&lt;/code&gt; found in your rtp. More info and symbol sources can be found &lt;a href=&quot;https://github.com/nvim-telescope/telescope-symbols.nvim&quot;&gt;here&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h2&gt;Previewers&lt;/h2&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Previewers&lt;/th&gt; 
+   &lt;th&gt;Description&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;previewers.vim_buffer_cat.new&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Default previewer for files. Uses vim buffers&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;previewers.vim_buffer_vimgrep.new&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Default previewer for grep and similar. Uses vim buffers&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;previewers.vim_buffer_qflist.new&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Default previewer for qflist. Uses vim buffers&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;previewers.cat.new&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Terminal previewer for files. Uses &lt;code&gt;cat&lt;/code&gt;/&lt;code&gt;bat&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;previewers.vimgrep.new&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Terminal previewer for grep and similar. Uses &lt;code&gt;cat&lt;/code&gt;/&lt;code&gt;bat&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;previewers.qflist.new&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Terminal previewer for qflist. Uses &lt;code&gt;cat&lt;/code&gt;/&lt;code&gt;bat&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;The default previewers are from now on &lt;code&gt;vim_buffer_&lt;/code&gt; previewers. They use vim buffers for displaying files and use tree-sitter or regex for file highlighting.&lt;/p&gt; 
+&lt;p&gt;These previewers are using &lt;code&gt;vim.filetype&lt;/code&gt; to guess the filetype for the selected file. The guessing is done by inspecting the filename, the head of the file(shebang) and the tail of the file (modeline). If you have trouble with filetype detection you should read &lt;code&gt;:help vim.filetype&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;We need to do it manually because we can&#39;t determine the filetype in the traditional way: We don&#39;t do &lt;code&gt;bufload&lt;/code&gt; and instead read the file asynchronously with &lt;code&gt;vim.uv.fs_&lt;/code&gt; and attach only a highlighter; otherwise the speed of the previewer would slow down considerably.&lt;/p&gt; 
+&lt;p&gt;If you want to configure the &lt;code&gt;vim_buffer_&lt;/code&gt; previewer (e.g. you want the line to wrap), do this:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;vim.api.nvim_create_autocmd(&quot;User&quot;, {
+  pattern = &quot;TelescopePreviewerLoaded&quot;,
+  callback = function(args)
+    if args.data.filetype ~= &quot;help&quot; then
+      vim.wo.number = true
+    elseif args.data.bufname:match(&quot;*.csv&quot;) then
+      vim.wo.wrap = false
+    end
+  end,
+})
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;A data field is passed to the callback, which contains the filetype and the buffer name.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;{
+  title: string, # preview window title
+  filetype: string,
+  bufname: string,
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Sorters&lt;/h2&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Sorters&lt;/th&gt; 
+   &lt;th&gt;Description&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;sorters.get_fuzzy_file&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Telescope&#39;s default sorter for files&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;sorters.get_generic_fuzzy_sorter&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Telescope&#39;s default sorter for everything else&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;sorters.get_levenshtein_sorter&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Using Levenshtein distance algorithm (don&#39;t use 😄)&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;sorters.get_fzy_sorter&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Using fzy algorithm&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;sorters.fuzzy_with_index_bias&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Used to list stuff with consideration to when the item is added&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;A &lt;code&gt;Sorter&lt;/code&gt; is called by the &lt;code&gt;Picker&lt;/code&gt; on each item returned by the &lt;code&gt;Finder&lt;/code&gt;. It returns a number, which is equivalent to the &quot;distance&quot; between the current &lt;code&gt;prompt&lt;/code&gt; and the &lt;code&gt;entry&lt;/code&gt; returned by a &lt;code&gt;finder&lt;/code&gt;.&lt;/p&gt; 
+&lt;h2&gt;Layout (display)&lt;/h2&gt; 
+&lt;p&gt;Layout can be configured by choosing a specific &lt;code&gt;layout_strategy&lt;/code&gt; and specifying a particular &lt;code&gt;layout_config&lt;/code&gt; for that strategy. For more details on available strategies and configuration options, see &lt;code&gt;:help telescope.layout&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;Some options for configuring sizes in layouts are &quot;resolvable&quot;. This means that they can take different forms, and will be interpreted differently according to which form they take. For example, if we wanted to set the &lt;code&gt;width&lt;/code&gt; of a picker using the &lt;code&gt;vertical&lt;/code&gt; layout strategy to 50% of the screen width, we would specify that width as &lt;code&gt;0.5&lt;/code&gt;, but if we wanted to specify the &lt;code&gt;width&lt;/code&gt; to be exactly 80 characters wide, we would specify it as &lt;code&gt;80&lt;/code&gt;. For more details on resolving sizes, see &lt;code&gt;:help telescope.resolve&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;As an example, if we wanted to specify the layout strategy and width, but only for this instance, we could do something like:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;require(&#39;telescope.builtin&#39;).find_files({layout_strategy=&#39;vertical&#39;,layout_config={width=0.5}})
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;If we wanted to change the width for every time we use the &lt;code&gt;vertical&lt;/code&gt; layout strategy, we could add the following to our &lt;code&gt;setup()&lt;/code&gt; call:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;require(&#39;telescope&#39;).setup({
+  defaults = {
+    layout_config = {
+      vertical = { width = 0.5 }
+      -- other layout configuration here
+    },
+    -- other defaults configuration here
+  },
+  -- other configuration values here
+})
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Themes&lt;/h2&gt; 
+&lt;p&gt;Common groups of settings can be set up to allow for themes. We have some built in themes but are looking for more cool options.&lt;/p&gt; 
+&lt;p&gt;&lt;img src=&quot;https://i.imgur.com/SorAcXv.png&quot; alt=&quot;dropdown&quot; /&gt;&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Themes&lt;/th&gt; 
+   &lt;th&gt;Description&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;themes.get_dropdown&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;A list like centered list. &lt;a href=&quot;https://i.imgur.com/SorAcXv.png&quot;&gt;dropdown&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;themes.get_cursor&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://github.com/nvim-telescope/telescope.nvim/pull/878&quot;&gt;A cursor relative list.&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;themes.get_ivy&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Bottom panel overlay. &lt;a href=&quot;https://github.com/nvim-telescope/telescope.nvim/pull/771&quot;&gt;Ivy #771&lt;/a&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;p&gt;To use a theme, simply append it to a builtin function:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-vim&quot;&gt;nnoremap &amp;lt;Leader&amp;gt;f :lua require&#39;telescope.builtin&#39;.find_files(require(&#39;telescope.themes&#39;).get_dropdown({}))&amp;lt;cr&amp;gt;
+&quot; Change an option
+nnoremap &amp;lt;Leader&amp;gt;f :lua require&#39;telescope.builtin&#39;.find_files(require(&#39;telescope.themes&#39;).get_dropdown({ winblend = 10 }))&amp;lt;cr&amp;gt;
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Or use with a command:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-vim&quot;&gt;Telescope find_files theme=dropdown
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Or you can configure it in the pickers table in &lt;code&gt;telescope.setup&lt;/code&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;require(&#39;telescope&#39;).setup{
+  defaults = {
+    -- ...
+  },
+  pickers = {
+    find_files = {
+      theme = &quot;dropdown&quot;,
+    }
+  },
+  extensions = {
+    -- ...
+  }
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Themes should work with every &lt;code&gt;telescope.builtin&lt;/code&gt; function. If you wish to make a theme, check out &lt;code&gt;lua/telescope/themes.lua&lt;/code&gt;.&lt;/p&gt; 
+&lt;h2&gt;Vim Commands&lt;/h2&gt; 
+&lt;p&gt;All &lt;code&gt;telescope.nvim&lt;/code&gt; functions are wrapped in &lt;code&gt;vim&lt;/code&gt; commands for easy access, tab completions and setting options.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-vim&quot;&gt;&quot; Show all builtin pickers
+:Telescope
+
+&quot; Tab completion
+:Telescope |&amp;lt;tab&amp;gt;
+:Telescope find_files
+
+&quot; Setting options
+:Telescope find_files prompt_prefix=🔍
+
+&quot; If the option accepts a Lua table as its value, you can use, to connect each
+&quot; command string, e.g.: find_command, vimgrep_arguments are both options that
+&quot; accept a Lua table as a value. So, you can configure them on the command line
+&quot;like so:
+:Telescope find_files find_command=rg,--ignore,--hidden,--files prompt_prefix=🔍
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;for more information and how to realize more complex commands please read &lt;code&gt;:help telescope.command&lt;/code&gt;.&lt;/p&gt; 
+&lt;h2&gt;Autocmds&lt;/h2&gt; 
+&lt;p&gt;Telescope user autocmds:&lt;/p&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Event&lt;/th&gt; 
+   &lt;th&gt;Description&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;User TelescopeFindPre&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Do it before Telescope creates all the floating windows&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;User TelescopePreviewerLoaded&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Do it after Telescope previewer window is created&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;code&gt;User TelescopeResumePost&lt;/code&gt;&lt;/td&gt; 
+   &lt;td&gt;Do it after Telescope resume action is fully completed&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h2&gt;Extensions&lt;/h2&gt; 
+&lt;p&gt;Telescope provides the capabilities to create &amp;amp; register extensions, which improves telescope in a variety of ways.&lt;/p&gt; 
+&lt;p&gt;Some extensions provide integration with external tools, outside of the scope of &lt;code&gt;builtins&lt;/code&gt;. Others provide performance enhancements by using compiled C and interfacing directly with Lua over LuaJIT&#39;s FFI library.&lt;/p&gt; 
+&lt;p&gt;A list of community extensions can be found in the &lt;a href=&quot;https://github.com/nvim-telescope/telescope.nvim/wiki/Extensions&quot;&gt;Extensions&lt;/a&gt; wiki. Always read the README of the extension you want to install, but here is a general overview of how most extensions work.&lt;/p&gt; 
+&lt;h3&gt;Loading extensions&lt;/h3&gt; 
+&lt;p&gt;To load an extension, use the &lt;code&gt;load_extension&lt;/code&gt; function as shown in the example below:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;-- This will load fzy_native and have it override the default file sorter
+require(&#39;telescope&#39;).load_extension(&#39;fzy_native&#39;)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;You may skip explicitly loading extensions (they will then be lazy-loaded), but tab completions will not be available right away.&lt;/p&gt; 
+&lt;h3&gt;Accessing pickers from extensions&lt;/h3&gt; 
+&lt;p&gt;Pickers from extensions are added to the &lt;code&gt;:Telescope&lt;/code&gt; command under their respective name. For example:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-vim&quot;&gt;&quot; Run the `configurations` picker from nvim-dap
+Telescope dap configurations
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;They can also be called directly from Lua:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;-- Run the `configurations` picker from nvim-dap
+require(&#39;telescope&#39;).extensions.dap.configurations()
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;API&lt;/h2&gt; 
+&lt;p&gt;For writing your own picker and for information about the API please read the &lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/developers.md&quot;&gt;Developers Documentation&lt;/a&gt;.&lt;/p&gt; 
+&lt;h2&gt;Media&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.twitch.tv/teej_dv/clip/RichDistinctPlumberPastaThat&quot;&gt;What is Telescope? (Video)&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.twitch.tv/videos/756229115&quot;&gt;More advanced configuration (Video)&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=3WEAjCXFiiM&quot;&gt;telescope.nvim 0.1 reflection (Video)&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=8SqFt5h2Lsg&quot;&gt;Why Telescope? (Video)&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=guxLXcG1kzQ&quot;&gt;Telescope and Nvim 0.5 Intro (Video)&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Contributing&lt;/h2&gt; 
+&lt;p&gt;All contributions are welcome! Just open a pull request. Please read &lt;a href=&quot;https://raw.githubusercontent.com/nvim-telescope/telescope.nvim/master/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt;&lt;/p&gt; 
+&lt;h2&gt;Related Projects&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/folke/snacks.nvim/raw/main/docs/picker.md&quot;&gt;snacks.picker&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/nvim-mini/mini.pick&quot;&gt;mini.pick&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/ibhagwan/fzf-lua&quot;&gt;fzf-lua&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/junegunn/fzf.vim&quot;&gt;fzf.vim&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/Shougo/denite.nvim&quot;&gt;denite.nvim&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/liuchengxu/vim-clap&quot;&gt;vim-clap&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1cdfe807fbb5d21d05db89d31b27a54c74c651bf3facf27214cde643d871ccd7/nvim-telescope/telescope.nvim" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>folke/tokyonight.nvim</title>
+      <link>https://github.com/folke/tokyonight.nvim</link>
+      <description>&lt;p&gt;🏙 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins. Includes additional themes for Kitty, Alacritty, iTerm and Fish.&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;🏙 Tokyo Night&lt;/h1&gt; 
+&lt;p&gt;A dark and light &lt;a href=&quot;https://github.com/neovim/neovim&quot;&gt;Neovim&lt;/a&gt; theme written in &lt;a href=&quot;https://www.lua.org&quot;&gt;Lua&lt;/a&gt; ported from the &lt;a href=&quot;https://github.com/enkia/tokyo-night-vscode-theme&quot;&gt;Visual Studio Code TokyoNight&lt;/a&gt; theme. Includes &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/#-extras&quot;&gt;extra&lt;/a&gt; themes for &lt;a href=&quot;https://sw.kovidgoyal.net/kitty/conf.html&quot;&gt;Kitty&lt;/a&gt;, &lt;a href=&quot;https://github.com/alacritty/alacritty&quot;&gt;Alacritty&lt;/a&gt;, &lt;a href=&quot;https://iterm2.com/&quot;&gt;iTerm&lt;/a&gt; and &lt;a href=&quot;https://fishshell.com/docs/current/index.html&quot;&gt;Fish&lt;/a&gt;.&lt;/p&gt; 
+&lt;table width=&quot;100%&quot;&gt; 
+ &lt;tbody&gt;
+  &lt;tr&gt; 
+   &lt;th&gt;Moon&lt;/th&gt; 
+   &lt;th&gt;Storm&lt;/th&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td width=&quot;50%&quot;&gt; &lt;img src=&quot;https://user-images.githubusercontent.com/292349/190951628-10ba28a1-57ff-4479-8eab-47400a402242.png&quot; /&gt; &lt;/td&gt; 
+   &lt;td width=&quot;50%&quot;&gt; &lt;img src=&quot;https://user-images.githubusercontent.com/292349/115295095-3a9e5080-a10e-11eb-9aed-6054488c46ce.png&quot; /&gt; &lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Night&lt;/th&gt; 
+   &lt;th&gt;Day&lt;/th&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td width=&quot;50%&quot;&gt; &lt;img src=&quot;https://user-images.githubusercontent.com/292349/115295327-7afdce80-a10e-11eb-89b3-2591262bf95a.png&quot; /&gt; &lt;/td&gt; 
+   &lt;td width=&quot;50%&quot;&gt; &lt;img src=&quot;https://user-images.githubusercontent.com/292349/115996270-78c6c480-a593-11eb-8ed0-7d1400b058f5.png&quot; /&gt; &lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt;
+&lt;/table&gt; 
+&lt;h2&gt;✨ Features&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Supports the latest &lt;a href=&quot;https://github.com/neovim/neovim&quot;&gt;Neovim&lt;/a&gt; &lt;a href=&quot;https://github.com/neovim/neovim/releases/tag/v0.9.0&quot;&gt;0.9.0&lt;/a&gt; features.&lt;/li&gt; 
+ &lt;li&gt;Terminal colors.&lt;/li&gt; 
+ &lt;li&gt;Supports all major plugins.&lt;/li&gt; 
+ &lt;li&gt;Provides &lt;a href=&quot;https://github.com/folke/tokyonight.nvim&quot;&gt;TokyoNight&lt;/a&gt; &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/#-extras&quot;&gt;extras&lt;/a&gt; for numerous other applications.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;🎨 Supported Plugins&lt;/summary&gt; 
+ &lt;!-- plugins:start --&gt; 
+ &lt;table&gt; 
+  &lt;thead&gt; 
+   &lt;tr&gt; 
+    &lt;th&gt;Plugin&lt;/th&gt; 
+    &lt;th&gt;Source&lt;/th&gt; 
+   &lt;/tr&gt; 
+  &lt;/thead&gt; 
+  &lt;tbody&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/stevearc/aerial.nvim&quot;&gt;aerial.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/aerial.lua&quot;&gt;&lt;code&gt;aerial&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/dense-analysis/ale&quot;&gt;ale&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/ale.lua&quot;&gt;&lt;code&gt;ale&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/goolord/alpha-nvim&quot;&gt;alpha-nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/alpha.lua&quot;&gt;&lt;code&gt;alpha&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/romgrk/barbar.nvim&quot;&gt;barbar.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/barbar.lua&quot;&gt;&lt;code&gt;barbar&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/Saghen/blink.cmp&quot;&gt;blink.cmp&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/blink.lua&quot;&gt;&lt;code&gt;blink&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/akinsho/bufferline.nvim&quot;&gt;bufferline.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/bufferline.lua&quot;&gt;&lt;code&gt;bufferline&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/hrsh7th/nvim-cmp&quot;&gt;nvim-cmp&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/cmp.lua&quot;&gt;&lt;code&gt;cmp&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/Exafunction/codeium.nvim&quot;&gt;codeium.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/codeium.lua&quot;&gt;&lt;code&gt;codeium&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/zbirenbaum/copilot.lua&quot;&gt;copilot.lua&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/copilot.lua&quot;&gt;&lt;code&gt;copilot&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/mfussenegger/nvim-dap&quot;&gt;nvim-dap&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/dap.lua&quot;&gt;&lt;code&gt;dap&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/nvimdev/dashboard-nvim&quot;&gt;dashboard-nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/dashboard.lua&quot;&gt;&lt;code&gt;dashboard&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/folke/flash.nvim&quot;&gt;flash.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/flash.lua&quot;&gt;&lt;code&gt;flash&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/ibhagwan/fzf-lua&quot;&gt;fzf-lua&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/fzf.lua&quot;&gt;&lt;code&gt;fzf&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/airblade/vim-gitgutter&quot;&gt;vim-gitgutter&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/gitgutter.lua&quot;&gt;&lt;code&gt;gitgutter&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/lewis6991/gitsigns.nvim&quot;&gt;gitsigns.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/gitsigns.lua&quot;&gt;&lt;code&gt;gitsigns&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/lambdalisue/glyph-palette.vim&quot;&gt;glyph-palette.vim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/glyph-palette.lua&quot;&gt;&lt;code&gt;glyph-palette&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/MagicDuck/grug-far.nvim&quot;&gt;grug-far.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/grug-far.lua&quot;&gt;&lt;code&gt;grug-far&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/lukas-reineke/headlines.nvim&quot;&gt;headlines.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/headlines.lua&quot;&gt;&lt;code&gt;headlines&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/phaazon/hop.nvim&quot;&gt;hop.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/hop.lua&quot;&gt;&lt;code&gt;hop&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/RRethy/vim-illuminate&quot;&gt;vim-illuminate&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/illuminate.lua&quot;&gt;&lt;code&gt;illuminate&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/lukas-reineke/indent-blankline.nvim&quot;&gt;indent-blankline.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/indent-blankline.lua&quot;&gt;&lt;code&gt;indent-blankline&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/nvimdev/indentmini.nvim&quot;&gt;indentmini.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/indentmini.lua&quot;&gt;&lt;code&gt;indentmini&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/folke/lazy.nvim&quot;&gt;lazy.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/lazy.lua&quot;&gt;&lt;code&gt;lazy&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/ggandor/leap.nvim&quot;&gt;leap.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/leap.lua&quot;&gt;&lt;code&gt;leap&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/glepnir/lspsaga.nvim&quot;&gt;lspsaga.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/lspsaga.lua&quot;&gt;&lt;code&gt;lspsaga&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.animate&quot;&gt;mini.animate&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_animate.lua&quot;&gt;&lt;code&gt;mini_animate&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.clue&quot;&gt;mini.clue&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_clue.lua&quot;&gt;&lt;code&gt;mini_clue&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.completion&quot;&gt;mini.completion&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_completion.lua&quot;&gt;&lt;code&gt;mini_completion&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.cursorword&quot;&gt;mini.cursorword&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_cursorword.lua&quot;&gt;&lt;code&gt;mini_cursorword&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.deps&quot;&gt;mini.deps&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_deps.lua&quot;&gt;&lt;code&gt;mini_deps&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.diff&quot;&gt;mini.diff&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_diff.lua&quot;&gt;&lt;code&gt;mini_diff&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.files&quot;&gt;mini.files&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_files.lua&quot;&gt;&lt;code&gt;mini_files&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.hipatterns&quot;&gt;mini.hipatterns&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_hipatterns.lua&quot;&gt;&lt;code&gt;mini_hipatterns&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.icons&quot;&gt;mini.icons&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_icons.lua&quot;&gt;&lt;code&gt;mini_icons&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.indentscope&quot;&gt;mini.indentscope&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_indentscope.lua&quot;&gt;&lt;code&gt;mini_indentscope&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.jump&quot;&gt;mini.jump&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_jump.lua&quot;&gt;&lt;code&gt;mini_jump&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.map&quot;&gt;mini.map&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_map.lua&quot;&gt;&lt;code&gt;mini_map&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.notify&quot;&gt;mini.notify&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_notify.lua&quot;&gt;&lt;code&gt;mini_notify&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.operators&quot;&gt;mini.operators&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_operators.lua&quot;&gt;&lt;code&gt;mini_operators&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.pick&quot;&gt;mini.pick&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_pick.lua&quot;&gt;&lt;code&gt;mini_pick&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.starter&quot;&gt;mini.starter&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_starter.lua&quot;&gt;&lt;code&gt;mini_starter&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.statusline&quot;&gt;mini.statusline&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_statusline.lua&quot;&gt;&lt;code&gt;mini_statusline&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.surround&quot;&gt;mini.surround&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_surround.lua&quot;&gt;&lt;code&gt;mini_surround&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.tabline&quot;&gt;mini.tabline&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_tabline.lua&quot;&gt;&lt;code&gt;mini_tabline&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.test&quot;&gt;mini.test&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_test.lua&quot;&gt;&lt;code&gt;mini_test&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/echasnovski/mini.trailspace&quot;&gt;mini.trailspace&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/mini_trailspace.lua&quot;&gt;&lt;code&gt;mini_trailspace&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/SmiteshP/nvim-navic&quot;&gt;nvim-navic&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/navic.lua&quot;&gt;&lt;code&gt;navic&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/nvim-neo-tree/neo-tree.nvim&quot;&gt;neo-tree.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/neo-tree.lua&quot;&gt;&lt;code&gt;neo-tree&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/TimUntersberger/neogit&quot;&gt;neogit&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/neogit.lua&quot;&gt;&lt;code&gt;neogit&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/nvim-neotest/neotest&quot;&gt;neotest&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/neotest.lua&quot;&gt;&lt;code&gt;neotest&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/folke/noice.nvim&quot;&gt;noice.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/noice.lua&quot;&gt;&lt;code&gt;noice&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/rcarriga/nvim-notify&quot;&gt;nvim-notify&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/notify.lua&quot;&gt;&lt;code&gt;notify&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/kyazdani42/nvim-tree.lua&quot;&gt;nvim-tree.lua&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/nvim-tree.lua&quot;&gt;&lt;code&gt;nvim-tree&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/pwntester/octo.nvim&quot;&gt;octo.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/octo.lua&quot;&gt;&lt;code&gt;octo&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/HiPhish/rainbow-delimiters.nvim&quot;&gt;rainbow-delimiters.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/rainbow.lua&quot;&gt;&lt;code&gt;rainbow&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/MeanderingProgrammer/render-markdown.nvim&quot;&gt;render-markdown.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/render-markdown.lua&quot;&gt;&lt;code&gt;render-markdown&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/petertriho/nvim-scrollbar&quot;&gt;nvim-scrollbar&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/scrollbar.lua&quot;&gt;&lt;code&gt;scrollbar&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/folke/sidekick.nvim&quot;&gt;sidekick.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/sidekick.lua&quot;&gt;&lt;code&gt;sidekick&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/folke/snacks.nvim&quot;&gt;snacks.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/snacks.lua&quot;&gt;&lt;code&gt;snacks&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/justinmk/vim-sneak&quot;&gt;vim-sneak&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/sneak.lua&quot;&gt;&lt;code&gt;sneak&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/supermaven-inc/supermaven-nvim&quot;&gt;supermaven-nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/supermaven.lua&quot;&gt;&lt;code&gt;supermaven&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/nvim-telescope/telescope.nvim&quot;&gt;telescope.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/telescope.lua&quot;&gt;&lt;code&gt;telescope&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/nvim-treesitter/nvim-treesitter-context&quot;&gt;nvim-treesitter-context&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/treesitter-context.lua&quot;&gt;&lt;code&gt;treesitter-context&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/folke/trouble.nvim&quot;&gt;trouble.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/trouble.lua&quot;&gt;&lt;code&gt;trouble&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/vimwiki/vimwiki&quot;&gt;vimwiki&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/vimwiki.lua&quot;&gt;&lt;code&gt;vimwiki&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/folke/which-key.nvim&quot;&gt;which-key.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/which-key.lua&quot;&gt;&lt;code&gt;which-key&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/gbprod/yanky.nvim&quot;&gt;yanky.nvim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/lua/tokyonight/groups/yanky.lua&quot;&gt;&lt;code&gt;yanky&lt;/code&gt;&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+  &lt;/tbody&gt; 
+ &lt;/table&gt; 
+ &lt;!-- plugins:end --&gt; 
+&lt;/details&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;🍭 Extras&lt;/summary&gt; 
+ &lt;!-- extras:start --&gt; 
+ &lt;table&gt; 
+  &lt;thead&gt; 
+   &lt;tr&gt; 
+    &lt;th&gt;Tool&lt;/th&gt; 
+    &lt;th&gt;Extra&lt;/th&gt; 
+   &lt;/tr&gt; 
+  &lt;/thead&gt; 
+  &lt;tbody&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://git.sr.ht/~rjarry/aerc/&quot;&gt;Aerc&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/aerc&quot;&gt;extras/aerc&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://aider.chat&quot;&gt;Aider&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/aider&quot;&gt;extras/aider&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/alacritty/alacritty&quot;&gt;Alacritty&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/alacritty&quot;&gt;extras/alacritty&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/aristocratos/btop&quot;&gt;Btop++&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/btop&quot;&gt;extras/btop&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/dandavison/delta&quot;&gt;Delta&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/delta&quot;&gt;extras/delta&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://betterdiscord.app/&quot;&gt;(Better-)Discord&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/discord&quot;&gt;extras/discord&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://dunst-project.org/&quot;&gt;Dunst&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/dunst&quot;&gt;extras/dunst&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://eza.rocks&quot;&gt;eza&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/eza&quot;&gt;extras/eza&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://fishshell.com/docs/current/index.html&quot;&gt;Fish&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/fish&quot;&gt;extras/fish&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://fishshell.com/docs/current/interactive.html#syntax-highlighting&quot;&gt;Fish Themes&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/fish_themes&quot;&gt;extras/fish_themes&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://codeberg.org/dnkl/foot&quot;&gt;Foot&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/foot&quot;&gt;extras/foot&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://codeberg.org/dnkl/fuzzel&quot;&gt;Fuzzel&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/fuzzel&quot;&gt;extras/fuzzel&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/junegunn/fzf&quot;&gt;Fzf&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/fzf&quot;&gt;extras/fzf&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/google-gemini/gemini-cli&quot;&gt;Gemini CLI&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/gemini_cli&quot;&gt;extras/gemini_cli&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/ghostty-org/ghostty&quot;&gt;Ghostty&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/ghostty&quot;&gt;extras/ghostty&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/extrawurst/gitui&quot;&gt;GitUI&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/gitui&quot;&gt;extras/gitui&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://gitlab.gnome.org/GNOME/gnome-terminal&quot;&gt;GNOME Terminal&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/gnome_terminal&quot;&gt;extras/gnome_terminal&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://helix-editor.com/&quot;&gt;Helix&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/helix&quot;&gt;extras/helix&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://ish.app&quot;&gt;iSH &lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/ish&quot;&gt;extras/ish&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://iterm2.com/&quot;&gt;iTerm&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/iterm&quot;&gt;extras/iterm&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://sw.kovidgoyal.net/kitty/conf.html&quot;&gt;Kitty&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/kitty&quot;&gt;extras/kitty&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://konsole.kde.org/&quot;&gt;Konsole&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/konsole&quot;&gt;extras/konsole&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/jesseduffield/lazygit&quot;&gt;Lazygit&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/lazygit&quot;&gt;extras/lazygit&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://www.lua.org&quot;&gt;Lua Table for testing&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/lua&quot;&gt;extras/lua&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/sst/opencode&quot;&gt;opencode&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/opencode&quot;&gt;extras/opencode&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/badlogic/pi-mono&quot;&gt;pi&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/pi&quot;&gt;extras/pi&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://prismjs.com&quot;&gt;Prism&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/prism&quot;&gt;extras/prism&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://f1bonacc1.github.io/process-compose/&quot;&gt;process-compose&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/process_compose&quot;&gt;extras/process_compose&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/lxqt/qterminal&quot;&gt;QTerminal&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/qterminal&quot;&gt;extras/qterminal&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://slack.com&quot;&gt;Slack&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/slack&quot;&gt;extras/slack&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/aome510/spotify-player&quot;&gt;Spotify Player&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/spotify_player&quot;&gt;extras/spotify_player&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://www.sublimetext.com/docs/themes&quot;&gt;Sublime Text&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/sublime&quot;&gt;extras/sublime&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://tailwindcss.com&quot;&gt;Tailwind CSS (v4)&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/tailwindv4&quot;&gt;extras/tailwindv4&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://gnome-terminator.readthedocs.io/en/latest/config.html&quot;&gt;Terminator&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/terminator&quot;&gt;extras/terminator&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://termux.dev/&quot;&gt;Termux&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/termux&quot;&gt;extras/termux&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/gnunn1/tilix&quot;&gt;Tilix&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/tilix&quot;&gt;extras/tilix&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/tmux/tmux/wiki&quot;&gt;Tmux&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/tmux&quot;&gt;extras/tmux&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://vimhelp.org/&quot;&gt;Vim&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/vim&quot;&gt;extras/vim&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://vimium.github.io/&quot;&gt;Vimium&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/vimium&quot;&gt;extras/vimium&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://vivaldi.com&quot;&gt;Vivaldi&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/vivaldi&quot;&gt;extras/vivaldi&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://wezfurlong.org/wezterm/config/files.html&quot;&gt;WezTerm&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/wezterm&quot;&gt;extras/wezterm&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://aka.ms/terminal-documentation&quot;&gt;Windows Terminal&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/windows_terminal&quot;&gt;extras/windows_terminal&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://docs.xfce.org/apps/terminal/advanced&quot;&gt;Xfce Terminal&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/xfceterm&quot;&gt;extras/xfceterm&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://wiki.archlinux.org/title/X_resources&quot;&gt;Xresources&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/xresources&quot;&gt;extras/xresources&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/sxyazi/yazi&quot;&gt;Yazi&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/yazi&quot;&gt;extras/yazi&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://github.com/folke/zaly&quot;&gt;Zaly&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/zaly&quot;&gt;extras/zaly&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://pwmt.org/projects/zathura/&quot;&gt;Zathura&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/zathura&quot;&gt;extras/zathura&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+   &lt;tr&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://zellij.dev/&quot;&gt;Zellij&lt;/a&gt;&lt;/td&gt; 
+    &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/zellij&quot;&gt;extras/zellij&lt;/a&gt;&lt;/td&gt; 
+   &lt;/tr&gt; 
+  &lt;/tbody&gt; 
+ &lt;/table&gt; 
+ &lt;!-- extras:end --&gt; 
+&lt;/details&gt; 
+&lt;h2&gt;⚡️ Requirements&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://github.com/neovim/neovim&quot;&gt;Neovim&lt;/a&gt; &amp;gt;= &lt;a href=&quot;https://github.com/neovim/neovim/releases/tag/v0.8.0&quot;&gt;0.8.0&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;📦 Installation&lt;/h2&gt; 
+&lt;p&gt;Install the theme with your preferred package manager, such as &lt;a href=&quot;https://github.com/folke/lazy.nvim&quot;&gt;folke/lazy.nvim&lt;/a&gt;:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;{
+  &quot;folke/tokyonight.nvim&quot;,
+  lazy = false,
+  priority = 1000,
+  opts = {},
+}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;🚀 Usage&lt;/h2&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;vim.cmd[[colorscheme tokyonight]]
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-vim&quot;&gt;colorscheme tokyonight
+
+&quot; There are also colorschemes for the different styles.
+colorscheme tokyonight-night
+colorscheme tokyonight-storm
+colorscheme tokyonight-day
+colorscheme tokyonight-moon
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Some plugins need extra configuration to work with &lt;strong&gt;TokyoNight&lt;/strong&gt;.&lt;/p&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;Click here for more details&lt;/summary&gt; 
+ &lt;h3&gt;&lt;a href=&quot;https://github.com/utilyre/barbecue.nvim&quot;&gt;Barbecue&lt;/a&gt;&lt;/h3&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;-- Lua
+require(&#39;barbecue&#39;).setup {
+  -- ... your barbecue config
+  theme = &#39;tokyonight&#39;,
+  -- ... your barbecue config
+}
+&lt;/code&gt;&lt;/pre&gt; 
+ &lt;h3&gt;&lt;a href=&quot;https://github.com/nvim-lualine/lualine.nvim&quot;&gt;Lualine&lt;/a&gt;&lt;/h3&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;-- Lua
+require(&#39;lualine&#39;).setup {
+  options = {
+    -- ... your lualine config
+    theme = &#39;tokyonight&#39;
+    -- ... your lualine config
+  }
+}
+&lt;/code&gt;&lt;/pre&gt; 
+ &lt;h3&gt;&lt;a href=&quot;https://github.com/itchyny/lightline.vim&quot;&gt;Lightline&lt;/a&gt;&lt;/h3&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-vim&quot;&gt;&quot; Vim Script
+let g:lightline = {&#39;colorscheme&#39;: &#39;tokyonight&#39;}
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;/details&gt; 
+&lt;h2&gt;⚙️ Configuration&lt;/h2&gt; 
+&lt;div class=&quot;markdown-alert markdown-alert-important&quot;&gt;
+ &lt;p class=&quot;markdown-alert-title&quot;&gt;
+  &lt;svg class=&quot;octicon octicon-report mr-2&quot; viewbox=&quot;0 0 16 16&quot; version=&quot;1.1&quot; width=&quot;16&quot; height=&quot;16&quot; aria-hidden=&quot;true&quot;&gt;
+   &lt;path d=&quot;M0 1.75C0 .784.784 0 1.75 0h12.5C15.216 0 16 .784 16 1.75v9.5A1.75 1.75 0 0 1 14.25 13H8.06l-2.573 2.573A1.458 1.458 0 0 1 3 14.543V13H1.75A1.75 1.75 0 0 1 0 11.25Zm1.75-.25a.25.25 0 0 0-.25.25v9.5c0 .138.112.25.25.25h2a.75.75 0 0 1 .75.75v2.19l2.72-2.72a.749.749 0 0 1 .53-.22h6.5a.25.25 0 0 0 .25-.25v-9.5a.25.25 0 0 0-.25-.25Zm7 2.25v2.5a.75.75 0 0 1-1.5 0v-2.5a.75.75 0 0 1 1.5 0ZM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z&quot;&gt;&lt;/path&gt;
+  &lt;/svg&gt;Important&lt;/p&gt;
+ &lt;p&gt;Set the configuration &lt;strong&gt;BEFORE&lt;/strong&gt; loading the color scheme with &lt;code&gt;colorscheme tokyonight&lt;/code&gt;.&lt;/p&gt; 
+&lt;/div&gt; 
+&lt;p&gt;The theme offers four styles: &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/#storm&quot;&gt;storm&lt;/a&gt;, &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/#moon&quot;&gt;moon&lt;/a&gt;, &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/#night&quot;&gt;night&lt;/a&gt;, and &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/#day&quot;&gt;day&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;The &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/#day&quot;&gt;day&lt;/a&gt; style is used when &lt;code&gt;{ style = &quot;day&quot; }&lt;/code&gt; is passed to &lt;code&gt;setup(options)&lt;/code&gt; or when &lt;code&gt;vim.o.background = &quot;light&quot;&lt;/code&gt;.&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://github.com/folke/tokyonight.nvim&quot;&gt;TokyoNight&lt;/a&gt; uses the default options, unless &lt;code&gt;setup&lt;/code&gt; is explicitly called.&lt;/p&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;Default Options&lt;/summary&gt; 
+ &lt;!-- config:start --&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;---@class tokyonight.Config
+---@field on_colors fun(colors: ColorScheme)
+---@field on_highlights fun(highlights: tokyonight.Highlights, colors: ColorScheme)
+M.defaults = {
+  style = &quot;moon&quot;, -- The theme comes in three styles, `storm`, a darker variant `night` and `day`
+  light_style = &quot;day&quot;, -- The theme is used when the background is set to light
+  transparent = false, -- Enable this to disable setting the background color
+  terminal_colors = true, -- Configure the colors used when opening a `:terminal` in Neovim
+  styles = {
+    -- Style to be applied to different syntax groups
+    -- Value is any valid attr-list value for `:help nvim_set_hl`
+    comments = { italic = true },
+    keywords = { italic = true },
+    functions = {},
+    variables = {},
+    -- Background styles. Can be &quot;dark&quot;, &quot;transparent&quot; or &quot;normal&quot;
+    sidebars = &quot;dark&quot;, -- style for sidebars, see below
+    floats = &quot;dark&quot;, -- style for floating windows
+  },
+  day_brightness = 0.3, -- Adjusts the brightness of the colors of the **Day** style. Number between 0 and 1, from dull to vibrant colors
+  dim_inactive = false, -- dims inactive windows
+  lualine_bold = false, -- When `true`, section headers in the lualine theme will be bold
+
+  --- You can override specific color groups to use other groups or a hex color
+  --- function will be called with a ColorScheme table
+  ---@param colors ColorScheme
+  on_colors = function(colors) end,
+
+  --- You can override specific highlights to use other groups or a hex color
+  --- function will be called with a Highlights and ColorScheme table
+  ---@param highlights tokyonight.Highlights
+  ---@param colors ColorScheme
+  on_highlights = function(highlights, colors) end,
+
+  cache = true, -- When set to true, the theme will be cached for better performance
+
+  ---@type table&amp;lt;string, boolean|{enabled:boolean}&amp;gt;
+  plugins = {
+    -- enable all plugins when not using lazy.nvim
+    -- set to false to manually enable/disable plugins
+    all = package.loaded.lazy == nil,
+    -- uses your plugin manager to automatically enable needed plugins
+    -- currently only lazy.nvim is supported
+    auto = true,
+    -- add any plugins here that you want to enable
+    -- for all possible plugins, see:
+    --   * https://github.com/folke/tokyonight.nvim/tree/main/lua/tokyonight/groups
+    -- telescope = true,
+  },
+}
+&lt;/code&gt;&lt;/pre&gt; 
+ &lt;!-- config:end --&gt; 
+&lt;/details&gt; 
+&lt;h2&gt;🪓 Overriding Colors &amp;amp; Highlight Groups&lt;/h2&gt; 
+&lt;p&gt;How the highlight groups are calculated:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;&lt;code&gt;colors&lt;/code&gt; are determined based on your configuration, with the ability to override them using &lt;code&gt;config.on_colors(colors)&lt;/code&gt;.&lt;/li&gt; 
+ &lt;li&gt;These &lt;code&gt;colors&lt;/code&gt; are utilized to generate the highlight groups.&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;config.on_highlights(highlights, colors)&lt;/code&gt; can be used to override highlight groups.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;For default values of &lt;code&gt;colors&lt;/code&gt; and &lt;code&gt;highlights&lt;/code&gt;, please consult the &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/lua/tokyonight_storm.lua&quot;&gt;storm&lt;/a&gt;, &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/lua/tokyonight_moon.lua&quot;&gt;moon&lt;/a&gt;, &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/lua/tokyonight_night.lua&quot;&gt;night&lt;/a&gt;, and &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/lua/tokyonight_day.lua&quot;&gt;day&lt;/a&gt; themes.&lt;/p&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;Settings &amp;amp; Changing Colors&lt;/summary&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;require(&quot;tokyonight&quot;).setup({
+  -- use the night style
+  style = &quot;night&quot;,
+  -- disable italic for functions
+  styles = {
+    functions = {}
+  },
+  -- Change the &quot;hint&quot; color to the &quot;orange&quot; color, and make the &quot;error&quot; color bright red
+  on_colors = function(colors)
+    colors.hint = colors.orange
+    colors.error = &quot;#ff0000&quot;
+  end
+})
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;/details&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;Borderless Telescope&lt;/summary&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;require(&quot;tokyonight&quot;).setup({
+  on_highlights = function(hl, c)
+    local prompt = &quot;#2d3149&quot;
+    hl.TelescopeNormal = {
+      bg = c.bg_dark,
+      fg = c.fg_dark,
+    }
+    hl.TelescopeBorder = {
+      bg = c.bg_dark,
+      fg = c.bg_dark,
+    }
+    hl.TelescopePromptNormal = {
+      bg = prompt,
+    }
+    hl.TelescopePromptBorder = {
+      bg = prompt,
+      fg = prompt,
+    }
+    hl.TelescopePromptTitle = {
+      bg = prompt,
+      fg = prompt,
+    }
+    hl.TelescopePreviewTitle = {
+      bg = c.bg_dark,
+      fg = c.bg_dark,
+    }
+    hl.TelescopeResultsTitle = {
+      bg = c.bg_dark,
+      fg = c.bg_dark,
+    }
+  end,
+})
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;/details&gt; 
+&lt;details&gt; 
+ &lt;summary&gt;Fix &lt;code&gt;undercurls&lt;/code&gt; in Tmux&lt;/summary&gt; 
+ &lt;p&gt;To have undercurls show up and in color, add the following to your &lt;a href=&quot;https://github.com/tmux/tmux&quot;&gt;Tmux&lt;/a&gt; configuration file:&lt;/p&gt; 
+ &lt;pre&gt;&lt;code class=&quot;language-sh&quot;&gt;# Undercurl
+set -g default-terminal &quot;${TERM}&quot;
+set -as terminal-overrides &#39;,*:Smulx=\E[4::%p1%dm&#39;  # undercurl support
+set -as terminal-overrides &#39;,*:Setulc=\E[58::2::::%p1%{65536}%/%d::%p1%{256}%/%{255}%&amp;amp;%d::%p1%{255}%&amp;amp;%d%;m&#39;  # underscore colours - needs tmux-3.0
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;/details&gt; 
+&lt;h2&gt;🍭 Extras&lt;/h2&gt; 
+&lt;p&gt;Extra color configs for &lt;a href=&quot;https://sw.kovidgoyal.net/kitty/conf.html&quot;&gt;Kitty&lt;/a&gt;, &lt;a href=&quot;https://github.com/alacritty/alacritty&quot;&gt;Alacritty&lt;/a&gt;, &lt;a href=&quot;https://fishshell.com/docs/current/index.html&quot;&gt;Fish&lt;/a&gt;, &lt;a href=&quot;https://wezfurlong.org/wezterm/config/files.html&quot;&gt;WezTerm&lt;/a&gt;, &lt;a href=&quot;https://iterm2.com/&quot;&gt;iTerm&lt;/a&gt; and &lt;a href=&quot;https://codeberg.org/dnkl/foot&quot;&gt;foot&lt;/a&gt; can be found in &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/extras/&quot;&gt;extras&lt;/a&gt;. To use them, refer to their respective documentation.&lt;/p&gt; 
+&lt;p&gt;&lt;img src=&quot;https://user-images.githubusercontent.com/292349/115395546-d8d6f880-a198-11eb-98fb-a1194787701d.png&quot; alt=&quot;image&quot; /&gt;&lt;/p&gt; 
+&lt;p&gt;You can easily use the color palette for other plugins inside your &lt;a href=&quot;https://github.com/neovim/neovim&quot;&gt;Neovim&lt;/a&gt; configuration:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;local colors = require(&quot;tokyonight.colors&quot;).setup() -- pass in any of the config options as explained above
+local util = require(&quot;tokyonight.util&quot;)
+
+aplugin.background = colors.bg_dark
+aplugin.my_error = util.lighten(colors.red1, 0.3) -- number between 0 and 1. 0 results in white, 1 results in red1
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;🔥 Contributing&lt;/h2&gt; 
+&lt;p&gt;Pull requests are welcome! Please see &lt;a href=&quot;https://raw.githubusercontent.com/folke/tokyonight.nvim/main/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt; for guidelines on adding new extras and general contribution guidelines.&lt;/p&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/358671583/e3e54680-a10e-11eb-934a-a5b7e149e399" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ONElua/AutoPlugin2</title>
+      <link>https://github.com/ONElua/AutoPlugin2</link>
+      <description>&lt;p&gt;Next AutoPlugin 2&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;Autoplugin 2&lt;/h1&gt; 
+&lt;p&gt;Autoplugin for PS Vita and PlayStation TV.&lt;/p&gt; 
+&lt;h2&gt;Supported plugins&lt;/h2&gt; 
+&lt;p&gt;These lists reflect active entries in the &lt;a href=&quot;https://raw.githubusercontent.com/ONElua/AutoPlugin2/master/AUTOPLUG2/plugins/plugins.lua&quot;&gt;bundled Vita catalog&lt;/a&gt; and &lt;a href=&quot;https://raw.githubusercontent.com/ONElua/AutoPlugin2/master/AUTOPLUG2/plugins/plugins_psp.lua&quot;&gt;PSP/Adrenaline catalog&lt;/a&gt;. Names and author credits follow the catalogs; separate rows retain selectable variants. Names link to plugin documentation where the catalog provides a link.&lt;/p&gt; 
+&lt;p&gt;The online-update catalogs are &lt;a href=&quot;https://raw.githubusercontent.com/ONElua/AutoPlugin2/master/plugins/plugins.lua&quot;&gt;Vita&lt;/a&gt; and &lt;a href=&quot;https://raw.githubusercontent.com/ONElua/AutoPlugin2/master/plugins/plugins_psp.lua&quot;&gt;PSP/Adrenaline&lt;/a&gt;. Availability can differ with the installed app version and plugin updates. Being listed does not mean that a plugin works on every firmware or device, or that all plugins can be installed together. Check each plugin&#39;s requirements and the app&#39;s warnings before installing.&lt;/p&gt; 
+&lt;p&gt;Dependencies such as ioPlus and kuio may be installed alongside a plugin; they are not separate entries in these lists. Files bundled in the resources directory but commented out or absent from the active catalogs are not advertised as supported plugins here. iTLS-Enso and Battery Fixer are separate VPK downloads (see Optional settings), not plugin entries.&lt;/p&gt; 
+&lt;h3&gt;Vita kernel plugins&lt;/h3&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Plugin&lt;/th&gt; 
+   &lt;th&gt;File(s)&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SKGleba/0syscall6/master/README.md&quot;&gt;0syscall6 by SKGleba&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;0syscall6.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Ibrahim778/8BitVita/master/README.md&quot;&gt;8BitVita by Ibrahim778&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;8BitVita.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/TheOfficialFloW/Adrenaline/master/readme.md&quot;&gt;Adrenaline by TheOfficialFloW (Fix double touch)&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;adrenaline_kernel.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Yoti/AnalogsEnhancer/master/README.md&quot;&gt;AnalogsEnhancer by Rinnegatamante/Yoti&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;AnalogsEnhancer.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Hack-Usagi/AnalogStickDisable/master/README.md&quot;&gt;AnalogStickDisable by Hack-Usagi&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;AnalogStickDisable.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Hack-Usagi/AnalogStickDisable/master/README.md&quot;&gt;AnalogStickDisable Left Only by Hack-Usagi&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;AnalogStickDisable_LeftOnly.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Yoti/AnalogStickDisable/master/README.md&quot;&gt;AnalogStickDisable Left To Right by Yoti&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;AnalogStickDisable_LeftToRight.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Hack-Usagi/AnalogStickDisable/master/README.md&quot;&gt;AnalogStickDisable Right Only by Hack-Usagi&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;AnalogStickDisable_RightOnly.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Yoti/AnalogStickDisable/master/README.md&quot;&gt;AnalogStickDisable Right To Left by Yoti&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;AnalogStickDisable_RightToLeft.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Yoti/AnalogStickDisable/master/README.md&quot;&gt;AnalogStickDisable Swap Left To Right by Yoti&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;AnalogStickDisable_SwapLeftAndRight.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/fmudanyali/BetterTrackPlug/master/README.md&quot;&gt;BetterTrackPlug by fmudanyali&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;BetterTrackPlug.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/GrapheneCt/CapUnlocker/master/README.md&quot;&gt;CapUnlocker by GrapheneCt&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;CapUnlocker.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://silica.codes/Li/cidspoofer/raw/branch/master/README.md&quot;&gt;cidSpoofer by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;cidSpoof.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/GrapheneCt/Affinity-Changer/master/README.md&quot;&gt;Cpu Affinity Changer by GrapheneCt&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;CpuAffinityChanger.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Princess-of-Sleeping/PSP2-CustomBootSplash/master/README.md&quot;&gt;Custom Boot Splash by Princess of Sleeping&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;custom_boot_splash.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/MERLev/ds34vita/master/README.md&quot;&gt;ds34vita by MERLev&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;ds34vita.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/xerpi/ds3vita/hooks/README.md&quot;&gt;ds3vita by xerpi&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;ds3vita.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/MERLev/ds4touch/master/README.md&quot;&gt;ds4touch by MERLev&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;ds4touch.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/xerpi/ds4vita/master/README.md&quot;&gt;ds4vita by xerpi&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;ds4vita.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/OperationNT414C/DSMotion/master/README.md&quot;&gt;DSMotion by OperationNT414C&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;dsmotion.skprx&lt;/code&gt;, &lt;code&gt;dsmotion.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/cuevavirus/AddcontIDDumper/master/README.md&quot;&gt;Dumping addcont IDs by cuevavirus&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;aciddumper.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/TheOfficialFloW/dejavu/master/README.md&quot;&gt;déjàvu: Vita SaveState Plugin by TheOfficialFloW&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;dejavu.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/TheOfficialFloW/FdFix/master/README.md&quot;&gt;FdFix by TheOfficialFloW&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;fd_fix.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/teakhanirons/lolita500/master/README.md&quot;&gt;lolita444 by teakhanirons&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;lolita444.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/teakhanirons/lolita500/master/README.md&quot;&gt;lolita500 by teakhanirons&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;lolita500.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Rufis01/MAFU-I/refs/heads/master/README.MD&quot;&gt;Magic Automatic Fake User Input by Rufis01&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;MAFUinput.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/TheOfficialFloW/MiniVitaTV/master/README.md&quot;&gt;MiniVitaTV by TheOfficialFloW&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;minivitatv.skprx&lt;/code&gt;, &lt;code&gt;ds3.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/cuevavirus/MusicPremium/master/README.md&quot;&gt;Music Premium by cuevavirus&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;music_premium.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://silica.codes/Li/noavls/raw/branch/master/README.md&quot;&gt;NoAVLS by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;noavls.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/falkenhawk/noled/refs/heads/master/README.md&quot;&gt;noled by reprep/falkenhawk&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;noled.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/TheOfficialFloW/NoNpDrm/master/readme.md&quot;&gt;NoNpDrm by TheOfficialFloW&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;nonpdrm.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SuleMareVientu/NoNpDrm-LMAN/refs/heads/main/readme.md&quot;&gt;NoNpDrm Unofficial by LMAN/SuleMareVientu&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;nonpdrm_un.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Electry/NoPowerLimitsVita/master/README.md&quot;&gt;NoPowerLimits by Electry&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;NoPowerLimits.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/frangarcj/NoPsmDrm/master/README.md&quot;&gt;NoPsmDrm by frangarcj&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;nopsmdrm.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/LiEnby/NoPspEmuDrm/main/README.md&quot;&gt;NoPspEmuDrm by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;NoPspEmuDrm_kern.skprx&lt;/code&gt;, &lt;code&gt;NoPspEmuDrm_user.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/PSP-Arkfive/NoPspEmuDrmArkMod/refs/heads/main/README.md&quot;&gt;NoPspEmuDrm Mod ARK-V&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;NoPspEmuDrm_kern_mod.skprx&lt;/code&gt;, &lt;code&gt;NoPspEmuDrm_user_mod.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/NamelessGhoul0/nosleep/master/README.md&quot;&gt;nosleep by NamelessGhoul0&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;nosleep.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/psv-plugins-archive/PocketstationUnlocker/refs/heads/master/README.md&quot;&gt;PocketStationUnlocker by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;pocketstationunlocker.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/psv-plugins-archive/psonescrot/refs/heads/master/README.md&quot;&gt;PSOneScrot by cuevavirus&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;psonescrot.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Electry/PSVshell/master/README.md&quot;&gt;PSVshell by Electry&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;PSVshell.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/RaanGi/PSVshell/refs/heads/master/README.md&quot;&gt;PSVshell by RaanGi&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;PSVshell_mod.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/GrapheneCt/PSVshellPlus/main/README.md&quot;&gt;PSVshellPlus by GrapheneCt&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;PSVshellPlus_Kernel.skprx&lt;/code&gt;, &lt;code&gt;PSVshellPlus_Shell.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/dots-tb/reF00D/master/README.md&quot;&gt;reF00D by FAPS Team&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;reF00D.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/dots-tb/rePatch-reDux0/master/README.md&quot;&gt;Repatch by dots-tb&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;repatch.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/dots-tb/rePatch-reDux0/master/README.md&quot;&gt;Repatch by dots-tb&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;repatch_4.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/SonicMastr/rePatch-reLoaded/master/README.md&quot;&gt;Repatch reLoaded by SonicMastr&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;repatch_ex.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/MERLev/reVita/master/README.md&quot;&gt;reVita by MERLev&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;reVita.skprx&lt;/code&gt;, &lt;code&gt;ioplus.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/psv-plugins-archive/sharpscale/refs/heads/master/README.md&quot;&gt;Sharpscale by cuevavirus&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;sharpscale.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/psv-plugins-archive/staybright/refs/heads/master/README.md&quot;&gt;Staybrightby cuevavirus&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;staybright.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/RealYoti/StorageMgr/master/README.md&quot;&gt;StorageMgr by CelesteBlue &amp;amp; Yoti (SD2VITA)&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;storagemgr.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/isage/tvikey/master/README.md&quot;&gt;tvikey by isage&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;tvikey.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/xerpi/vita-udcd-uvc/master/README.md&quot;&gt;udcd_uvc by xerpi&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;udcd_uvc.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/xerpi/vita-udcd-uvc/master/README.md&quot;&gt;udcd_uvc LCD by xerpi&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;udcd_uvc_lcd_off.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/xerpi/vita-udcd-uvc/master/README.md&quot;&gt;udcd_uvc OLED by xerpi&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;udcd_uvc_oled_off.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/yifanlu/usbmc/master/README.md&quot;&gt;usbmc by yifanlu&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;usbmc.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/yifanlu/usbmc/master/README.md&quot;&gt;usbmc Mod by DevDavisNunez&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;usbmcm.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://silica.codes/Li/videodebug/raw/branch/master/README.md&quot;&gt;VideoDebug by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;videoDebug.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/xerpi/viimote/master/README.md&quot;&gt;viimote by xerpi&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;viimote.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/juanjsebgarcia/vita-turbo-wifi/main/README.md&quot;&gt;vita-turbo-wifi by juanjsebgarcia&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;wifiturbo_kernel.skprx&lt;/code&gt;, &lt;code&gt;wifiturbo.suprx&lt;/code&gt;, &lt;code&gt;wifiturbo_settings.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/devnoname120/vitabright/master/README.md&quot;&gt;Vitabright by devnoname120&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vitabright.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/gabew100/VitaBtFix/refs/heads/main/README.md&quot;&gt;VitaBtFix by gabew100&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vitabtfix.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/r0ah/vitacheat/master/README.md&quot;&gt;Vitacheat by FinalCheat&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vitacheat.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/r0ah/vitacheat/master/README.md&quot;&gt;Vitacheat by FinalCheat&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vitacheat360.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Hydr8gon/VitaControl/master/README.md&quot;&gt;VitaControl by Hydr8gon&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vitacontrol.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/mswlandi/vitakeyboard/master/README.md&quot;&gt;VitaKeyboard by MarkOfTheLand&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;hidkeyboard.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/carlelieser/vitapad/main/README.md&quot;&gt;VitaPad by carlelieser&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vitapad.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Electry/VitaPresence/refs/heads/master/README.md&quot;&gt;VitaPresence by Electry&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;VitaPresence.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/xerpi/vitastick/master/README.md&quot;&gt;vitastick by xerpi&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vitastick.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/isage/vixen/master/README.md&quot;&gt;ViXEn by isage&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vixen.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/CallmeBK/VolLightbarCtrlWithDS4/master/README.md&quot;&gt;VolLightbarCtrlWithDS4 by CallmeBK&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;VolLightbarCtrlWithDS4.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/LiEnby/vshPatch/master/README.md&quot;&gt;vshPatch by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vshPatch.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Ibrahim778/X1Vita/master/README.md&quot;&gt;X1Vita by Ibrahim778&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;X1Vita.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h3&gt;Vita shell plugins&lt;/h3&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Plugin&lt;/th&gt; 
+   &lt;th&gt;File(s)&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Ibrahim778/QuickMenuReborn/vdsuite/README.md&quot;&gt;(QuickMenuReborn) by Ibrahim778&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;QuickMenuReborn.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Ibrahim778/DolceWiFi/master/README.md&quot;&gt;(QuickMenuReborn) DolceWiFi by Ibrahim778&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;QuickMenuReborn.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Ibrahim778/QuickLauncher/master/README.md&quot;&gt;(QuickMenuReborn) QuickLauncher by Ibrahim778&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;QuickMenuReborn.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Robpol86/vitaQmBluetooth/master/README.md&quot;&gt;(QuickMenuReborn) vitaQmBluetooth by Robpol86&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;QuickMenuReborn.suprx&lt;/code&gt;, &lt;code&gt;vitaQmBluetooth.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/TheOfficialFloW/VitaTweaks/master/README.md&quot;&gt;Custom Warning by TheOfficialFloW (VitaTweaks)&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;custom_warning.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://silica.codes/Li/dolcepolce/raw/branch/master/README.md&quot;&gt;DolcePolce by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;DolcePolce.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/TheOfficialFloW/VitaTweaks/master/README.md&quot;&gt;Download Enabler by TheOfficialFloW (VitaTweaks)&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;download_enabler.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/joel16/dt2s-vita/main/README.md&quot;&gt;dt2s-vita by joel16&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;dt2s_statusbar.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/teakhanirons/ftpeverywhere/master/README.md&quot;&gt;ftpeverywhere by teakhanirons&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;ftpeverywhere.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/devnoname120/livearea_nolimits/master/README.md&quot;&gt;LiveArea NoLimits by devnoname120&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;livearea_nolimits.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/GrapheneCt/LowMemMode/master/README.md&quot;&gt;LowMemMode by GrapheneCt&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;LowMemMode.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/TheOfficialFloW/VitaTweaks/master/README.md&quot;&gt;NoLockScreen by TheOfficialFloW (VitaTweaks)&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;nolockscreen.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/GrapheneCt/NoSharedFb/master/README.md&quot;&gt;NoSharedFb by GrapheneCt&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;NoSharedFb.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/TheOfficialFloW/VitaTweaks/master/README.md&quot;&gt;NoTrophyMsg by TheOfficialFloW (VitaTweaks)&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;notrophymsg.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Rinnegatamante/NoTrpDrm/master/README.md&quot;&gt;NoTrpDrm by Rinnegatamante&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;NoTrpDrm.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/GrapheneCt/PasteUnlock/main/README.md&quot;&gt;PasteUnlock by GrapheneCt&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;PasteUnlock.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/xyzz/pngshot/master/README.md&quot;&gt;pngshot by xyzz&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;pngshot.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Princess-of-Sleeping/psp2wpp/master/README.md&quot;&gt;psp2wpp by Princess of Sleeping&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;psp2wpp.suprx&lt;/code&gt;, &lt;code&gt;ux0:data/waveparams/&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/GrapheneCt/QAscreenshot/master/README.md&quot;&gt;QAscreenshot by GrapheneCt&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;QAscreenshot.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/VitaArchive/QuickMenuPlus/refs/heads/main/README.md&quot;&gt;Quick Menu Plus by GrayJack (Original by cuevavirus)&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;quickmenuplus.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/cuevavirus/Quietshot/master/README.md&quot;&gt;Quietshot by cuevavirus&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;quietshot.suprx&lt;/code&gt;, &lt;code&gt;quietshot.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://silica.codes/Li/reskype/raw/branch/master/README.md&quot;&gt;reSkype by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;reSkype.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nowrep/vita-shellbat/master/README.md&quot;&gt;Shellbat by nowrep&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;shellbat.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nowrep/vita-shellbat/master/README.md&quot;&gt;Shellbat Mod by devnoname120&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;shellbat_mod.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/OperationNT414C/ShellSecBat/master/README.md&quot;&gt;Shellsecbat by OperationNT414C&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;shellsecbat.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/GrapheneCt/TransparentImpose/master/README.md&quot;&gt;TransparentImpose by GrapheneCt&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;TrImpose.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/FMudanyali/TrophyShot/master/README.md&quot;&gt;TrophyShot by FMudanyali&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;TrophyShot.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Ibrahim778/USBDisable/master/README.md&quot;&gt;USBDisable by Ibrahim778&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;USBDisable.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Applelo/vFlux/master/README.md&quot;&gt;Vflux by Applelo&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vflux.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/devnoname120/vitacompanion/master/README.md&quot;&gt;Vitacompanion by devnoname120&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vitacompanion.suprx&lt;/code&gt;, &lt;code&gt;vitacompanion_kernel.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/cuevavirus/jav/master/README.md&quot;&gt;volume_profile by cuevavirus&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;jav.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h3&gt;Vita application and title-specific plugins&lt;/h3&gt; 
+&lt;table&gt; 
+ &lt;thead&gt; 
+  &lt;tr&gt; 
+   &lt;th&gt;Plugin&lt;/th&gt; 
+   &lt;th&gt;File(s)&lt;/th&gt; 
+  &lt;/tr&gt; 
+ &lt;/thead&gt; 
+ &lt;tbody&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/isage/adrenaline_usb_enabler/master/README.md&quot;&gt;Adrenaline usb enabler by isage&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;adrenaline_usb_enabler.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/isage/alienhook/master/README.md&quot;&gt;Alien Shooter DLC unlocker by isage&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;alienhook.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://silica.codes/Li/freepsm/raw/branch/master/README.md&quot;&gt;FreePSM by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;FreePSM.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/junminlee2004/GR544P/refs/heads/main/README.md&quot;&gt;Gravity Rush 544p by junminlee2004&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;GR544P.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/GrapheneCt/HonRipper/master/README.md&quot;&gt;HonRipper by GrapheneCt&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;HonRipper.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://silica.codes/Li/LiveSky/raw/branch/main/README.md&quot;&gt;LiveSky by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;LiveSky.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/joel16/PSV-VSH-Menu/master/README.md&quot;&gt;PSV-VSH MENU by joel16&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vsh.suprx&lt;/code&gt;, &lt;code&gt;kuio.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/technicaljicama/ReHomeArcade/refs/heads/main/README.md&quot;&gt;ReHomeArcade by technicaljicama&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;ReHomeArcade.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/MERLev/remaPSV2/master/README.md&quot;&gt;remaPSV by MERLev&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;remaPSV2.suprx&lt;/code&gt;, &lt;code&gt;ioplus.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/dots-tb/reScreeny/master/README.md&quot;&gt;reScreeny by dots_tb&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;reScreeny.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://silica.codes/Li/restorepsmdev/raw/branch/main/README.md&quot;&gt;restorepsmdev by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;restorepsmdev.suprx&lt;/code&gt;, &lt;code&gt;restorepsmdev.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/KuromeSan/ScoreHax/master/README.md&quot;&gt;ScoreHax by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;ScoreHax.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Princess-of-Sleeping/sysident/refs/heads/master/README.md&quot;&gt;Sysident by Princess of Sleeping&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;sysident.suprx&lt;/code&gt;, &lt;code&gt;sysident.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://silica.codes/Li/trophax/raw/branch/master/README.md&quot;&gt;TropHAX by Li&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;trophax2.0.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Electry/VGi/master/README.md&quot;&gt;VGi by Electry&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;VGi.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Freakler/vita-macspoofer/master/README.md&quot;&gt;vita-macspoofer by Freakler&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;macspoofer.suprx&lt;/code&gt;, &lt;code&gt;macspoofer.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/MuxaJlbl4/Vita-Nearest-Neighbour/main/README.md&quot;&gt;Vita-Nearest-Neighbour by MuxaJlbl4&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;VitaNearestNeighbour.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/nowrep/vita-ps4linkcontrols/master/README.md&quot;&gt;vita-ps4linkcontrols by nowrep&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;ps4linkcontrols.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/VictorGamer072YT/vita3g-disable/main/README.md&quot;&gt;Vita3g-disable by VictorGamer072YT&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;vita3g-disable.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Electry/VitaGrafix/master/README.md&quot;&gt;VitaGrafix by Electry&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;VitaGrafix.suprx&lt;/code&gt;, &lt;code&gt;ioplus.skprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+  &lt;tr&gt; 
+   &lt;td&gt;&lt;a href=&quot;https://raw.githubusercontent.com/GrapheneCt/Volume-Control-Pack/master/README.md&quot;&gt;Volume Control Pack by GrapheneCt&lt;/a&gt;&lt;/td&gt; 
+   &lt;td&gt;&lt;code&gt;ModalVol.suprx&lt;/code&gt;&lt;/td&gt; 
+  &lt;/tr&gt; 
+ &lt;/tbody&gt; 
+&lt;/table&gt; 
+&lt;h3&gt;Changelog 2.20&lt;/h3&gt; 
+&lt;h2&gt;New Plugins&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;vita-turbo-wifi&lt;/strong&gt; by juanjsebgarcia (v0.7.0) — kernel + main + NPXS10015 settings&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;LiveArea NoLimits&lt;/strong&gt; by devnoname120 (v2.1.0) — raises LiveArea limits (50 pages, 500 top-level icons, 4000 apps)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Fixes&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Multi-section plugins&lt;/strong&gt;: install/uninstall support for plugins with 3 paths (path/path2/path3) and for plugins that reuse path2 in a third section&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;ioplus dependency&lt;/strong&gt;: uninstalling ioplus shows dependents and asks to remove them; uninstalling a dependent keeps ioplus if another plugin still needs it&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;NoPspEmuDrm mutual exclusion&lt;/strong&gt;: fixed incorrect path (&lt;code&gt;mod_NoPspEmuDrm_user_mod.suprx&lt;/code&gt; → &lt;code&gt;NoPspEmuDrm_user_mod.suprx&lt;/code&gt;); uninstalling one version removes the other&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;README&lt;/strong&gt;: no longer loads automatically on plugin info; press Triangle to show it&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Atomic config write&lt;/strong&gt;: &lt;code&gt;tai.sync()&lt;/code&gt; writes to a temp file, verifies, then replaces (prevents corrupted config.txt on power loss)&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;tai.repair&lt;/strong&gt;: converted from recursive to loop (same result, safer on large configs)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Improvements&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;Autoboot&lt;/strong&gt;: &quot;Current:&quot; label now uses language string (&lt;code&gt;AUTOBOOT_CURRENT&lt;/code&gt;)&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;README indicator&lt;/strong&gt;: triangle button shows &quot;Show README&quot; (translated in all langs)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.19&lt;/h3&gt; 
+&lt;h2&gt;Version Updates&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;NoNpDrm Unofficial&lt;/strong&gt;: &lt;code&gt;v1.4&lt;/code&gt; → &lt;code&gt;v1.5&lt;/code&gt; — now credited to &lt;strong&gt;SuleMareVientu&lt;/strong&gt; (current maintainer of the fork).&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;noled&lt;/strong&gt;: &lt;code&gt;v1.1&lt;/code&gt; → &lt;code&gt;v2.2&lt;/code&gt; — now credited to &lt;strong&gt;falkenhawk&lt;/strong&gt; (current maintainer of the fork)..&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;vixen&lt;/strong&gt;: &lt;code&gt;v1.5&lt;/code&gt; → &lt;strong&gt;&lt;code&gt;v2.0&lt;/code&gt;&lt;/strong&gt; (major update).&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;Vitacompanion&lt;/strong&gt;: &lt;code&gt;v1.00&lt;/code&gt; → &lt;code&gt;v1.06&lt;/code&gt; — now includes a &lt;strong&gt;second file&lt;/strong&gt; (&lt;code&gt;vitacompanion_kernel.skprx&lt;/code&gt;), adding kernel-level support.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;USBDisable&lt;/strong&gt;: &lt;code&gt;v3.02&lt;/code&gt; → &lt;code&gt;v3.03&lt;/code&gt;.&lt;/li&gt; 
+ &lt;li&gt;&lt;strong&gt;ioplus.skprx&lt;/strong&gt; (shared file, a dependency for several plugins): standardized on the &lt;strong&gt;FAPS Team / CelesteBlue&lt;/strong&gt; version (ioPlus 0.1)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Fixes&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;strong&gt;VPKs&lt;/strong&gt;: fixed a bug in the downloads section that prevented &lt;code&gt;.vpk&lt;/code&gt; files from downloading correctly.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.18&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Search plugin option for TheHeroGAC&lt;/li&gt; 
+ &lt;li&gt;Updated NoPspEmuDrm mod for ARK-V (Acid_Snake)&lt;/li&gt; 
+ &lt;li&gt;Added GR544P plugin by junminlee2004 (Miscellaneous plugins section)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.17&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added ARK-4&#39;s ef2uma and ef2xmc plugins.&lt;/li&gt; 
+ &lt;li&gt;Updated Quick Menu Plus v3.0.0 plugin by GrayJack (Original by Cuevavirus).&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.16&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Fixed error Portuguese language&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.15&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Default pvf font for Polish.&lt;/li&gt; 
+ &lt;li&gt;Added PSVshell mod by RaanGi.&lt;/li&gt; 
+ &lt;li&gt;Added NoPspEmuDrm mod by Kethen.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.14&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Removed IOStaging plugin by bythos14.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.13&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;FIX LittleBigPlanet cartridge detection.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.12&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Update Allefresher to v1.0.1 (custom servers for lbp)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.11&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added Miscellaneous plugins section, available High-Def enhancer, DLC enabler &amp;amp; LBP server access plugins&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.10&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Fixed error when you do not have the games installed: Persona 4 Golden, Catherine and Alien Shooter&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.09&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Fix Vitacheat plugins for 3.65/3.60&lt;/li&gt; 
+ &lt;li&gt;Added Iostaging, vitapad and alienhook plugins&lt;/li&gt; 
+ &lt;li&gt;Section HD patches and DLC Unlocker: Here you will find the HD plugins for persona 4 golden and catherine. Also the Alien Shooter DLC Unlocker plugin.&lt;/li&gt; 
+ &lt;li&gt;Section Customize plugins: Here you can customize some plugins that you have installed: Autoboot, Custom Warning, Custom Boot Splash, Quickmenu Plus, Trimpose&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.08&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Re-Added plugins updates for autoplugin II v2.00+&lt;/li&gt; 
+ &lt;li&gt;Fix plugins updates with the Catherine: Full Body HD, Persona 4 Golden HD and Vita Nearest Neighbour.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.07&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Fixed error when installing the Quicklauncher plugin&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.06&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added pspdoc plugin by qwikrazor87&lt;/li&gt; 
+ &lt;li&gt;Removed MikuAR v1.0 plugin by Avellea&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.05&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Fixed bug with online download of plugins for psp&lt;/li&gt; 
+ &lt;li&gt;Added tvikey by Isagi&lt;/li&gt; 
+ &lt;li&gt;Added adrenaline_usb_enabler by Isagi&lt;/li&gt; 
+ &lt;li&gt;Added NoPspEmuDrm by LiEnby&lt;/li&gt; 
+ &lt;li&gt;Added psp_gta_trophies by Freakler&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.04&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Re-Added Vita Nearest Neighbour plugin by MuxaJlbl4&lt;/li&gt; 
+ &lt;li&gt;Added MikuAR v1.0 plugin by Avellea&lt;/li&gt; 
+ &lt;li&gt;Updated Vixen v1.4 plugin by isage&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.03&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added support for QuickmenuReborn addons&lt;/li&gt; 
+ &lt;li&gt;Added Dolcewifi plugin (PSVita TV)&lt;/li&gt; 
+ &lt;li&gt;Updated QuickLauncher plugin&lt;/li&gt; 
+ &lt;li&gt;Updated VolLightbarCtrlWithDS4 plugin&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.02&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added npdrm free mod and nploader mod (psp plugins)-&lt;/li&gt; 
+ &lt;li&gt;Updated vixen and psp2wpp plugins&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.01&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Goodbye snow (only at late december)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 2.00&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Now the installed plugins will display their installed version, for older plugin versions will be displayed as unknown.&lt;/li&gt; 
+ &lt;li&gt;Automatic plugins updates will happen only if the newest Autoplugin2 version is installed.&lt;/li&gt; 
+ &lt;li&gt;Sharkf00 replaced by ShaRKBR33D.&lt;/li&gt; 
+ &lt;li&gt;Added ONEMenu for psvita in the download section.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.29&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Fixed error when updating languages.&lt;/li&gt; 
+ &lt;li&gt;Added korean language support.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.28&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Multiselection for bundle plugin installation has been disabled.&lt;/li&gt; 
+ &lt;li&gt;When installing a plugin, the corresponding readme file will be shown if it has one at github.&lt;/li&gt; 
+ &lt;li&gt;Autoplugin2 will download plugin updates (if nedeed) when the app is started.&lt;/li&gt; 
+ &lt;li&gt;Download section works again.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.27&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added PSVshellPlus v1.2 by GrapheneCt&lt;/li&gt; 
+ &lt;li&gt;Fixed Revita v1.08 by MERLev&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.26&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added QuickLauncher v1.3 (QuickMenuReborn) by Ibrahim778&lt;/li&gt; 
+ &lt;li&gt;Added CapUnlocker v1.4 by GrapheneCt&lt;/li&gt; 
+ &lt;li&gt;Added PasteUnlock v1.0 by GrapheneCt&lt;/li&gt; 
+ &lt;li&gt;Added Repatch reLoaded v1.2 Hotfix by SonicMastr&lt;/li&gt; 
+ &lt;li&gt;Updated VitaBright v2.0 by devnoname120&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.25&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Delete ds5vita.skprx&lt;/li&gt; 
+ &lt;li&gt;Another useless system update&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.24&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added option &quot;Downloads&quot;&lt;/li&gt; 
+ &lt;li&gt;Added ReSavedata plugin by Princess of Sleeping v1.0&lt;/li&gt; 
+ &lt;li&gt;Added option to install Yamt vpk (Downloads option)&lt;/li&gt; 
+ &lt;li&gt;Removed Lolicon plugin&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.23&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added option to configure Vita Nearest Neighbour plugin by gameid or in section ALL&lt;/li&gt; 
+ &lt;li&gt;Updated Music Premium plugin to v1.06&lt;/li&gt; 
+ &lt;li&gt;Turbopad plugin got replaced by Turbopad mod by yoti&lt;/li&gt; 
+ &lt;li&gt;Updated Ref00d plugin to v1.1&lt;/li&gt; 
+ &lt;li&gt;Added Fruitpeel plugin&lt;/li&gt; 
+ &lt;li&gt;Warning message on how to boot the psvita disabling all plugins just in case&lt;/li&gt; 
+ &lt;li&gt;Added option to download tsv files for pkgj&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.22&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added option to install sharkF00d.&lt;/li&gt; 
+ &lt;li&gt;Added Kubridge plugin for TheOfficialFloW&lt;/li&gt; 
+ &lt;li&gt;Fixed bug that will close the app after changing mount points for sd2vita and pressing triangle.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.21&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Fixed error when downloading plugins and languages updates&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.20&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added option in Extras section: Install Vitashell&lt;/li&gt; 
+ &lt;li&gt;Some plugins corrections thanks to Yoti&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.19&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;[Fix] Only some inner corrections&lt;/li&gt; 
+ &lt;li&gt;Support for http.download (without ITLs enso)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.18&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Update VitaBright v1.1 and vitabright-lut-editor-1.1.vpk&lt;/li&gt; 
+ &lt;li&gt;[Fix] Plugins duplicates in Plugins Manager (PSP)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.17&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added support to show pics of selected plugin function (will be uploaded eventually)&lt;/li&gt; 
+ &lt;li&gt;Update DoubleTap2Sleep by Joel v1.1&lt;/li&gt; 
+ &lt;li&gt;Added reVita plugin for MERLEV v1.07&lt;/li&gt; 
+ &lt;li&gt;Added ds34vita plugin for MERLEV v1.0.1&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.16&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added new option at Extras for Autoboot plugin&lt;/li&gt; 
+ &lt;li&gt;Added support to show pics of selected plugin function (will be uploaded eventually)&lt;/li&gt; 
+ &lt;li&gt;Added HonRipper by GrapheneCt v1.0&lt;/li&gt; 
+ &lt;li&gt;Added DoubleTap2Sleep by Joel v1.0&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.15&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added FdFix by TheOfficialFloW v1.0 (Required for GTA3)&lt;/li&gt; 
+ &lt;li&gt;Added PVF Font as option to change font&lt;/li&gt; 
+ &lt;li&gt;Fix Sharpscale Config Crash (so hope)&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.14&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added Catherine Full Body HD 1280x720 (Vita Plugins).&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.13&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;If you don&#39;t want to have background music, delete bg.mp3 file from ux0: data/autoplugin2/bg&lt;/li&gt; 
+ &lt;li&gt;Background music controls: Right analog up/down for volume up/down and left/right for stop/play&lt;/li&gt; 
+ &lt;li&gt;Update ds4touch by MERLev v1.1.3&lt;/li&gt; 
+ &lt;li&gt;Update GE Patch plugin by TheOfficialFloW v0.2&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.12&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Add Background Music (put your bg.mp3 in ux0:data/Autoplugin2/bg/bg.mp3)&lt;/li&gt; 
+ &lt;li&gt;Add VolLightbarCtrlWithDS4 by CallmeBK v1.1&lt;/li&gt; 
+ &lt;li&gt;Add LCD Colour Space Changer by cuevavirus 1.1.0&lt;/li&gt; 
+ &lt;li&gt;Update ds4touch by MERLev v1.1.2&lt;/li&gt; 
+ &lt;li&gt;Update TrophyShot v1.1.1 by FMudanyali&lt;/li&gt; 
+ &lt;li&gt;Update GE Patch plugin by TheOfficialFloW v0.19&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h1&gt;Small note for bg.mp3&lt;/h1&gt; 
+&lt;p&gt;Size must be less than 20MB&lt;/p&gt; 
+&lt;h3&gt;Changelog 1.11&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Update GE Patch plugin by TheOfficialFloW v0.18.1&lt;/li&gt; 
+ &lt;li&gt;Update GTA Native Resolution Patch by TheOfficialFloW v0.3&lt;/li&gt; 
+ &lt;li&gt;Update BetterTrackPlug by fmudanyali v1.0.3.1&lt;/li&gt; 
+ &lt;li&gt;Update udcd_uvc by xerpi v1.7&lt;/li&gt; 
+ &lt;li&gt;Update ds4touch by MERLev v1.1.1&lt;/li&gt; 
+ &lt;li&gt;Add new function PSP Plugin Manager&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.10&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added Ge patch plugin from TheOfficialFloW in PSP plugins for Adrenaline section&lt;/li&gt; 
+ &lt;li&gt;Added plugins from CBPS: QuickMenu Plus&lt;/li&gt; 
+ &lt;li&gt;Update Sysident v1.1&lt;/li&gt; 
+ &lt;li&gt;Added ds4touch from MERLev&lt;/li&gt; 
+ &lt;li&gt;Added the new option Configuration for QuicMenu Plus to Extras section&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.09&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Fix Updater Plugins Online&lt;/li&gt; 
+ &lt;li&gt;Added missing plugin CoreUnlocker80000H by GrapheneCt&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.08&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added MiniVitaTV by TheOfficialFloW beta 0.4&lt;/li&gt; 
+ &lt;li&gt;Added more plugins from CBPS: EmergencyMount, MAFUinput, TrophyShot, BootSound, ScoreHax, Sysident, DePlayEnabler.&lt;/li&gt; 
+ &lt;li&gt;Added Persona 4 Golden HD plugin (Vita Plugins).&lt;/li&gt; 
+ &lt;li&gt;Fix VitaGrafix PatchList.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.07&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Minnor fix sharpscale install.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.06&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Lib tai updated.&lt;/li&gt; 
+ &lt;li&gt;Reimplemented the new tai library in all parts of the application.&lt;/li&gt; 
+ &lt;li&gt;Re-implemented plugin manager.&lt;/li&gt; 
+ &lt;li&gt;Added support to update plugins of PSP.&lt;/li&gt; 
+ &lt;li&gt;Now the plugins will be installed in ur0 only.&lt;/li&gt; 
+ &lt;li&gt;If you have a config.txt in some other partition, this will be unified with ur0.&lt;/li&gt; 
+ &lt;li&gt;If you have a config.txt with any fault, such as an error of lowercase and capital letters or lack of parts of the system or absence of it, it will be repaired / written.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.03&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Added support to install extra applications that require some plugins&lt;br /&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.02&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Fix missing string in Chinese and Turkish Systems&lt;br /&gt;&lt;/li&gt; 
+ &lt;li&gt;Update Russian by Yoti&lt;br /&gt;&lt;/li&gt; 
+ &lt;li&gt;Update Italian by TheHeroGAC&lt;br /&gt;&lt;/li&gt; 
+ &lt;li&gt;Update Chinese by yexun1995&lt;br /&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Changelog 1.01&lt;/h3&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Chinese font download path error fixed&lt;br /&gt;&lt;/li&gt; 
+ &lt;li&gt;New option to switch between custom fonts&lt;br /&gt;&lt;/li&gt; 
+ &lt;li&gt;Fix missing config.txt for pkgj (no folder found) and removed line for PSM Games&lt;br /&gt;&lt;/li&gt; 
+ &lt;li&gt;New Languages:&lt;br /&gt; Yoti/Aleksandr112 for translation in Russian&lt;br /&gt; Chronoss09 for translation in French&lt;br /&gt; Schn1ek3 for translation in German&lt;br /&gt;&lt;/li&gt; 
+ &lt;li&gt;Update Spanish by gvaldebenit&lt;br /&gt;&lt;/li&gt; 
+ &lt;li&gt;Update English by Gadgetoid&lt;br /&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h1&gt;Credits:&lt;/h1&gt; 
+&lt;p&gt;Thank you&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt; &lt;p&gt;Team OneLua&lt;/p&gt; &lt;p&gt;&lt;em&gt;(&lt;a href=&quot;https://twitter.com/baltazarregala4&quot;&gt;BaltazaR4&lt;/a&gt;).&lt;/em&gt;&lt;br /&gt; &lt;em&gt;(&lt;a href=&quot;https://twitter.com/holdandmodify&quot;&gt;HAM&lt;/a&gt;).&lt;/em&gt;&lt;br /&gt; &lt;em&gt;(&lt;a href=&quot;https://twitter.com/DevDavisNunez&quot;&gt;Dev Devis&lt;/a&gt;).&lt;/em&gt;&lt;br /&gt; &lt;em&gt;(&lt;a href=&quot;https://twitter.com/gdljjrod&quot;&gt;gdljjrod&lt;/a&gt;).&lt;/em&gt;&lt;br /&gt; *RG&lt;br /&gt;&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;HAM for new resources&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;TheFloW&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;yifanlu&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;qwikrazor87&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;CelesteBlue&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;FAPS Team&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;devnoname120&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;bamhm182&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;nowrep&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;frangarcj&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;xyzz&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;xerpi&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Rinnegatamante&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Applelo&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;joel16&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;dots-tb&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Princess of sleeping&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Hack-Usagi&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Li&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;OperationNT414C&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Electry&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;SKGleba&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;chronoss09&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Yoti&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;teakhanirons&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;MERLev&lt;/p&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h1&gt;Testers:&lt;/h1&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;em&gt;(&lt;a href=&quot;https://twitter.com/NanospeedGamer&quot;&gt;NanospeedGamer&lt;/a&gt;).&lt;/em&gt;&lt;br /&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;em&gt;(&lt;a href=&quot;https://twitter.com/holdandmodify&quot;&gt;HAM&lt;/a&gt;).&lt;/em&gt;&lt;br /&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;em&gt;(&lt;a href=&quot;https://twitter.com/baltazarregala4&quot;&gt;BaltazaR4&lt;/a&gt;).&lt;/em&gt;&lt;br /&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h1&gt;Translators:&lt;/h1&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;HAM/NanospeedGamer/gvaldebenit for translation in Spanish&lt;/li&gt; 
+ &lt;li&gt;Kouchan for translation in Japanese&lt;/li&gt; 
+ &lt;li&gt;yexun1995 for translation in Chinese&lt;/li&gt; 
+ &lt;li&gt;theheroGAC for translation in Italian&lt;/li&gt; 
+ &lt;li&gt;Chronoss09 for translation in French&lt;/li&gt; 
+ &lt;li&gt;Schn1ek3 for translation in German&lt;/li&gt; 
+ &lt;li&gt;allanaln2009 for translation in Portuguese (PT-BR)&lt;/li&gt; 
+ &lt;li&gt;DDinghoya for translation in Korean&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Donation&lt;/h2&gt; 
+&lt;p&gt;In case you want to support the work of the team on the vita, you can always donate for some coffee. Any amount is highly appreciated:&lt;/p&gt; 
+&lt;p&gt;&lt;a href=&quot;https://ko-fi.com/R6R6XDBE&quot;&gt;&lt;img src=&quot;https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif&quot; alt=&quot;Donate&quot; /&gt;&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/75b6b8c5d5e1d9d0f4d9592f13a79e3aa2cf85d59e551fc51ef10ebbf856de6c/ONElua/AutoPlugin2" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>neovim/nvim-lspconfig</title>
+      <link>https://github.com/neovim/nvim-lspconfig</link>
+      <description>&lt;p&gt;Quickstart configs for Nvim LSP&lt;/p&gt;&lt;hr&gt;&lt;h1&gt;nvim-lspconfig&lt;/h1&gt; 
+&lt;p&gt;nvim-lspconfig is a collection of LSP server configurations for the &lt;a href=&quot;https://neovim.io/doc/user/lsp.html&quot;&gt;Nvim LSP client&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;View &lt;a href=&quot;https://raw.githubusercontent.com/neovim/nvim-lspconfig/master/doc/configs.md&quot;&gt;all configs&lt;/a&gt;, or run &lt;code&gt;:help lspconfig-all&lt;/code&gt; from Nvim.&lt;/p&gt; 
+&lt;h2&gt;Important ⚠️&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;code&gt;require(&#39;lspconfig&#39;)&lt;/code&gt; (the legacy &quot;framework&quot; of nvim-lspconfig) &lt;a href=&quot;https://github.com/neovim/nvim-lspconfig/issues/3693&quot;&gt;is &lt;strong&gt;deprecated&lt;/strong&gt;&lt;/a&gt; in favor of &lt;a href=&quot;https://neovim.io/doc/user/lsp.html#lsp-config&quot;&gt;vim.lsp.config&lt;/a&gt; (Nvim 0.11+). 
+  &lt;ul&gt; 
+   &lt;li&gt;The &lt;a href=&quot;https://raw.githubusercontent.com/neovim/nvim-lspconfig/master/lua/lspconfig.lua&quot;&gt;lspconfig.lua&lt;/a&gt; &lt;em&gt;module&lt;/em&gt; will be dropped. Calls to &lt;code&gt;require(&#39;lspconfig&#39;)&lt;/code&gt; will show a warning, which will later become an error.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;nvim-lspconfig itself is &lt;strong&gt;NOT deprecated&lt;/strong&gt;. It provides server-specific configs. 
+  &lt;ul&gt; 
+   &lt;li&gt;The configs live in the &lt;a href=&quot;https://raw.githubusercontent.com/neovim/nvim-lspconfig/master/lsp/&quot;&gt;lsp/&lt;/a&gt; directory. &lt;code&gt;vim.lsp.config&lt;/code&gt; automatically finds them and merges them with any local &lt;code&gt;lsp/*.lua&lt;/code&gt; configs defined by you or a plugin.&lt;/li&gt; 
+   &lt;li&gt;The old configs in &lt;a href=&quot;https://raw.githubusercontent.com/neovim/nvim-lspconfig/master/lua/lspconfig/&quot;&gt;lua/lspconfig/&lt;/a&gt; are &lt;strong&gt;deprecated&lt;/strong&gt; and will be removed.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h3&gt;Migration instructions&lt;/h3&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Upgrade to Nvim 0.11+&lt;/li&gt; 
+ &lt;li&gt;(Optional) Use &lt;code&gt;vim.lsp.config(&#39;…&#39;)&lt;/code&gt; (not &lt;code&gt;require&#39;lspconfig&#39;.….setup{}&lt;/code&gt;) to &lt;em&gt;customize&lt;/em&gt; or &lt;em&gt;define&lt;/em&gt; a config.&lt;/li&gt; 
+ &lt;li&gt;Use &lt;code&gt;vim.lsp.enable(&#39;…&#39;)&lt;/code&gt; (not &lt;code&gt;require&#39;lspconfig&#39;.….setup{}&lt;/code&gt;) to &lt;em&gt;enable&lt;/em&gt; a config, so that it activates for its &lt;code&gt;filetypes&lt;/code&gt;.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;Support&lt;/h2&gt; 
+&lt;p&gt;These configs are &lt;strong&gt;best-effort and supported by the community (you).&lt;/strong&gt; See &lt;a href=&quot;https://raw.githubusercontent.com/neovim/nvim-lspconfig/master/#contributions&quot;&gt;contributions&lt;/a&gt;.&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Ask questions on &lt;a href=&quot;https://github.com/neovim/neovim/discussions&quot;&gt;GitHub Discussions&lt;/a&gt;, not the issue tracker.&lt;/li&gt; 
+ &lt;li&gt;If you found a bug in Nvim LSP (&lt;code&gt;:help lsp&lt;/code&gt;), &lt;a href=&quot;https://github.com/neovim/neovim/issues/new?assignees=&amp;amp;labels=bug%2Clsp&amp;amp;template=lsp_bug_report.yml&quot;&gt;report it to Neovim core&lt;/a&gt;. 
+  &lt;ul&gt; 
+   &lt;li&gt;&lt;strong&gt;Do not&lt;/strong&gt; report it here. Only configuration data lives here.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Install&lt;/h2&gt; 
+&lt;p&gt;&lt;a href=&quot;https://luarocks.org/modules/neovim/nvim-lspconfig&quot;&gt;&lt;img src=&quot;https://img.shields.io/luarocks/v/neovim/nvim-lspconfig?logo=lua&amp;amp;color=purple&quot; alt=&quot;LuaRocks&quot; /&gt;&lt;/a&gt;&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Requires Nvim 0.11.3+. 
+  &lt;ul&gt; 
+   &lt;li&gt;Support for Nvim 0.10 &lt;a href=&quot;https://github.com/neovim/nvim-lspconfig/issues/3693&quot;&gt;will be removed&lt;/a&gt;. Upgrade Nvim and nvim-lspconfig before reporting an issue.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;With Nvim 0.12+, you can use the builtin &lt;code&gt;vim.pack&lt;/code&gt; plugin manager:&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;vim.pack.add{
+  { src = &#39;https://github.com/neovim/nvim-lspconfig&#39; },
+}
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt;Or install nvim-lspconfig using Vim&#39;s &quot;packages&quot; feature:&lt;pre&gt;&lt;code&gt;git clone https://github.com/neovim/nvim-lspconfig ~/.config/nvim/pack/nvim/start/nvim-lspconfig
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt;Or use a 3rd-party plugin manager.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Quickstart&lt;/h2&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Install a language server, e.g. &lt;a href=&quot;https://raw.githubusercontent.com/neovim/nvim-lspconfig/master/doc/configs.md#pyright&quot;&gt;pyright&lt;/a&gt;&lt;pre&gt;&lt;code class=&quot;language-bash&quot;&gt;npm i -g pyright
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt;Enable its config in your init.lua (&lt;a href=&quot;https://neovim.io/doc/user/lsp.html#lsp-quickstart&quot;&gt;:help lsp-quickstart&lt;/a&gt;).&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;vim.lsp.enable(&#39;pyright&#39;)
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt;Ensure your project/workspace contains a root marker as specified in &lt;code&gt;:help lspconfig-all&lt;/code&gt;.&lt;/li&gt; 
+ &lt;li&gt;Open a code file in Nvim. LSP will attach and provide diagnostics.&lt;pre&gt;&lt;code&gt;nvim main.py
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt;Run &lt;code&gt;:checkhealth vim.lsp&lt;/code&gt; to see the status or to troubleshoot.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;See &lt;code&gt;:help lspconfig-all&lt;/code&gt; for the full list of server-specific details. For servers not on your &lt;code&gt;$PATH&lt;/code&gt; (e.g., &lt;code&gt;jdtls&lt;/code&gt;, &lt;code&gt;elixirls&lt;/code&gt;), you must manually set the &lt;code&gt;cmd&lt;/code&gt; parameter:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;vim.lsp.config(&#39;jdtls&#39;, {
+  cmd = { &#39;/path/to/jdtls&#39; },
+})
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Commands&lt;/h2&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;code&gt;:LspInfo&lt;/code&gt; (alias to &lt;code&gt;:checkhealth vim.lsp&lt;/code&gt;) shows the status of active and configured language servers.&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;:lsp enable [&amp;lt;config_name&amp;gt;]&lt;/code&gt; (&lt;code&gt;:LspStart&lt;/code&gt; for Nvim 0.11 or older) Start the requested server name. Will only successfully start if the command detects a root directory matching the current config.&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;:lsp disable [&amp;lt;config_name&amp;gt;]&lt;/code&gt; (&lt;code&gt;:LspStop&lt;/code&gt; for Nvim 0.11 or older) Stops the given server. Defaults to stopping all servers active on the current buffer. To force stop use &lt;code&gt;:LspStop!&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;:lsp restart [&amp;lt;client_name&amp;gt;]&lt;/code&gt; (&lt;code&gt;:LspRestart&lt;/code&gt; for Nvim 0.11 or older) Restarts the given client, and attempts to reattach to all previously attached buffers. Defaults to restarting all active servers.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;Configuration&lt;/h2&gt; 
+&lt;p&gt;Nvim sets default options and mappings when LSP is active in a buffer:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://neovim.io/doc/user/lsp.html#lsp-defaults&quot;&gt;:help lsp-defaults&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://neovim.io/doc/user/diagnostic.html#diagnostic-defaults&quot;&gt;:help diagnostic-defaults&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;To customize, see:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://neovim.io/doc/user/lsp.html#lsp-attach&quot;&gt;:help lsp-attach&lt;/a&gt;&lt;/li&gt; 
+ &lt;li&gt;&lt;a href=&quot;https://neovim.io/doc/user/lsp.html#lsp-buf&quot;&gt;:help lsp-buf&lt;/a&gt;&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;p&gt;Extra settings can be specified for each LSP server. With Nvim 0.11+ you can &lt;a href=&quot;https://neovim.io/doc/user/lsp.html#lsp-config&quot;&gt;extend a config&lt;/a&gt; by calling &lt;code&gt;vim.lsp.config(&#39;…&#39;, {…})&lt;/code&gt;.&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;vim.lsp.config(&#39;rust_analyzer&#39;, {
+  -- Server-specific settings. See `:help lsp-quickstart`
+  settings = {
+    [&#39;rust-analyzer&#39;] = {},
+  },
+})
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h3&gt;Config priority&lt;/h3&gt; 
+&lt;p&gt;Configs are sourced in this order:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;&lt;code&gt;lsp/&lt;/code&gt; in &#39;runtimepath&#39;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;after/lsp/&lt;/code&gt; in &#39;runtimepath&#39;&lt;/li&gt; 
+ &lt;li&gt;&lt;code&gt;vim.lsp.config()&lt;/code&gt;&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;p&gt;If you install nvim-lspconfig or similar plugins, the order that configs are applied depends on the load order. To ensure that your own config &quot;wins&quot; and overrides the others, use &lt;code&gt;after/lsp/&lt;/code&gt; and/or &lt;code&gt;vim.lsp.config()&lt;/code&gt; to override/extend the defaults.&lt;/p&gt; 
+&lt;h2&gt;Creating a config&lt;/h2&gt; 
+&lt;h3&gt;As code&lt;/h3&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Run &lt;code&gt;:lua vim.lsp.config(&#39;foo&#39;, {cmd={&#39;true&#39;}})&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;Run &lt;code&gt;:lua vim.lsp.enable(&#39;foo&#39;)&lt;/code&gt;&lt;/li&gt; 
+ &lt;li&gt;Run &lt;code&gt;:checkhealth vim.lsp&lt;/code&gt;, the new config is listed under &quot;Enabled Configurations&quot;. 😎&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h3&gt;As a file&lt;/h3&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Create a file &lt;code&gt;after/lsp/foo.lua&lt;/code&gt; somewhere on your &#39;runtimepath&#39;.&lt;pre&gt;&lt;code&gt;:exe &#39;edit&#39; stdpath(&#39;config&#39;) .. &#39;/after/lsp/foo.lua&#39;
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt;Add this code to the file (or copy any of the examples from the &lt;a href=&quot;https://raw.githubusercontent.com/neovim/nvim-lspconfig/master/lsp/&quot;&gt;lsp/ directory&lt;/a&gt; in this repo):&lt;pre&gt;&lt;code&gt;return {
+  cmd = { &#39;true&#39; },
+}
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt;Save the file (with &lt;code&gt;++p&lt;/code&gt; to ensure its parent directory is created).&lt;pre&gt;&lt;code&gt;:write ++p
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt;Enable the config.&lt;pre&gt;&lt;code&gt;:lua vim.lsp.enable(&#39;foo&#39;)
+&lt;/code&gt;&lt;/pre&gt; &lt;/li&gt; 
+ &lt;li&gt;Run &lt;code&gt;:checkhealth vim.lsp&lt;/code&gt;, the new config is listed under &quot;Enabled Configurations&quot;. 🌈&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;LSP Settings Type Annotations&lt;/h2&gt; 
+&lt;p&gt;&lt;code&gt;nvim-lspconfig&lt;/code&gt; generates Lua type definitions for each supported LSP server. By manually adding annotations (e.g., &lt;code&gt;---@type lspconfig.settings.server_name&lt;/code&gt;), you enable auto-completion and diagnostics for your server settings.&lt;/p&gt; 
+&lt;p&gt;&lt;strong&gt;Example:&lt;/strong&gt;&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;---@type vim.lsp.Config
+local config = {
+  ---@type lspconfig.settings.lua_ls
+  settings = {
+    Lua = {
+      runtime = {
+        version = &#39;LuaJIT&#39;,
+      },
+      workspace = {
+        preloadFileSize = 10000,
+        library = {
+          vim.env.VIMRUNTIME,
+        }
+      },
+    },
+  },
+}
+
+vim.lsp.config(&#39;lua_ls&#39;, config)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;h2&gt;Troubleshooting&lt;/h2&gt; 
+&lt;p&gt;Start with &lt;code&gt;:checkhealth vim.lsp&lt;/code&gt; to troubleshoot. The most common reasons a language server does not start or attach are:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt; &lt;p&gt;Language server is not installed. nvim-lspconfig does not install language servers for you. You should be able to run the &lt;code&gt;cmd&lt;/code&gt; defined in the config from the command line and see that the language server starts. If the &lt;code&gt;cmd&lt;/code&gt; is a name instead of an absolute path, ensure it is on your &lt;code&gt;$PATH&lt;/code&gt;.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Missing filetype plugins. Some languages are not detected by Nvim because they have not yet been added to the filetype detection system. Ensure &lt;code&gt;:set filetype?&lt;/code&gt; shows the filetype and not an empty value.&lt;/p&gt; &lt;/li&gt; 
+ &lt;li&gt; &lt;p&gt;Not triggering root detection. Some language servers require a &quot;workspace&quot;, which is found by looking for an ancestor directory that contains a &quot;root marker&quot;. The most common root marker is &lt;code&gt;.git/&lt;/code&gt;, but each config defines other &quot;root marker&quot; names. Root markers/directories are listed in &lt;code&gt;:help lspconfig-all&lt;/code&gt;.&lt;/p&gt; &lt;p&gt;You can also explicitly set a root instead of relying on automatic detection by enabling &lt;code&gt;&#39;exrc&#39;&lt;/code&gt; and adding an &lt;code&gt;.nvim.lua&lt;/code&gt; at the desired root dir with the following code:&lt;/p&gt; &lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;vim.lsp.config(&#39;&amp;lt;client name&amp;gt;&#39;, {
+  root_dir = vim.fn.fnamemodify(debug.getinfo(1, &#39;S&#39;).source:sub(2), &#39;:p:h&#39;),
+})
+&lt;/code&gt;&lt;/pre&gt; &lt;p&gt;Note that prior to nvim 0.12 &lt;code&gt;exrc&lt;/code&gt; file is executed only if it&#39;s inside of a cwd where you start &lt;code&gt;nvim&lt;/code&gt;.&lt;/p&gt; &lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;Bug reports&lt;/h2&gt; 
+&lt;p&gt;If you found a bug with LSP functionality, &lt;a href=&quot;https://github.com/neovim/neovim/issues/new?assignees=&amp;amp;labels=bug%2Clsp&amp;amp;template=lsp_bug_report.yml&quot;&gt;report it to Neovim core&lt;/a&gt;.&lt;/p&gt; 
+&lt;p&gt;Before reporting a bug, check your logs and the output of &lt;code&gt;:checkhealth vim.lsp&lt;/code&gt;. Add this to your init.lua to enable verbose logging:&lt;/p&gt; 
+&lt;pre&gt;&lt;code class=&quot;language-lua&quot;&gt;vim.lsp.log.set_level(&#39;debug&#39;)
+&lt;/code&gt;&lt;/pre&gt; 
+&lt;p&gt;Attempt to run the language server, then run &lt;code&gt;:LspLog&lt;/code&gt; to open the log. Most of the time, the reason for failure is present in the logs.&lt;/p&gt; 
+&lt;h2&gt;Contributions&lt;/h2&gt; 
+&lt;p&gt;If a language server is missing from &lt;a href=&quot;https://raw.githubusercontent.com/neovim/nvim-lspconfig/master/doc/configs.md&quot;&gt;configs.md&lt;/a&gt;, contributing a new configuration for it helps others, especially if the server requires special setup. Follow these steps:&lt;/p&gt; 
+&lt;ol&gt; 
+ &lt;li&gt;Read &lt;a href=&quot;https://raw.githubusercontent.com/neovim/nvim-lspconfig/master/CONTRIBUTING.md&quot;&gt;CONTRIBUTING.md&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;Create a new file at &lt;code&gt;lsp/&amp;lt;server_name&amp;gt;.lua&lt;/code&gt;. 
+  &lt;ul&gt; 
+   &lt;li&gt;Copy an &lt;a href=&quot;https://github.com/neovim/nvim-lspconfig/tree/master/lsp&quot;&gt;existing config&lt;/a&gt; to get started. Most configs are simple. For an extensive example see &lt;a href=&quot;https://github.com/neovim/nvim-lspconfig/raw/master/lsp/texlab.lua&quot;&gt;texlab.lua&lt;/a&gt;.&lt;/li&gt; 
+  &lt;/ul&gt; &lt;/li&gt; 
+ &lt;li&gt;Ask questions on &lt;a href=&quot;https://github.com/neovim/neovim/discussions&quot;&gt;GitHub Discussions&lt;/a&gt; or in the &lt;a href=&quot;https://app.element.io/#/room/%23neovim:matrix.org&quot;&gt;Neovim Matrix room&lt;/a&gt;.&lt;/li&gt; 
+&lt;/ol&gt; 
+&lt;h2&gt;Release process&lt;/h2&gt; 
+&lt;p&gt;To publish a release:&lt;/p&gt; 
+&lt;ul&gt; 
+ &lt;li&gt;Create and push a new &lt;a href=&quot;https://github.com/neovim/nvim-lspconfig/tags&quot;&gt;tag&lt;/a&gt;.&lt;/li&gt; 
+ &lt;li&gt;After pushing the tag, a &lt;a href=&quot;https://raw.githubusercontent.com/neovim/nvim-lspconfig/master/.github/workflows/release.yml&quot;&gt;GitHub action&lt;/a&gt; will automatically package the plugin and publish the release to LuaRocks.&lt;/li&gt; 
+&lt;/ul&gt; 
+&lt;h2&gt;License&lt;/h2&gt; 
+&lt;p&gt;Copyright Neovim contributors. All rights reserved.&lt;/p&gt; 
+&lt;p&gt;nvim-lspconfig is licensed under the terms of the Apache 2.0 license.&lt;/p&gt; 
+&lt;p&gt;See &lt;a href=&quot;https://raw.githubusercontent.com/neovim/nvim-lspconfig/master/LICENSE.md&quot;&gt;LICENSE.md&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0dd92eff08344fdc3d0f225115a6707d678b67478430b5f15514e420c5b7ebcc/neovim/nvim-lspconfig" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

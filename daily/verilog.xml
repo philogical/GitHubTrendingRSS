@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Verilog Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Verilog on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:14:46 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>The-OpenROAD-Project/OpenSTA</title>
+      <link>https://github.com/The-OpenROAD-Project/OpenSTA</link>
+      <description>&lt;p&gt;OpenSTA engine&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3436395550478cef41a6f07ddc82778ae3592f80e4f53caba5832f6e3399939b/The-OpenROAD-Project/OpenSTA" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>steveicarus/iverilog</title>
+      <link>https://github.com/steveicarus/iverilog</link>
+      <description>&lt;p&gt;Icarus Verilog&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://steveicarus.github.io/iverilog/&quot;&gt;https://steveicarus.github.io/iverilog/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b4f65bc7d9f27989b117cc65d602b835afd5f2e7fb159f5938878fa728163abf/steveicarus/iverilog" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>The-OpenROAD-Project/OpenROAD-flow-scripts</title>
+      <link>https://github.com/The-OpenROAD-Project/OpenROAD-flow-scripts</link>
+      <description>&lt;p&gt;OpenROAD&#39;s scripts implementing an RTL-to-GDS Flow. Documentation at https://openroad-flow-scripts.readthedocs.io/en/latest/&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://theopenroadproject.org/&quot;&gt;https://theopenroadproject.org/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c2309908e39095e5d545877c2a26607569a59f4dc08860aa4c05bb35097f7854/The-OpenROAD-Project/OpenROAD-flow-scripts" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>The-OpenROAD-Project/OpenROAD</title>
+      <link>https://github.com/The-OpenROAD-Project/OpenROAD</link>
+      <description>&lt;p&gt;OpenROAD&#39;s unified application implementing an RTL-to-GDS Flow. Documentation at https://openroad.readthedocs.io/en/latest/&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://theopenroadproject.org/&quot;&gt;https://theopenroadproject.org/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3c2b77743a5404ad155d1834e5411921206739b8650020a9a63b3c97a77ae329/The-OpenROAD-Project/OpenROAD" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Logos Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Logos on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:05:04 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>dayanch96/YTLite</title>
+      <link>https://github.com/dayanch96/YTLite</link>
+      <description>&lt;p&gt;A flexible enhancer for YouTube on iOS&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/875db52c731055c260b8fff6951865fe88bd0775d04f909107fa2f995e0bce64/dayanch96/YTLite" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Tonwalter888/YouMod</title>
+      <link>https://github.com/Tonwalter888/YouMod</link>
+      <description>&lt;p&gt;A YouTube tweak that try to make similar features from YTLite as much as possible.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/8ccfdd0f27619181312159834466b6189cc5fd83d4af93d788cd23c3733ef555/Tonwalter888/YouMod" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>winaviation-tweaks/liquidass</title>
+      <link>https://github.com/winaviation-tweaks/liquidass</link>
+      <description>&lt;p&gt;next level diarrhea&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/3008c9fed08539e2e5583da121e035ccf895b3359ee0c1d29bb1372296ece47e/winaviation-tweaks/liquidass" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

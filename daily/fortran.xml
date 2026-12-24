@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Fortran Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of Fortran on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:01:43 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>JuliaPackaging/Yggdrasil</title>
+      <link>https://github.com/JuliaPackaging/Yggdrasil</link>
+      <description>&lt;p&gt;Collection of builder repositories for BinaryBuilder.jl&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://binarybuilder.org&quot;&gt;https://binarybuilder.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a631aca834f6265fd897cf09436fe6c7333b2ffefafde798b925d9f801197bca/JuliaPackaging/Yggdrasil" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>GEOS-ESM/MAPL</title>
+      <link>https://github.com/GEOS-ESM/MAPL</link>
+      <description>&lt;p&gt;MAPL is a foundation layer of the GEOS architecture, whose original purpose is to supplement the Earth System Modeling Framework (ESMF)&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://geos-esm.github.io/MAPL-docs/&quot;&gt;https://geos-esm.github.io/MAPL-docs/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e1ee3387321ab3e29634b4cae7ea0d88ba93ece02cdaeb9a74a913b1fe1b0603/GEOS-ESM/MAPL" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>fortran-lang/fpm</title>
+      <link>https://github.com/fortran-lang/fpm</link>
+      <description>&lt;p&gt;Fortran Package Manager (fpm)&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://fpm.fortran-lang.org&quot;&gt;https://fpm.fortran-lang.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/233763778/5d5623fd-480f-4a93-98cc-e0631e461a78" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ElmerCSC/elmerfem</title>
+      <link>https://github.com/ElmerCSC/elmerfem</link>
+      <description>&lt;p&gt;Official git repository of Elmer FEM software&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://www.elmerfem.org&quot;&gt;http://www.elmerfem.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1f2732fcbd1a4322fcb4008bf0c9573a83cad46b85b90bec6697a96225aad031/ElmerCSC/elmerfem" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>firemodels/fds</title>
+      <link>https://github.com/firemodels/fds</link>
+      <description>&lt;p&gt;Fire Dynamics Simulator&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://pages.nist.gov/fds-smv/&quot;&gt;https://pages.nist.gov/fds-smv/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/af65652f809d8a2553f74af45a9a495dd71c163afa04358d901b6b2b5c4dc1a0/firemodels/fds" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>MCSclimate/MCT</title>
+      <link>https://github.com/MCSclimate/MCT</link>
+      <description>&lt;p&gt;Model Coupling Tookit&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/64a67dbc96a2d882ff7926c308ed9c7ccd34a11d6085d41c09793494cf83c7c9/MCSclimate/MCT" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

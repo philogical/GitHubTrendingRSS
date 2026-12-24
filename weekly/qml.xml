@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub QML Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of QML on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:10:01 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>caelestia-dots/shell</title>
+      <link>https://github.com/caelestia-dots/shell</link>
+      <description>&lt;p&gt;A fluid, morphing shell for your Linux desktop&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://caelestiashell.com&quot;&gt;https://caelestiashell.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1fc386fd85d3c89e9c1e6ffce5f51f699c6608766e71183a1e64e037e0131cc1/caelestia-dots/shell" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>status-im/status-app</title>
+      <link>https://github.com/status-im/status-app</link>
+      <description>&lt;p&gt;Status App client made in Nim &amp; QML&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://status.app&quot;&gt;https://status.app&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/edf8ed704b7f5a975671f66b247d2867fa1791536ed4f977a54051bcbe95ffb1/status-im/status-app" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>snowarch/iNiR</title>
+      <link>https://github.com/snowarch/iNiR</link>
+      <description>&lt;p&gt;A complete desktop shell for Linux.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://inir.space&quot;&gt;https://inir.space&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1102221632/b61ec593-4cb2-4e53-afb0-bd2a49fec247" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Sn3akyy1/lucid</title>
+      <link>https://github.com/Sn3akyy1/lucid</link>
+      <description>&lt;p&gt;A dynamic desktop shell for Hyprland&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://sn3akyy1.github.io/lucid/&quot;&gt;https://sn3akyy1.github.io/lucid/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/095eb0728e0d0b2846b6902eaa4dfe5b1dd74f023ba904351416d4002a1b00a8/Sn3akyy1/lucid" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ilyamiro/serpantinum</title>
+      <link>https://github.com/ilyamiro/serpantinum</link>
+      <description>&lt;p&gt;A shell for wayland compositors&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://serpantinum.dev/&quot;&gt;https://serpantinum.dev/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d3529c85b79100b1b641f0510d88419e8f036218485ebca4325cb21aff75ccac/ilyamiro/serpantinum" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pctrade/end4-pC</title>
+      <link>https://github.com/pctrade/end4-pC</link>
+      <description>&lt;p&gt;Custom end4&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/342e38837bae4469e26669d5c4004d20a71e394c0f3c78dfef4aca9e8621a0a8/pctrade/end4-pC" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Keyitdev/sddm-astronaut-theme</title>
+      <link>https://github.com/Keyitdev/sddm-astronaut-theme</link>
+      <description>&lt;p&gt;Series of modern looking themes for SDDM.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/452794936/35e90742-b7e3-47f6-8d27-73ddad7ef658" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>barry-ran/QuickDesk</title>
+      <link>https://github.com/barry-ran/QuickDesk</link>
+      <description>&lt;p&gt;QuickDesk is the first AI-native remote desktop — an open-source, free application with a built-in MCP (Model Context Protocol) Server that lets any AI agent see and control remote computers.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/eed077b1539062354a57da6457eaa020abfb698e797534aa48c5cf9631ae668a/barry-ran/QuickDesk" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Blapples/SekaiPop</title>
+      <link>https://github.com/Blapples/SekaiPop</link>
+      <description>&lt;p&gt;a project sekai inspired quickshell rice&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2f963100a7ed3a8b43d870f4970b374e903926a1f34298feb47cf9c99c9480d1/Blapples/SekaiPop" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

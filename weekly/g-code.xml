@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub G-code Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of G-code on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:01:29 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>kliment/Printrun</title>
+      <link>https://github.com/kliment/Printrun</link>
+      <description>&lt;p&gt;Pronterface, Pronsole, and Printcore - Pure Python 3d printing host software&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/282661caf1bdd224d54643a120ff67116ca74f3c88d74233a5afff4fa9e453d8/kliment/Printrun" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

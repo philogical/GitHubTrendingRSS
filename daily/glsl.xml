@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub GLSL Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of GLSL on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:02:29 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>patriciogonzalezvivo/lygia</title>
+      <link>https://github.com/patriciogonzalezvivo/lygia</link>
+      <description>&lt;p&gt;LYGIA, it&#39;s a granular and multi-language (GLSL, HLSL, Metal, WGSL, WEGL and CUDA) shader library designed for performance and flexibility&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://lygia.xyz&quot;&gt;https://lygia.xyz&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/355252375/a9d63cff-30ac-4467-be36-be41e6b25419" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>KhronosGroup/SPIRV-Cross</title>
+      <link>https://github.com/KhronosGroup/SPIRV-Cross</link>
+      <description>&lt;p&gt;SPIRV-Cross is a practical tool and library for performing reflection on SPIR-V and disassembling SPIR-V back to high level languages.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/99e4ca80d72b80a2dfd18253727ddc07e245ff7a788974e8f9ca36c51d7ebec7/KhronosGroup/SPIRV-Cross" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>X0nk/Bliss-Shader</title>
+      <link>https://github.com/X0nk/Bliss-Shader</link>
+      <description>&lt;p&gt;A minecraft shader which is an edit of chocapic v9&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/9c3596e3e809d603057713270f55f0fba189fe8f078dccee9b4ffee889a08d84/X0nk/Bliss-Shader" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>SaschaWillems/Vulkan</title>
+      <link>https://github.com/SaschaWillems/Vulkan</link>
+      <description>&lt;p&gt;C++ examples for the Vulkan graphics API&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/37821236/cb480a88-3abc-4d87-b224-8746c505fb25" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>cizia64/CrossMix-OS</title>
+      <link>https://github.com/cizia64/CrossMix-OS</link>
+      <description>&lt;p&gt;Enhanced OS for the TrimUI Smart Pro&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2e8d0a0ee2d1ceb615ac58a1785307955ea2994cda62ffb50ec2112d9163b249/cizia64/CrossMix-OS" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

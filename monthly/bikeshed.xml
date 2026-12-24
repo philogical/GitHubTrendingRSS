@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Bikeshed Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of Bikeshed on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 06:56:54 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>webmachinelearning/webmcp</title>
+      <link>https://github.com/webmachinelearning/webmcp</link>
+      <description>&lt;p&gt;🤖 WebMCP&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://webmachinelearning.github.io/webmcp/&quot;&gt;https://webmachinelearning.github.io/webmcp/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7dd45b0cf46c70889ff03ba7e80776a201adb929cd2fb68f04d2b761d29ee77b/webmachinelearning/webmcp" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>w3c/webauthn</title>
+      <link>https://github.com/w3c/webauthn</link>
+      <description>&lt;p&gt;Web Authentication: An API for accessing Public Key Credentials&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://w3c.github.io/webauthn/&quot;&gt;https://w3c.github.io/webauthn/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/c07580d4d46c418f4b29b44ffd7b6c463b70c60a1fbbb5f43eac4e545fdcef7e/w3c/webauthn" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>w3c/webappsec-permissions-policy</title>
+      <link>https://github.com/w3c/webappsec-permissions-policy</link>
+      <description>&lt;p&gt;A mechanism to selectively enable and disable browser features and APIs&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://w3c.github.io/webappsec-permissions-policy/&quot;&gt;https://w3c.github.io/webappsec-permissions-policy/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d08dc909c06aa29cf6665b2cecc54c3bac6ac1d463303d03c9b7a7beb247f34a/w3c/webappsec-permissions-policy" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>WebAudio/web-audio-api</title>
+      <link>https://github.com/WebAudio/web-audio-api</link>
+      <description>&lt;p&gt;The Web Audio API v1.1, developed by the W3C Audio WG&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://webaudio.github.io/web-audio-api/&quot;&gt;https://webaudio.github.io/web-audio-api/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/69c324435fea7d2a0980f7463ce03965a8e8e7c14704205d86c09d08d318ee2e/WebAudio/web-audio-api" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>w3c/ServiceWorker</title>
+      <link>https://github.com/w3c/ServiceWorker</link>
+      <description>&lt;p&gt;Service Workers&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://w3c.github.io/ServiceWorker/&quot;&gt;https://w3c.github.io/ServiceWorker/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/e56b457c7115eacf1776d84715e76080d4f886ff5bd677092bc61b44caf9a397/w3c/ServiceWorker" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>w3c/svgwg</title>
+      <link>https://github.com/w3c/svgwg</link>
+      <description>&lt;p&gt;SVG Working Group specifications&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/439d69cae8e270adf97b186b9061df32d801c4a7f76d437206670d31be1516de/w3c/svgwg" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>immersive-web/webxr</title>
+      <link>https://github.com/immersive-web/webxr</link>
+      <description>&lt;p&gt;Repository for the WebXR Device API Specification.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://immersive-web.github.io/webxr/&quot;&gt;https://immersive-web.github.io/webxr/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/b88a53c80026a93df624ab512b0659e779634ffb7af3b088431b980e9a83b0e5/immersive-web/webxr" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>WICG/first-party-sets</title>
+      <link>https://github.com/WICG/first-party-sets</link>
+      <description>&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://wicg.github.io/first-party-sets/&quot;&gt;https://wicg.github.io/first-party-sets/&lt;/a&gt;&lt;/p&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/4838e964f5ef2f45193e4590dd0abda073c91bf5a19b1a29a3127a38d0d76f14/WICG/first-party-sets" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

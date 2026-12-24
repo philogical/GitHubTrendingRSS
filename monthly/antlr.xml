@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub ANTLR Monthly Trending Repositories</title>
+    <description>Monthly Trending Repositories of ANTLR on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 06:55:55 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>antlr/grammars-v4</title>
+      <link>https://github.com/antlr/grammars-v4</link>
+      <description>&lt;p&gt;Grammars written for ANTLR v4; expectation that the grammars are free of actions.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/90de0158881eefa8bc1637582458e1a045b608b09e8eec05eb8f06a07d06b200/antlr/grammars-v4" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub QML Daily Trending Repositories</title>
+    <description>Daily Trending Repositories of QML on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:10:23 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>ilyamiro/serpantinum</title>
+      <link>https://github.com/ilyamiro/serpantinum</link>
+      <description>&lt;p&gt;A shell for wayland compositors&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://serpantinum.dev/&quot;&gt;https://serpantinum.dev/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d3529c85b79100b1b641f0510d88419e8f036218485ebca4325cb21aff75ccac/ilyamiro/serpantinum" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>snowarch/iNiR</title>
+      <link>https://github.com/snowarch/iNiR</link>
+      <description>&lt;p&gt;A complete desktop shell for Linux.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://inir.space&quot;&gt;https://inir.space&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1102221632/b61ec593-4cb2-4e53-afb0-bd2a49fec247" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>pctrade/end4-pC</title>
+      <link>https://github.com/pctrade/end4-pC</link>
+      <description>&lt;p&gt;Custom end4&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/342e38837bae4469e26669d5c4004d20a71e394c0f3c78dfef4aca9e8621a0a8/pctrade/end4-pC" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>end-4/dots-hyprland</title>
+      <link>https://github.com/end-4/dots-hyprland</link>
+      <description>&lt;p&gt;Usability-first dotfiles&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://ii.clsty.link&quot;&gt;https://ii.clsty.link&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/583820372/55988d08-a8db-421a-8761-f6e98ea89ce3" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Keyitdev/sddm-astronaut-theme</title>
+      <link>https://github.com/Keyitdev/sddm-astronaut-theme</link>
+      <description>&lt;p&gt;Series of modern looking themes for SDDM.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/452794936/35e90742-b7e3-47f6-8d27-73ddad7ef658" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>Darkkal44/qylock</title>
+      <link>https://github.com/Darkkal44/qylock</link>
+      <description>&lt;p&gt;A cozy collection of sddm-themes &amp; quickshell lockscreen setups.&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/1173234772/be27bd02-cc1f-4b65-b387-0e0fd0ad5514" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>caelestia-dots/shell</title>
+      <link>https://github.com/caelestia-dots/shell</link>
+      <description>&lt;p&gt;A fluid, morphing shell for your Linux desktop&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://caelestiashell.com&quot;&gt;https://caelestiashell.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/1fc386fd85d3c89e9c1e6ffce5f51f699c6608766e71183a1e64e037e0131cc1/caelestia-dots/shell" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>P3DROVFX/ii-p3drovfx</title>
+      <link>https://github.com/P3DROVFX/ii-p3drovfx</link>
+      <description>&lt;p&gt;a material 3 expressive shell for hyprland based on illogical-impulse&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://p3drovfx.github.io/ii-p3drovfx-website/&quot;&gt;https://p3drovfx.github.io/ii-p3drovfx-website/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/25a0b31bde4eb0cae33410ecdb9724faffaae9917863fd3209595322522926cd/P3DROVFX/ii-p3drovfx" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>

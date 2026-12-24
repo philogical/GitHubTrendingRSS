@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    
+    <title>GitHub Elixir Weekly Trending Repositories</title>
+    <description>Weekly Trending Repositories of Elixir on GitHub</description>
+    
+    <pubDate>Thu, 24 Dec 2026 07:00:42 GMT</pubDate>
+    <link>https://mshibanami.github.io/GitHubTrendingRSS</link>
+    
+    <item>
+      <title>elixir-lang/elixir</title>
+      <link>https://github.com/elixir-lang/elixir</link>
+      <description>&lt;p&gt;Simple from zero to scale&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://elixir-lang.org/&quot;&gt;https://elixir-lang.org/&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/90f81669f1f5388006850dcc5bcc86797ee7a5f69c7f6f811b26ac4ccdce8ddc/elixir-lang/elixir" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>livebook-dev/livebook</title>
+      <link>https://github.com/livebook-dev/livebook</link>
+      <description>&lt;p&gt;Automate code &amp; data workflows with interactive Elixir notebooks&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://livebook.dev&quot;&gt;https://livebook.dev&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/2bcdadb7186cb347158d53dffaae0a95c94f9771a65dc2084fac6207db191ef0/livebook-dev/livebook" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>tuist/tuist</title>
+      <link>https://github.com/tuist/tuist</link>
+      <description>&lt;p&gt;Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://tuist.dev&quot;&gt;https://tuist.dev&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/69f4446177722f2e8dc8aa34e6a90539985d901ec5b54b604134428b510363ef/tuist/tuist" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>plausible/analytics</title>
+      <link>https://github.com/plausible/analytics</link>
+      <description>&lt;p&gt;Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://plausible.io&quot;&gt;https://plausible.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/160427405/a69227b3-d3c7-4227-bc15-3dc8cade3def" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>firezone/firezone</title>
+      <link>https://github.com/firezone/firezone</link>
+      <description>&lt;p&gt;Blazing-fast remote access&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.firezone.dev&quot;&gt;https://www.firezone.dev&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/257787813/1bb07df7-3658-4e08-a9ee-779bf25db07c" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>blockscout/blockscout</title>
+      <link>https://github.com/blockscout/blockscout</link>
+      <description>&lt;p&gt;Blockchain explorer for Ethereum based network and a tool for inspecting and analyzing EVM based blockchains.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;http://docs.blockscout.com&quot;&gt;http://docs.blockscout.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://repository-images.githubusercontent.com/117294980/0488e951-ebff-446f-8af0-a61c74c1dcfc" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>agentjido/req_llm</title>
+      <link>https://github.com/agentjido/req_llm</link>
+      <description>&lt;p&gt;Composable Elixir library for LLM interactions built on Req and Finch&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://jido.run/ecosystem/req_llm&quot;&gt;https://jido.run/ecosystem/req_llm&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7224eb55bbb8eaa7fae6e77670c5bc2c1d3fe27acd61f4994c2b5bd66618e982/agentjido/req_llm" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>operately/operately</title>
+      <link>https://github.com/operately/operately</link>
+      <description>&lt;p&gt;Open source company operating system that brings goals, projects, and KPIs together.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://operately.com&quot;&gt;https://operately.com&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/7224eb55bbb8eaa7fae6e77670c5bc2c1d3fe27acd61f4994c2b5bd66618e982/operately/operately" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>glific/glific</title>
+      <link>https://github.com/glific/glific</link>
+      <description>&lt;p&gt;The Main application that provides the core interface via the glific APIs&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://glific.org&quot;&gt;https://glific.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/942c5659071f6a627f98b029c5cf4b85433650a53848d4e3cc51bf9ba28aca05/glific/glific" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>open-telemetry/opentelemetry-erlang-contrib</title>
+      <link>https://github.com/open-telemetry/opentelemetry-erlang-contrib</link>
+      <description>&lt;p&gt;OpenTelemetry instrumentation for Erlang &amp; Elixir&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://opentelemetry.io&quot;&gt;https://opentelemetry.io&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/a29c7c341d781ef15e2734d4c39bed97a5c0977e0cd2dff6e92e4e48f4c3d7ab/open-telemetry/opentelemetry-erlang-contrib" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>teslamate-org/teslamate</title>
+      <link>https://github.com/teslamate-org/teslamate</link>
+      <description>&lt;p&gt;A self-hosted data logger for your Tesla 🚘 [main maintainer=@JakobLichterfeld]&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://docs.teslamate.org&quot;&gt;https://docs.teslamate.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/23e0c5638e807495cba3e20f27ac69769d15a4b8e2f7ff4f4f2efac54e0a010c/teslamate-org/teslamate" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>ash-project/ash</title>
+      <link>https://github.com/ash-project/ash</link>
+      <description>&lt;p&gt;A declarative, extensible framework for building Elixir applications.&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://www.ash-hq.org&quot;&gt;https://www.ash-hq.org&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/d2368be7b867df377ea5081876b872fbf0bb1e7d15e265bcc2179ddf1229aa3d/ash-project/ash" medium="image" />
+      
+    </item>
+    
+    <item>
+      <title>supabase/realtime</title>
+      <link>https://github.com/supabase/realtime</link>
+      <description>&lt;p&gt;Broadcast, Presence, and Postgres Changes via WebSockets&lt;/p&gt;&lt;p&gt;&lt;img src=&quot;https://mshibanami.github.io/GitHubTrendingRSS/assets/icons/link.png&quot; width=&quot;20&quot; height=&quot;20&quot; alt=&quot;link&quot; style=&quot;margin: 0 8px 0 0; padding: 0; display: inline-block; vertical-align: middle;&quot; /&gt;&lt;a href=&quot;https://supabase.com/realtime&quot;&gt;https://supabase.com/realtime&lt;/a&gt;&lt;/p&gt;&lt;hr&gt;</description>
+      
+      <media:content url="https://opengraph.githubassets.com/0ed52741bf8a17c340a5d34aaddb7cbfba78a5281d67803885fea990a41856c0/supabase/realtime" medium="image" />
+      
+    </item>
+    
+  </channel>
+</rss>
